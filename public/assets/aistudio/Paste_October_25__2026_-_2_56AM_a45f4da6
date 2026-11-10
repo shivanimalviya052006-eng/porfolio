@@ -1,0 +1,1407 @@
+<!DOCTYPE html><html class="dark scroll-smooth" lang="en" style="width: 1280px; height: 8399px; overflow: hidden; position: relative;"><head></head><body class="bg-[#0e0e12] text-on-surface antialiased overflow-x-hidden selection:bg-primary/20 selection:text-primary relative font-body-md" data-copy="v2"><svg class="inline-defs-container" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"></svg>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>James Chughh — Product Designer &amp; Experience Architect</title>
+<!-- Google Fonts: Syne, Plus Jakarta Sans, Newsreader, Caveat -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&amp;family=Gloria+Hallelujah&amp;family=Permanent+Marker&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Syne:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration matching Nocturne Atelier Design System -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary": "#f0bd8b",
+            "on-secondary-container": "#e1af7e",
+            "surface-bright": "#39393d",
+            "on-error-container": "#ffdad6",
+            "outline-variant": "#504535",
+            "surface": "#131317",
+            "outline": "#9d8f7c",
+            "on-surface-variant": "#d4c4b0",
+            "on-error": "#690005",
+            "error": "#ffb4ab",
+            "tertiary-fixed": "#e4e2de",
+            "primary-fixed-dim": "#fabc4d",
+            "on-secondary-fixed-variant": "#623f18",
+            "tertiary": "#d1cfcc",
+            "tertiary-container": "#b5b4b0",
+            "surface-container": "#1f1f23",
+            "secondary-fixed-dim": "#f0bd8b",
+            "inverse-primary": "#7e5700",
+            "tertiary-fixed-dim": "#c8c6c3",
+            "inverse-on-surface": "#303034",
+            "primary-container": "#e5a93c",
+            "on-primary-container": "#5e4000",
+            "inverse-surface": "#e4e1e7",
+            "on-background": "#e4e1e7",
+            "on-tertiary-container": "#464643",
+            "on-secondary": "#482904",
+            "surface-dim": "#131317",
+            "surface-tint": "#fabc4d",
+            "error-container": "#93000a",
+            "secondary-container": "#65411a",
+            "on-primary-fixed-variant": "#604100",
+            "on-primary-fixed": "#281900",
+            "on-surface": "#e4e1e7",
+            "surface-container-low": "#1b1b1f",
+            "primary": "#ffc665",
+            "background": "#131317",
+            "surface-container-lowest": "#0e0e12",
+            "on-secondary-fixed": "#2c1600",
+            "on-tertiary-fixed": "#1b1c1a",
+            "surface-container-high": "#2a292e",
+            "on-tertiary-fixed-variant": "#474744",
+            "on-tertiary": "#30312e",
+            "on-primary": "#432c00",
+            "secondary-fixed": "#ffdcbd",
+            "surface-variant": "#353439",
+            "primary-fixed": "#ffdead",
+            "surface-container-highest": "#353439"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "2xl": "1rem",
+            "3xl": "1.5rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Syne", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "display-xl": ["Syne", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-md": ["Syne", "sans-serif"],
+            "label-mono": ["Plus Jakarta Sans", "monospace"],
+            "headline-sm": ["Syne", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg-mobile": ["Syne", "sans-serif"],
+            "display-xl-mobile": ["Syne", "sans-serif"],
+            "headline-lg": ["Syne", "sans-serif"],
+            "display-lg": ["Syne", "sans-serif"],
+            "editorial-quote": ["Newsreader", "serif"],
+            "editorial-italic": ["Newsreader", "serif"],
+            "handwriting": ["Caveat", "cursive"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    /* Cinematic Vignettes and Backgrounds */
+    .viewport-vignette {
+      background: radial-gradient(ellipse at 50% 15%, rgba(243, 198, 104, 0.08) 0%, rgba(14, 14, 18, 0) 65%),
+                  radial-gradient(circle at 50% 100%, rgba(14, 14, 18, 0.9) 0%, rgba(14, 14, 18, 1) 100%);
+    }
+
+    /* Highlighter highlight effect matching reference */
+    .highlighter-yellow {
+      position: relative;
+      display: inline-block;
+      white-space: nowrap;
+    }
+    .highlighter-yellow::before {
+      content: "";
+      position: absolute;
+      left: -4px;
+      right: -4px;
+      bottom: 2px;
+      height: 38%;
+      background: rgba(250, 188, 77, 0.72);
+      border-radius: 4px;
+      z-index: -1;
+      transform: rotate(-0.8deg) skewX(-4deg);
+    }
+
+    /* Authentic Warm Tan Corkboard Texture directly matching reference */
+    .corkboard-warm {
+      background-color: #B28B67;
+      background-image: 
+        radial-gradient(circle at 25% 30%, #C49E78 0%, transparent 40%),
+        radial-gradient(circle at 75% 70%, #9F7753 0%, transparent 45%),
+        radial-gradient(#8c6643 1.2px, transparent 1.2px),
+        radial-gradient(#c7a380 1.2px, transparent 1.2px);
+      background-size: 100% 100%, 100% 100%, 14px 14px, 18px 18px;
+      background-position: 0 0, 0 0, 0 0, 7px 9px;
+      box-shadow: inset 0 6px 20px rgba(0, 0, 0, 0.35), inset 0 0 50px rgba(70, 46, 25, 0.4), 0 25px 60px rgba(0, 0, 0, 0.85);
+    }
+
+    /* Realistic 3D Round Pushpins with specular highlights & drop shadows */
+    .pin-3d {
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      position: absolute;
+      z-index: 30;
+      filter: drop-shadow(2px 5px 3px rgba(0,0,0,0.5));
+    }
+    .pin-red {
+      background: radial-gradient(circle at 35% 30%, #ff8a80 0%, #e53935 45%, #b71c1c 85%, #600000 100%);
+      box-shadow: inset 0 -1px 2px rgba(0,0,0,0.4), 0 0 1px rgba(255,255,255,0.6);
+    }
+    .pin-blue {
+      background: radial-gradient(circle at 35% 30%, #82b1ff 0%, #1e88e5 45%, #1565c0 85%, #0d3875 100%);
+      box-shadow: inset 0 -1px 2px rgba(0,0,0,0.4), 0 0 1px rgba(255,255,255,0.6);
+    }
+    .pin-purple {
+      background: radial-gradient(circle at 35% 30%, #d1c4e9 0%, #7e57c2 45%, #512da8 85%, #311b92 100%);
+      box-shadow: inset 0 -1px 2px rgba(0,0,0,0.4), 0 0 1px rgba(255,255,255,0.6);
+    }
+    .pin-green {
+      background: radial-gradient(circle at 35% 30%, #a7f3d0 0%, #10b981 45%, #047857 85%, #064e3b 100%);
+      box-shadow: inset 0 -1px 2px rgba(0,0,0,0.4), 0 0 1px rgba(255,255,255,0.6);
+    }
+    .pin-yellow {
+      background: radial-gradient(circle at 35% 30%, #fff9c4 0%, #fbc02d 45%, #f57f17 85%, #b26a00 100%);
+      box-shadow: inset 0 -1px 2px rgba(0,0,0,0.4), 0 0 1px rgba(255,255,255,0.6);
+    }
+
+    /* Lined Paper Texture (Notebook sheet) */
+    .lined-notebook-sheet {
+      background-color: #f7f9fa;
+      background-image: 
+        linear-gradient(to right, transparent 38px, rgba(239, 68, 68, 0.45) 38px, rgba(239, 68, 68, 0.45) 39.5px, transparent 39.5px),
+        repeating-linear-gradient(to bottom, transparent, transparent 27px, rgba(160, 195, 225, 0.5) 27px, rgba(160, 195, 225, 0.5) 28px);
+      box-shadow: 0 16px 32px -8px rgba(0,0,0,0.38), 0 6px 14px rgba(0,0,0,0.22);
+    }
+
+    /* Realistic Polaroid Card Style */
+    .polaroid-frame {
+      background-color: #fbfbfc;
+      box-shadow: 0 16px 30px -6px rgba(0,0,0,0.4), 0 6px 12px rgba(0,0,0,0.25);
+    }
+
+    /* 3D Perspective Playground */
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+    .preserve-3d {
+      transform-style: preserve-3d;
+    }
+
+    /* Ambient animations */
+    @keyframes drift {
+      0% { transform: translateY(0) translateX(0) rotate(0deg) scale(1); opacity: 0.08; }
+      50% { transform: translateY(-45px) translateX(20px) rotate(3deg) scale(1.05); opacity: 0.16; }
+      100% { transform: translateY(0) translateX(0) rotate(0deg) scale(1); opacity: 0.08; }
+    }
+    @keyframes floatPaperSlow {
+      0% { transform: translateY(0px) rotate(-6deg); }
+      50% { transform: translateY(-22px) rotate(-2deg); }
+      100% { transform: translateY(0px) rotate(-6deg); }
+    }
+    @keyframes floatPaperAlt {
+      0% { transform: translateY(0px) rotate(5deg); }
+      50% { transform: translateY(-28px) rotate(9deg); }
+      100% { transform: translateY(0px) rotate(5deg); }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.55; transform: scale(1); }
+      50% { opacity: 0.85; transform: scale(1.04); }
+    }
+    @keyframes bounceCue {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+
+    .animate-drift-slow { animation: drift 18s ease-in-out infinite; }
+    .animate-drift-fast { animation: drift 11s ease-in-out infinite reverse; }
+    .animate-float-paper { animation: floatPaperSlow 12s ease-in-out infinite; }
+    .animate-float-paper-alt { animation: floatPaperAlt 14s ease-in-out infinite; }
+    .animate-bounce-cue { animation: bounceCue 2.2s ease-in-out infinite; }
+    .animate-spotlight-pulse { animation: pulseGlow 6s ease-in-out infinite; }
+
+    /* Metallic sheen gradient */
+    .metallic-ribbon-v {
+      background: linear-gradient(180deg, #ffe2aa 0%, #fabc4d 35%, #966110 70%, #ffdf9e 100%);
+    }
+    .metallic-ribbon-h {
+      background: linear-gradient(90deg, #ffe2aa 0%, #fabc4d 35%, #966110 70%, #ffdf9e 100%);
+    }
+
+    /* Spotlight fan cone beam */
+    .spotlight-cone {
+      background: conic-gradient(from 260deg at 50% 100%, transparent 0deg, rgba(250, 188, 77, 0.16) 18deg, rgba(255, 220, 140, 0.28) 25deg, rgba(250, 188, 77, 0.16) 32deg, transparent 50deg);
+      filter: blur(14px);
+    }
+
+    /* Jagged torn paper edge SVG mask styling */
+    .torn-paper-edge {
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.7));
+    }
+
+    /* Scenic Panorama Glow Elements */
+    .moon-glow {
+      box-shadow: 0 0 25px 8px rgba(255, 248, 220, 0.85), 0 0 60px 20px rgba(250, 188, 77, 0.35);
+    }
+  </style>
+
+
+<!-- Master Fixed Ambient Layers -->
+<div class="fixed inset-0 w-full h-full viewport-vignette pointer-events-none z-[1]"></div>
+<div class="fixed top-[-10%] left-[20%] w-[55vw] h-[55vw] rounded-full bg-gradient-to-br from-primary/10 via-primary-container/5 to-transparent blur-[160px] pointer-events-none z-0 animate-drift-slow"></div>
+<div class="fixed bottom-[-15%] right-[10%] w-[45vw] h-[45vw] rounded-full bg-gradient-to-tr from-secondary/10 via-surface-tint/5 to-transparent blur-[140px] pointer-events-none z-0 animate-drift-fast"></div>
+<!-- ============================================================== -->
+<!-- 0. SECTION 0: FULL CINEMATIC SCENIC HERO (MATCHING IMAGE_2)    -->
+<!-- ============================================================== -->
+<section class="relative w-full min-h-screen h-[100vh] min-h-[720px] flex flex-col justify-between overflow-hidden z-20" id="scenic-hero"><!-- Full bleed background scenic vista matching IMAGE_2 -->
+<div class="absolute inset-0 w-full h-full z-0 overflow-hidden select-none pointer-events-none">
+<img alt="Cinematic panoramic vista of Mediterranean coastal lake town under starry twilight" class="w-full h-full object-cover object-center scale-100 filter brightness-[0.96] contrast-[1.04] transition-transform duration-1000 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZDJ4OtxAOkazuf1NP8ujcoTBZjSKaDQnkAi6d36nLUYZpvSGwnNLxExrjqI88atqrzT8VEqPqoqdvToTcJWGR4_mVzUX2MOtUJKE1uSBIoEWohC6lMIG4YNBClKiTqNUynJY6-BxZ3buwAa6UzOLJmJZW5AjLRkTRYohdTF03LjqXgBLPkHYj-uTApFZYo6oPmXVTueMcEysKcmAMby0QJhB5qU17gSSX1-HVkOBFaTi7-4sMQ48oMmOeyxD7Dlc_8yg">
+<div class="absolute inset-0 bg-gradient-to-t from-[#0e0e12]/80 via-transparent to-black/30 pointer-events-none"></div>
+</div>
+<!-- Top Bar: Subtle greeting on top-left, floating pills on top-right -->
+<header class="relative z-30 pt-6 px-6 sm:px-10 md:px-14 flex items-center justify-between">
+<!-- Top Left: Hey, I'm James -->
+<div class="flex items-center gap-2 text-white/90 drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)] font-body-md text-sm sm:text-base font-medium">
+<span class="">👋</span>
+<span class="">hey, I'm James</span>
+</div>
+<!-- Top Right Floating Scenic Pills -->
+<div class="flex items-center gap-2 sm:gap-3">
+<!-- Visitors Count -->
+<div class="flex items-center gap-2 px-3.5 py-1.5 sm:py-2 rounded-full bg-black/50 backdrop-blur-xl border border-white/15 text-white shadow-xl">
+<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+<span class="font-body-md text-xs sm:text-[13px] font-medium tracking-tight">3,740 visitors</span>
+</div>
+<!-- Play Music Button -->
+<button aria-label="Toggle music playback" class="flex items-center gap-2 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-black/50 backdrop-blur-xl border border-white/15 text-white hover:border-primary/50 hover:bg-black/70 transition-all cursor-pointer shadow-xl group" id="hero-music-toggle" type="button">
+<span class="w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_8px_#f43f5e]"></span>
+<span class="font-body-md text-xs sm:text-[13px] font-medium" id="hero-music-label">Play music</span>
+<span class="text-xs text-stone-300 group-hover:text-primary transition-colors" id="hero-music-icon">▶</span>
+</button>
+<!-- Day / Night Mode Toggle -->
+<button aria-label="Toggle day or night theme" class="flex items-center gap-1.5 px-3.5 py-1.5 sm:py-2 rounded-full bg-black/50 backdrop-blur-xl border border-white/15 text-white hover:border-white/40 transition-all cursor-pointer shadow-xl" id="hero-day-night-btn" type="button">
+<span class="material-symbols-outlined text-sm text-amber-300" id="hero-day-night-icon">wb_sunny</span>
+<span class="font-body-md text-xs sm:text-[13px] font-medium" id="hero-day-night-label">Day</span>
+</button>
+</div>
+</header>
+<!-- Hero Headline & Subhead (Directly matching IMAGE_2 and IMAGE_4 layout) -->
+<div class="relative z-30 px-6 sm:px-12 md:px-20 max-w-4xl text-left mt-8 sm:mt-12 md:mt-16">
+<h1 class="font-display-xl text-4xl sm:text-6xl md:text-7xl lg:text-[76px] font-bold text-white tracking-tight leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]">
+    Designing so you <br>
+    don’t <span class="relative inline-block text-white"><span class="relative z-10 text-stone-900 font-extrabold px-1.5 py-0.5">rage quit.</span><span class="absolute inset-0 bg-[#fabc4d] -rotate-[1deg] rounded-sm -z-0 transform scale-y-90 scale-x-105 shadow-md"></span><span class="absolute left-0 right-0 top-1/2 -translate-y-1/2 h-[3px] bg-[#fabc4d] z-20 rounded-full"></span></span>
+</h1>
+<p class="font-body-lg text-base sm:text-xl text-stone-200 font-normal leading-relaxed max-w-2xl mt-4 sm:mt-6 drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">
+    Product designer. Mechanical engineer who Googled his way here.
+  </p>
+</div>
+<!-- Bottom Section: Speaker Sound Toggle on Left + Floating Pill Capsule Dock in Center -->
+<div class="relative z-30 pb-8 px-6 sm:px-10 md:px-14 flex items-center justify-between mt-auto">
+<!-- Sound Audio Button Bottom Left (IMAGE_2) -->
+<button aria-label="Toggle sound" class="w-11 h-11 rounded-full bg-black/60 backdrop-blur-xl border border-white/20 hover:border-primary/60 text-stone-200 hover:text-primary transition-all flex items-center justify-center shadow-xl cursor-pointer" id="scenic-audio-btn" type="button">
+<span class="material-symbols-outlined text-[20px]" id="scenic-audio-icon">volume_up</span>
+</button>
+<!-- Frosted Glass Bottom Pill Navigation Dock (Matching IMAGE_2 and IMAGE_4) -->
+<div class="mx-auto -translate-x-5 sm:translate-x-0">
+<div class="flex items-center gap-1 sm:gap-2 p-1.5 bg-[#18181f]/85 backdrop-blur-2xl border border-white/20 rounded-full shadow-[0_16px_40px_rgba(0,0,0,0.85)]">
+<!-- Home with Avatar (Active State) -->
+<a class="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#2a2933] text-white border border-white/10 shadow-md font-body-md text-sm font-medium transition-all" href="#scenic-hero">
+<img alt="James avatar" class="w-5 h-5 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKwAwnhexXF6lD3zaICe331wsHCO5JjMzKMoUPhr935ZTsfDzRYLTh-jzYFmiEMk93XYG9OPyIcnXTmVmoPIf-qSiZQJ0f7_diistn_nOeAtort3-lDzSEvANp4d2IoBdXUHsGsE3xi-xmzarqo7PQGch3tCAiL5i2ArZuJdlEPX9hOjlHIWcEF5a-dlYQukWl8s9AhkguZvFZSAI_vRAHIq_vyQRViXJBqvSDSn027Hwcv7zEJx5QBA">
+<span class="">Home</span>
+</a>
+<!-- Journey -->
+<a class="px-3.5 py-1.5 rounded-full text-stone-300 hover:text-white font-body-md text-sm font-medium transition-all hover:bg-white/5" href="#stack-section">
+        Journey
+      </a>
+<!-- Work -->
+<a class="px-3.5 py-1.5 rounded-full text-stone-300 hover:text-white font-body-md text-sm font-medium transition-all hover:bg-white/5" href="#work">
+        Work
+      </a>
+<!-- About -->
+<a class="px-3.5 py-1.5 rounded-full text-stone-300 hover:text-white font-body-md text-sm font-medium transition-all hover:bg-white/5" href="#about">
+        About
+      </a>
+<!-- Contact -->
+<a class="px-3.5 py-1.5 rounded-full text-stone-300 hover:text-white font-body-md text-sm font-medium transition-all hover:bg-white/5" href="#contact">
+        Contact
+      </a>
+<!-- Resume Golden Button -->
+<a class="ml-1 px-4 py-1.5 rounded-full bg-[#fabc4d] hover:bg-[#ffc665] text-stone-950 font-body-md text-sm font-bold flex items-center gap-1 transition-all shadow-md active:scale-95 group" href="#contact">
+<span class="">Resume</span>
+<span class="text-xs group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
+</a>
+</div>
+</div>
+<!-- Subtle Scroll Hint or Right Balance -->
+<a aria-label="Scroll to portfolio contents" class="w-11 h-11 rounded-full bg-black/60 backdrop-blur-xl border border-white/20 hover:border-primary/60 text-stone-200 hover:text-primary transition-all hidden sm:flex items-center justify-center shadow-xl cursor-pointer" href="#manifesto">
+<span class="material-symbols-outlined text-[18px] animate-bounce-cue">south</span>
+</a>
+</div></section>
+<!-- ============================================================== -->
+<!-- 1. SECTION 1: EDITORIAL MANIFESTO SECTION (PRESERVED)           -->
+<!-- ============================================================== -->
+<section class="relative min-h-screen flex flex-col justify-between pt-24 pb-20 px-6 md:px-14 lg:px-20 z-10 overflow-hidden bg-gradient-to-b from-[#0e0e12] via-[#131317] to-surface-container-lowest" id="manifesto">
+<!-- Parallax Depth Glow Behind Hero Typography -->
+<div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-gradient-to-r from-primary/15 via-primary-container/10 to-transparent blur-[120px] pointer-events-none transition-transform duration-300 ease-out" id="hero-parallax-bg" style="transform: translate(-50%, calc(-50% - 60px));"></div>
+<!-- Floating Top Telemetry Row -->
+<div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5 pt-2">
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-1 rounded-full bg-surface-container border border-primary/20 font-label-mono text-[11px] text-primary tracking-widest">
+          N° 48.8566° E 2.3522°
+        </span>
+<span class="font-label-mono text-[11px] text-on-surface-variant tracking-wider uppercase">ARCHIVAL PORTFOLIO // VER 4.8 (v2)</span>
+</div>
+<div class="flex items-center gap-4 font-label-mono text-[11px] text-on-surface-variant">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary/70"></span>
+          SPATIAL INTERFACES &amp; SENSORY WEB
+        </span>
+<span class="hidden sm:inline text-primary">SEC [01/04]</span>
+</div>
+</div>
+<!-- Hero Editorial Typography Centerpiece -->
+<div class="my-auto py-12 max-w-6xl transition-transform duration-300 ease-out" id="hero-parallax-fg" style="transform: translateY(-20px);"><div class="flex flex-wrap items-center gap-3 mb-6 sm:mb-8"><div class="inline-flex items-center gap-2 text-primary font-label-mono text-xs uppercase tracking-[0.25em]"><span class="material-symbols-outlined text-sm">flare</span>[ CREATIVE DIRECTOR &amp; EXPERIENCE ARCHITECT ]</div><span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-primary/30 font-handwriting text-primary text-sm sm:text-base font-medium rotate-[-1deg] shadow-sm">✍️ Brooklyn, NY — Available for select commissions</span></div><div class="relative mb-6"><h2 class="font-display-xl text-5xl sm:text-7xl md:text-8xl lg:text-[96px] text-white tracking-tight uppercase font-bold leading-none select-none drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]">SHIVANI MALVIYA</h2><div class="mt-3 sm:mt-4"><span class="font-editorial-italic font-normal lowercase tracking-normal text-primary text-3xl sm:text-4xl md:text-5xl lg:text-6xl">UI/UX&amp; product designer,</span></div><span class="hidden md:inline-block absolute right-4 top-1/2 -translate-y-1/2 font-handwriting text-primary/80 text-xl font-normal rotate-[4deg] tracking-normal lowercase pointer-events-none">~ crafted with soulful restraint ✦</span></div><p class="max-w-2xl font-body-lg text-base sm:text-lg md:text-xl text-stone-300 font-light leading-relaxed mt-8">UI/UX&amp; product designer Asking uncomfortable questions to build comfortable user experience.</p></div>
+<!-- Bottom Telemetry & Scroll Cue -->
+<div class="flex flex-wrap items-end justify-between gap-6 pt-6 border-t border-white/10">
+<a class="flex items-center gap-3.5 group cursor-pointer" href="#work">
+<div class="w-10 h-10 rounded-full border border-primary/40 flex items-center justify-center group-hover:border-primary group-hover:bg-primary/10 transition-all duration-300">
+<span class="material-symbols-outlined text-primary text-xl group-hover:translate-y-0.5 transition-transform animate-bounce-cue">arrow_downward</span>
+</div>
+<div>
+<span class="block font-label-mono text-xs text-primary font-semibold tracking-wider uppercase">SCROLL TO DISCOVER</span>
+<span class="font-label-mono text-[11px] text-on-surface-variant">SELECTED ARCHIVE &amp; GIFT PROTOCOL</span>
+</div>
+</a>
+<div class="hidden sm:flex items-center gap-8 font-label-mono text-xs">
+<div>
+<span class="block text-on-surface-variant">RENDER LATENCY</span>
+<span class="text-on-surface font-medium">120 FPS FLUID</span>
+</div>
+<div>
+<span class="block text-on-surface-variant">LIGHTING MOTOR</span>
+<span class="text-primary font-medium">AMBER CHROMA 2400K</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================== -->
+<!-- ORGANIC / TORN PAPER SILHOUETTE SEPARATOR                      -->
+<!-- ============================================================== -->
+<div class="relative w-full overflow-hidden leading-none z-20 -mb-1 select-none pointer-events-none torn-paper-edge">
+<svg class="w-full h-12 md:h-16 text-[#201d24]/50 translate-y-1 transform scale-y-[-1]" fill="currentColor" preserveAspectRatio="none" viewBox="0 0 1440 64">
+<path d="M0,0 L24,18 L48,8 L72,24 L110,12 L145,28 L180,14 L220,30 L260,10 L300,24 L340,16 L380,32 L420,12 L460,26 L500,8 L540,24 L580,16 L620,32 L660,14 L700,28 L740,10 L780,26 L820,14 L860,30 L900,12 L940,24 L980,16 L1020,32 L1060,14 L1100,28 L1140,8 L1180,24 L1220,12 L1260,30 L1300,14 L1340,26 L1380,10 L1410,22 L1440,8 L1440,64 L0,64 Z"></path>
+</svg>
+<svg class="w-full h-10 md:h-14 text-surface-container-lowest -mt-10 md:-mt-12 relative z-10 transform scale-y-[-1]" fill="currentColor" preserveAspectRatio="none" viewBox="0 0 1440 54">
+<path d="M0,0 L32,14 L64,6 L102,20 L140,8 L175,22 L210,10 L250,24 L290,6 L330,20 L370,12 L410,26 L450,8 L490,22 L530,6 L570,20 L610,12 L650,26 L690,10 L730,22 L770,8 L810,22 L850,10 L890,24 L930,8 L970,20 L1010,12 L1050,26 L1090,10 L1130,22 L1170,6 L1210,20 L1250,8 L1290,24 L1330,10 L1370,22 L1410,6 L1440,18 L1440,54 L0,54 Z"></path>
+</svg>
+</div>
+<!-- ============================================================== -->
+<!-- 2. SECTION 2: SELECTED WORK + INTERACTIVE GIFT                 -->
+<!-- ============================================================== -->
+<div id="case-study-overlay" class="fixed inset-0 z-50 transition-opacity duration-300 bg-black/80 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 md:p-10 opacity-0 hidden"><div class="relative w-full max-w-4xl max-h-[90vh] bg-[#16161c] border border-primary/40 rounded-3xl shadow-[0_25px_70px_rgba(0,0,0,0.95)] overflow-hidden flex flex-col"><div class="flex items-center justify-between p-6 border-b border-white/10"><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span><span class="font-label-mono text-xs uppercase tracking-widest text-primary">ARCHIVAL CASE STUDY // IN-DEPTH DOSSIER</span></div><button id="case-study-close-btn" type="button" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-white flex items-center justify-center transition-colors cursor-pointer" onclick="document.getElementById('case-study-overlay').classList.add('opacity-0'); document.getElementById('case-study-overlay').classList.remove('opacity-100'); setTimeout(() =&gt; { document.getElementById('case-study-overlay').classList.add('hidden'); document.body.style.overflow=''; }, 300);"><span class="material-symbols-outlined text-lg">close</span></button></div><div class="p-6 md:p-8 overflow-y-auto space-y-6"><h3 class="font-headline-lg text-2xl sm:text-3xl text-white">Interactive Systems &amp; Spatial Architecture</h3><p class="font-body-md text-on-surface-variant leading-relaxed text-sm sm:text-base">An end-to-end retrospective examining prototype ergonomics, design system tokens, conversion uplift, and 120 FPS sensory interactions built from zero to launch.</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-white/10"><div class="p-4 rounded-xl bg-surface-container border border-white/10"><span class="block font-label-mono text-[10px] text-primary uppercase">Timeline</span><span class="font-headline-sm text-sm text-white">4 Months Iteration</span></div><div class="p-4 rounded-xl bg-surface-container border border-white/10"><span class="block font-label-mono text-[10px] text-primary uppercase">Core Impact</span><span class="font-headline-sm text-sm text-white">+38% User Engagement</span></div><div class="p-4 rounded-xl bg-surface-container border border-white/10"><span class="block font-label-mono text-[10px] text-primary uppercase">Deliverables</span><span class="font-headline-sm text-sm text-white">Design System + WebGL</span></div></div></div></div></div><section class="relative py-24 px-6 md:px-12 lg:px-20 bg-surface-container-lowest z-10 border-t border-white/5" id="work">
+<!-- Section Header Strip -->
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 pb-6 border-b border-white/10">
+<div>
+<div class="flex items-center gap-2 font-label-mono text-xs text-primary uppercase tracking-widest mb-2">
+<span class="material-symbols-outlined text-base">deployed_code</span>
+          [ PART A // CURATED FOLIO ]
+        </div>
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl text-on-surface uppercase tracking-tight">
+          Selected Artifacts
+        </h2>
+</div>
+<p class="font-body-md text-on-surface-variant max-w-md text-sm md:text-base">
+        A rigorous collection of interactive platforms, spatial operating systems, and branded sensory worlds built with precision.
+      </p>
+</div>
+<!-- PART A: THREE-COLUMN DESKTOP GRID -->
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 mb-28">
+<!-- Card 1 -->
+<div class="group bg-[#16161c] rounded-2xl border border-white/10 hover:border-primary/50 transition-all duration-500 flex flex-col overflow-hidden shadow-2xl hover:-translate-y-1.5 relative cursor-pointer" onclick="document.getElementById('case-study-overlay').classList.remove('hidden'); document.getElementById('case-study-overlay').classList.remove('opacity-0'); document.getElementById('case-study-overlay').classList.add('opacity-100'); document.body.style.overflow='hidden';">
+<div class="relative h-80 md:h-80 overflow-hidden bg-surface-container"><img alt="EcoConnect preview interface" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC71_Rkor4AkA6vnVZMp7r846jDt-t4BP_QXeEFlThKRpH85zXA9aCbP9Nz6gWCFtQl6q60YOJ3F9_qRVAw9zEAAN5pdQEsm8IJwKpXoRbxTZML-gjKf5ki9O_e2K84UO3fI8udYNO0-LcmUitsdk1mLLk3GdBo6Sh9uHRBOoOSNsiU-cPV3rhg1HHOjwvFkW95KBMtvMxjikefaEnN_KfkBiTC8TNwn8hHEcEcPRPZp1KhYe38q3Kmt88v_MYdmzPzb5zN0P7mB7BU8yg"><span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md border border-white/10 font-label-mono text-[10px] text-primary tracking-widest uppercase">[ 01 // SUSTAINABILITY &amp; MOBILE ]</span><span class="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-black/60 backdrop-blur-md font-handwriting text-primary-fixed text-xs rotate-[2deg]">"sustainable living &amp; community"</span></div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center justify-between mb-2">
+<h3 class="font-headline-sm text-2xl font-serif text-on-surface group-hover:text-primary transition-colors">EcoConnect</h3>
+<span class="font-handwriting text-stone-400 text-sm">"sustainable living &amp; community"</span>
+</div>
+<p class="font-body-sm text-sm text-on-surface-variant leading-relaxed mb-6 flex-grow">A cleaner planet starts with a connected community. Simple, calm, and purposeful sustainable living app onboarding and authentication experience.</p>
+<div class="pt-4 border-t border-white/10 flex items-center justify-between font-label-mono text-xs">
+<span class="text-on-surface-variant font-medium">Lead Product Designer • 0 to 1</span>
+<a class="text-primary hover:text-primary-fixed flex items-center gap-1 group/link underline-offset-4 hover:underline" href="#contact" onclick="event.preventDefault(); event.stopPropagation(); document.getElementById('case-study-overlay').classList.remove('hidden'); document.getElementById('case-study-overlay').classList.remove('opacity-0'); document.getElementById('case-study-overlay').classList.add('opacity-100'); document.body.style.overflow='hidden';">
+<span class="">View Case Study</span>
+<span class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-[#16161c] rounded-2xl border border-white/10 hover:border-primary/50 transition-all duration-500 flex flex-col overflow-hidden shadow-2xl hover:-translate-y-1.5 relative cursor-pointer" onclick="document.getElementById('case-study-overlay').classList.remove('hidden'); document.getElementById('case-study-overlay').classList.remove('opacity-0'); document.getElementById('case-study-overlay').classList.add('opacity-100'); document.body.style.overflow='hidden';">
+<div class="relative h-80 md:h-80 overflow-hidden bg-surface-container"><img alt="Resonance System synthesizer interface" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk9_B0kxURrkLX_alwg7rzjO4MBQHrRR1xJ35WsjXL0WKRpgl7mRijSjeGpBadbKuZW0A6jC_mXPlSaK3_oZ8UfveuqGpC0oox5Kn3Vk3dzGapPiJ2ovcEu-IHROgUUFqqgaroHqqI1Lb7OAGpYRxsLOAtgwSqPRLOEBg6pPew4koAnW1BI5cokZ1ZMiWvyBtZHZCBhroyPsoFMjzXZCDyX-5t2gXptrfgsstPbYt2BTn0eZ5cI2UJkiw4wPc1Zvxuz-zHPt_uzRYdjWY"><span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md border border-white/10 font-label-mono text-[10px] text-primary tracking-widest uppercase">[ 02 // GENERATIVE AUDIO ]</span><span class="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-black/60 backdrop-blur-md font-handwriting text-primary-fixed text-xs rotate-[-2deg]">"analogue tube circuit"</span></div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center justify-between mb-2">
+<h3 class="font-headline-sm text-2xl font-serif text-on-surface group-hover:text-primary transition-colors">
+        Resonance System
+      </h3>
+<span class="font-handwriting text-stone-400 text-sm">winter 2024</span>
+</div>
+<p class="font-body-sm text-sm text-on-surface-variant leading-relaxed mb-6 flex-grow">
+      Generative sound sculpture and responsive audiovisual synthesizers reacting in real-time to user acoustic environmental inputs.
+    </p>
+<div class="pt-4 border-t border-white/10 flex items-center justify-between font-label-mono text-xs">
+<span class="text-on-surface-variant font-medium">Role: Creative Technologist</span>
+<a class="text-primary hover:text-primary-fixed flex items-center gap-1 group/link underline-offset-4 hover:underline" href="#contact" onclick="event.preventDefault(); event.stopPropagation(); document.getElementById('case-study-overlay').classList.remove('hidden'); document.getElementById('case-study-overlay').classList.remove('opacity-0'); document.getElementById('case-study-overlay').classList.add('opacity-100'); document.body.style.overflow='hidden';">
+<span class="">View Case Study</span>
+<span class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-[#16161c] rounded-2xl border border-white/10 hover:border-primary/50 transition-all duration-500 flex flex-col overflow-hidden shadow-2xl hover:-translate-y-1.5 relative cursor-pointer" onclick="document.getElementById('case-study-overlay').classList.remove('hidden'); document.getElementById('case-study-overlay').classList.remove('opacity-0'); document.getElementById('case-study-overlay').classList.add('opacity-100'); document.body.style.overflow='hidden';">
+<div class="relative h-80 md:h-80 overflow-hidden bg-surface-container"><img alt="Obsidian Identity luxury brand stationery" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjj9Mm9RSUUiIevELViUrSDi9YCzG47YgF2yJPMK36g3Ulm7RVjsA5XJiAM2aYXHeuUt5VU_s3H5AjUDN3Dk-JhPaUEYVs9oYPUvTqas3V3PE9rGJvuMh5jFtOnQnOOp0kxsOjI5wlKRgSgRzwf_Yt4KLZ8l_lFfAUi5JGmxvEEr9wg6guhDqO_mJ6RP1FcG1RqOAfYHFLn8B9Kb9gvGZcqZAlw1_eiQsF5iEaFpRhmQ_CDtJtSxPsBaF0k3W9Y9SOd4g5Hl0_YHH5QuM"><span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md border border-white/10 font-label-mono text-[10px] text-primary tracking-widest uppercase">[ 03 // PHYSICAL-DIGITAL ]</span><span class="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-black/60 backdrop-blur-md font-handwriting text-primary-fixed text-xs rotate-[3deg]">"350gsm cotton deckle"</span></div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center justify-between mb-2">
+<h3 class="font-headline-sm text-2xl font-serif text-on-surface group-hover:text-primary transition-colors">
+        Obsidian Identity
+      </h3>
+<span class="font-handwriting text-stone-400 text-sm">paris studio</span>
+</div>
+<p class="font-body-sm text-sm text-on-surface-variant leading-relaxed mb-6 flex-grow">
+      Haute-couture archival identity merging tactile blind deboss deckle papers with high-framerate dynamic WebGL typography.
+    </p>
+<div class="pt-4 border-t border-white/10 flex items-center justify-between font-label-mono text-xs">
+<span class="text-on-surface-variant font-medium">Role: Art Director</span>
+<a class="text-primary hover:text-primary-fixed flex items-center gap-1 group/link underline-offset-4 hover:underline" href="#contact" onclick="event.preventDefault(); event.stopPropagation(); document.getElementById('case-study-overlay').classList.remove('hidden'); document.getElementById('case-study-overlay').classList.remove('opacity-0'); document.getElementById('case-study-overlay').classList.add('opacity-100'); document.body.style.overflow='hidden';">
+<span class="">View Case Study</span>
+<span class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<div class="group bg-[#16161c] rounded-2xl border border-white/10 hover:border-primary/50 transition-all duration-500 flex flex-col overflow-hidden shadow-2xl hover:-translate-y-1.5 relative cursor-pointer" onclick="document.getElementById('case-study-overlay').classList.remove('hidden'); document.getElementById('case-study-overlay').classList.remove('opacity-0'); document.getElementById('case-study-overlay').classList.add('opacity-100'); document.body.style.overflow='hidden';"><div class="relative h-80 md:h-80 overflow-hidden bg-surface-container"><img alt="Monolith Engine 3D WebGL interface" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhFreZbmmA_vlpBXqQ1Stb-zCEAHHFMAvKpMHcXssNqOrvHmTn4iZknUibC-rQZpfHlsvnuHTHdosdz2s7O12QEldvbN7zbbcZyYHLY3BVM5x0rasOpZSjQy1xLuH1bxb9DIo-5YZR6oRv3HN3yEVqEV5uIps4c9pTnL8yDp5u3ZAO2jfm5-I9nsWIkir_Y9LeayfwenHDV-f1T5evDaQLfHBg6SuyymBrWPRH5g84wNM54a35HEEJ4nfoIgOkNHIUpRYhfjS-Crl49eM"><span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md border border-white/10 font-label-mono text-[10px] text-primary tracking-widest uppercase">[ 04 // INTERACTIVE 3D &amp; WEBGL ]</span><span class="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-black/60 backdrop-blur-md font-handwriting text-primary-fixed text-xs rotate-[-1.5deg]">"procedural fluid dynamics"</span></div><div class="p-6 flex flex-col flex-grow"><div class="flex items-center justify-between mb-2"><h3 class="font-headline-sm text-2xl font-serif text-on-surface group-hover:text-primary transition-colors">Monolith Engine</h3><span class="font-handwriting text-stone-400 text-sm">spring 2025</span></div><p class="font-body-sm text-sm text-on-surface-variant leading-relaxed mb-6 flex-grow">High-performance real-time WebGL engine for spatial architecture, multi-sensory physical simulations, and fluid digital atmospheres.</p><div class="pt-4 border-t border-white/10 flex items-center justify-between font-label-mono text-xs"><span class="text-on-surface-variant font-medium">Role: Lead Creative Technologist</span><a class="text-primary hover:text-primary-fixed flex items-center gap-1 group/link underline-offset-4 hover:underline" href="#contact" onclick="event.preventDefault(); event.stopPropagation(); document.getElementById('case-study-overlay').classList.remove('hidden'); document.getElementById('case-study-overlay').classList.remove('opacity-0'); document.getElementById('case-study-overlay').classList.add('opacity-100'); document.body.style.overflow='hidden';"><span class="">View Case Study</span><span class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">arrow_forward</span></a></div></div></div></div>
+<!-- ============================================================== -->
+<!-- PART B: TOOL STACK ARC & SPOTLIGHT FAN (COMPACT & CLEAN)       -->
+<!-- ============================================================== -->
+<div class="max-w-6xl mx-auto rounded-3xl bg-gradient-to-b from-[#14151b] via-[#101017] to-[#0c0d11] border border-white/10 p-6 sm:p-8 md:p-10 relative overflow-hidden shadow-[0_25px_70px_rgba(0,0,0,0.8)]" id="stack-section">
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[400px] spotlight-cone pointer-events-none opacity-80 animate-spotlight-pulse z-0"></div>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 w-[280px] h-16 bg-primary/20 blur-3xl pointer-events-none z-0"></div>
+<!-- Stage Header (Tightened spacing) -->
+<div class="relative z-10 text-center max-w-2xl mx-auto mb-5 sm:mb-6">
+<span class="font-label-mono text-xs text-primary/80 uppercase tracking-widest block mb-1.5">
+      My stack // Part B
+    </span>
+<h3 class="font-headline-md text-2xl sm:text-3xl lg:text-4xl text-on-surface font-bold tracking-tight uppercase mb-2">
+      Everything I know, unwrapped.
+    </h3>
+<p class="font-body-md text-on-surface-variant text-xs sm:text-sm">
+      Seventeen tools I know well, from the first sketch to the shipped build.
+    </p>
+<div class="flex items-center justify-center gap-3 mt-3.5">
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container/90 border border-primary/30 font-label-mono text-xs text-primary font-medium shadow-inner" id="gift-status-badge">[ TAP / CLICK BOX TO UNPACK ]</span>
+<button class="px-4 py-1.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 font-label-mono text-xs text-on-surface transition-all items-center gap-1.5 cursor-pointer shadow-md" id="gift-replay-btn" type="button">
+<span class="material-symbols-outlined text-sm text-primary">replay</span>
+<span class="">CLOSE / REPLAY</span>
+</button>
+</div>
+</div>
+<!-- 3D Perspective Arena (Compact height with all items emerging dynamically upon unbox) -->
+<div class="relative w-full h-[360px] sm:h-[390px] flex items-center justify-center perspective-1000 select-none z-10">
+<div class="absolute w-[440px] h-[440px] rounded-full bg-gradient-to-r from-primary/30 via-primary-container/20 to-transparent blur-[70px] pointer-events-none transition-all duration-1000 opacity-0 scale-50" id="gift-light-burst" style="opacity: 0; transform: scale(0.5);"></div>
+<div class="relative w-52 h-52 sm:w-60 sm:h-60 cursor-pointer transition-transform duration-700 ease-out preserve-3d group" id="gift-interactive-box" style="transform: scale(1) translateY(0px) rotateX(0deg);"><div class="relative w-full h-full rounded-2xl overflow-hidden shadow-[0_25px_60px_rgba(0,0,0,0.9),0_0_35px_rgba(243,198,104,0.15)] border border-primary/30 group-hover:scale-105 transition-all duration-700" id="box-main-body"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFIQFcqWD2Do1_nSQFzqXQ5H2Nnc3dScfZIpxamw-3e0l-en7ryd0H4GtEJ1a_br84n5hmSfnDfa-WlndK--MwpC6jSv4ecfsBG5kr6w7OJMV7TwDJijT63uVTXW108EAsSEhbWEaQ4v6-KRfOhA3Iru6Qh-0CAsrl_qFPq90g6C9XElbhX0V7qlHyMpr14-6YyhyYwW2HbPO9jkpJwHwK_FMbFff0NS9qzWyIDe27zDEbgXa6McWBnQ" alt="Luxury gift box wrapped in matte copper paper with black satin ribbon and bow" class="w-full h-full object-cover rounded-2xl transition-transform duration-700 group-hover:scale-110"><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none rounded-2xl"></div><div class="absolute bottom-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/10 font-label-mono text-[10px] text-primary/80 uppercase tracking-widest text-center pointer-events-none group-hover:text-primary transition-colors whitespace-nowrap">TAP TO UNPACK</div></div><div class="hidden" id="box-lid" style="transform: rotateX(0deg) translateY(0px) translateZ(0px);"></div><div class="hidden" id="ribbon-v" style="transform: scaleY(1);"></div><div class="hidden" id="ribbon-h" style="transform: scaleX(1);"></div><div class="absolute -bottom-6 left-1/2 -translate-x-1/2 w-56 h-8 bg-black/90 rounded-full blur-xl -z-10"></div></div>
+<!-- DYNAMIC UNBOXED TOOLS & CREATIVE ARTIFACT BADGES (HIDDEN INITIALLY, EMERGE ON CLICK) -->
+<div class="artifact-badge absolute w-44 sm:w-48 bg-[#18171f]/95 backdrop-blur-xl border border-primary/30 p-2.5 sm:p-3 rounded-xl shadow-[0_15px_35px_rgba(0,0,0,0.8)] pointer-events-none opacity-0 transition-all duration-700 ease-out flex items-center gap-2.5 z-30" id="art-midjourney" style="opacity: 0; pointer-events: none; transform: translate(0px, 0px) scale(0.3);">
+<div class="w-9 h-9 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-primary font-bold text-base">⛵</div>
+<div>
+<div class="font-headline-sm text-xs sm:text-sm font-semibold text-on-surface">Midjourney v6</div>
+<span class="font-label-mono text-[9px] sm:text-[10px] text-on-surface-variant uppercase">Spatial Viz</span>
+</div>
+</div>
+<div class="artifact-badge absolute w-48 sm:w-52 bg-[#18171f]/95 backdrop-blur-xl border border-primary/30 p-2.5 sm:p-3 rounded-xl shadow-[0_15px_35px_rgba(0,0,0,0.8)] pointer-events-none opacity-0 transition-all duration-700 ease-out flex items-center gap-2.5 z-30" id="art-claude" style="opacity: 0; pointer-events: none; transform: translate(0px, 0px) scale(0.3);">
+<div class="w-9 h-9 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-primary font-bold text-base">✳️</div>
+<div>
+<div class="font-headline-sm text-xs sm:text-sm font-semibold text-on-surface">Claude 3.7 Opus</div>
+<span class="font-label-mono text-[9px] sm:text-[10px] text-on-surface-variant uppercase">Architecture</span>
+</div>
+</div>
+<div class="artifact-badge absolute w-44 sm:w-48 bg-[#18171f]/95 backdrop-blur-xl border border-primary/30 p-2.5 sm:p-3 rounded-xl shadow-[0_15px_35px_rgba(0,0,0,0.8)] pointer-events-none opacity-0 transition-all duration-700 ease-out flex items-center gap-2.5 z-30" id="art-runway" style="opacity: 0; pointer-events: none; transform: translate(0px, 0px) scale(0.3);">
+<div class="w-9 h-9 rounded-lg bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-300 font-bold text-base">🎬</div>
+<div>
+<div class="font-headline-sm text-xs sm:text-sm font-semibold text-on-surface">Runway Gen-3</div>
+<span class="font-label-mono text-[9px] sm:text-[10px] text-on-surface-variant uppercase">Motion Cinema</span>
+</div>
+</div>
+<div class="artifact-badge absolute w-48 sm:w-52 bg-[#18171f]/95 backdrop-blur-xl border border-primary/30 p-2.5 sm:p-3 rounded-xl shadow-[0_15px_35px_rgba(0,0,0,0.8)] pointer-events-none opacity-0 transition-all duration-700 ease-out flex items-center gap-2.5 z-30" id="art-threejs" style="opacity: 0; pointer-events: none; transform: translate(0px, 0px) scale(0.3);">
+<div class="w-9 h-9 rounded-lg bg-orange-500/10 border border-orange-500/20 flex items-center justify-center text-orange-400 font-bold text-base">🧊</div>
+<div>
+<div class="font-headline-sm text-xs sm:text-sm font-semibold text-on-surface">Blender + WebGL</div>
+<span class="font-label-mono text-[9px] sm:text-[10px] text-on-surface-variant uppercase">3D Realtime</span>
+</div>
+</div>
+<div class="artifact-badge absolute w-44 sm:w-48 bg-[#18171f]/95 backdrop-blur-xl border border-primary/30 p-2.5 sm:p-3 rounded-xl shadow-[0_15px_35px_rgba(0,0,0,0.8)] pointer-events-none opacity-0 transition-all duration-700 ease-out flex items-center gap-2.5 z-30" id="art-chatgpt" style="opacity: 0; pointer-events: none; transform: translate(0px, 0px) scale(0.3);">
+<div class="w-9 h-9 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-300 font-bold text-base">🌀</div>
+<div>
+<div class="font-headline-sm text-xs sm:text-sm font-semibold text-on-surface">GPT-4o Engine</div>
+<span class="font-label-mono text-[9px] sm:text-[10px] text-on-surface-variant uppercase">Sensory Nodes</span>
+</div>
+</div>
+<div class="artifact-badge absolute w-46 sm:w-50 bg-[#18171f]/95 backdrop-blur-xl border border-primary/30 p-2.5 sm:p-3 rounded-xl shadow-[0_15px_35px_rgba(0,0,0,0.8)] pointer-events-none opacity-0 transition-all duration-700 ease-out flex items-center gap-2.5 z-30" id="art-figma" style="opacity: 0; pointer-events: none; transform: translate(0px, 0px) scale(0.3);">
+<div class="w-9 h-9 rounded-lg bg-rose-500/10 border border-rose-500/20 flex items-center justify-center text-rose-300 font-bold text-base">❖</div>
+<div>
+<div class="font-headline-sm text-xs sm:text-sm font-semibold text-on-surface">Figma Tokens</div>
+<span class="font-label-mono text-[9px] sm:text-[10px] text-on-surface-variant uppercase">System Craft</span>
+</div>
+</div>
+<!-- Additional Core Stack Tool Badges Bursting Outwards -->
+<div class="artifact-badge absolute px-3 py-1.5 bg-[#18171f]/95 backdrop-blur-xl border border-white/15 rounded-xl shadow-[0_12px_30px_rgba(0,0,0,0.8)] pointer-events-none opacity-0 transition-all duration-700 ease-out flex items-center gap-2 z-30" id="art-vercel" style="opacity: 0; pointer-events: none; transform: translate(0px, 0px) scale(0.3);">
+<span class="w-6 h-6 rounded-lg bg-white/10 text-white flex items-center justify-center font-bold text-xs">▲</span>
+<span class="font-label-mono text-xs text-stone-200 font-semibold">Vercel</span>
+</div>
+<div class="artifact-badge absolute px-3 py-1.5 bg-[#18171f]/95 backdrop-blur-xl border border-white/15 rounded-xl shadow-[0_12px_30px_rgba(0,0,0,0.8)] pointer-events-none opacity-0 transition-all duration-700 ease-out flex items-center gap-2 z-30" id="art-supabase" style="opacity: 0; pointer-events: none; transform: translate(0px, 0px) scale(0.3);">
+<span class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs">⚡</span>
+<span class="font-label-mono text-xs text-stone-200 font-semibold">Supabase</span>
+</div>
+<div class="artifact-badge absolute px-3 py-1.5 bg-[#18171f]/95 backdrop-blur-xl border border-white/15 rounded-xl shadow-[0_12px_30px_rgba(0,0,0,0.8)] pointer-events-none opacity-0 transition-all duration-700 ease-out flex items-center gap-2 z-30" id="art-protopie" style="opacity: 0; pointer-events: none; transform: translate(0px, 0px) scale(0.3);">
+<span class="w-6 h-6 rounded-lg bg-pink-500/20 text-pink-400 flex items-center justify-center font-bold text-xs">◐</span>
+<span class="font-label-mono text-xs text-stone-200 font-semibold">ProtoPie</span>
+</div>
+<div class="artifact-badge absolute px-3 py-1.5 bg-[#18171f]/95 backdrop-blur-xl border border-white/15 rounded-xl shadow-[0_12px_30px_rgba(0,0,0,0.8)] pointer-events-none opacity-0 transition-all duration-700 ease-out flex items-center gap-2 z-30" id="art-xcode" style="opacity: 0; pointer-events: none; transform: translate(0px, 0px) scale(0.3);">
+<span class="w-6 h-6 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold text-xs">🛠️</span>
+<span class="font-label-mono text-xs text-stone-200 font-semibold">Xcode</span>
+</div>
+</div>
+<div class="text-center mt-2 flex flex-col items-center gap-0.5 relative z-10">
+<span class="font-handwriting text-primary text-base sm:text-lg rotate-[-1deg]">✨ Curiosity rewarded: tap the coffer to unbox our everyday creative stack into orbit</span>
+<span class="font-label-mono text-[10px] sm:text-[11px] text-on-surface-variant/70">Physical-digital atelier toolkit // Crafted with care</span>
+</div>
+</div>
+</section>
+<!-- ============================================================== -->
+<!-- ORGANIC / TORN PAPER SILHOUETTE SEPARATOR                      -->
+<!-- ============================================================== -->
+<div class="relative w-full overflow-hidden leading-none z-20 -mb-1 select-none pointer-events-none torn-paper-edge">
+<svg class="w-full h-10 md:h-14 text-[#1a171d] translate-y-1 transform scale-y-[-1]" fill="currentColor" preserveAspectRatio="none" viewBox="0 0 1440 50">
+<path d="M0,0 L28,16 L56,6 L94,22 L132,10 L170,24 L210,8 L250,22 L290,12 L330,26 L370,10 L410,24 L450,12 L490,26 L530,10 L570,22 L610,8 L650,24 L690,12 L730,26 L770,10 L810,24 L850,8 L890,22 L930,12 L970,26 L1010,10 L1050,24 L1090,8 L1130,22 L1170,12 L1210,24 L1250,8 L1290,22 L1330,10 L1370,24 L1410,8 L1440,20 L1440,50 L0,50 Z"></path>
+</svg>
+<svg class="w-full h-9 md:h-12 text-[#121115] -mt-8 md:-mt-10 relative z-10 transform scale-y-[-1]" fill="currentColor" preserveAspectRatio="none" viewBox="0 0 1440 44">
+<path d="M0,0 L35,12 L70,4 L110,18 L150,6 L190,20 L230,8 L270,18 L310,6 L350,18 L390,8 L430,20 L470,6 L510,18 L550,8 L590,20 L630,6 L670,18 L710,8 L750,20 L790,6 L830,18 L870,8 L910,20 L950,6 L990,18 L1030,8 L1070,20 L1110,6 L1150,18 L1190,8 L1230,20 L1270,6 L1310,18 L1350,8 L1390,18 L1440,8 L1440,44 L0,44 Z"></path>
+</svg>
+</div>
+<!-- ============================================================== -->
+<!-- 3. SECTION 3: ABOUT ME SCRAPBOOK DASHBOARD                     -->
+<!-- ============================================================== -->
+<section class="relative py-28 px-4 sm:px-8 md:px-12 lg:px-16 bg-[#121115] z-10 border-t border-white/5" id="about">
+<div class="max-w-7xl mx-auto mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-white/10 pb-8">
+<div>
+<span class="font-label-mono text-xs text-primary flex items-center gap-2 mb-2 uppercase tracking-widest">
+<span class="material-symbols-outlined text-[16px]">push_pin</span>
+          [ SECTION 3 // TACTILE PROCESS ]
+        </span>
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl text-on-surface uppercase tracking-tight">
+          The Studio Scrapbook
+        </h2>
+</div>
+<p class="font-body-md text-on-surface-variant max-w-md text-sm sm:text-base leading-relaxed">
+        A glimpse behind the design work: candid memories, favorite tunes, concert nights, and passions off the clock.
+      </p>
+</div>
+<!-- AUTHENTIC WARM CORKBOARD PINBOARD SURFACE -->
+<div class="max-w-7xl mx-auto rounded-[32px] p-6 sm:p-10 md:p-12 corkboard-warm border-[8px] sm:border-[10px] border-[#916b47] relative min-h-[820px] md:min-h-[880px] overflow-hidden select-none">
+<div class="absolute inset-0 rounded-[22px] pointer-events-none border border-white/15"></div>
+<div class="relative w-full h-full min-h-[760px] md:min-h-[800px]"><!-- ROW 1 (TOP) - THREE CARDS: Notebook (Left), Me Mid-Laugh (Center), First Gift From Dad (Right) -->
+<!-- 1. Center-Left Notebook Paper: Off the Clock -->
+<div class="scrapbook-card absolute top-6 left-3 sm:left-6 md:left-8 w-[280px] sm:w-[320px] md:w-[340px] lined-notebook-sheet p-5 sm:p-6 pt-6 rounded-sm rotate-[-1deg] transition-all duration-300 hover:rotate-0 hover:scale-[1.02] hover:z-40 z-20 shadow-2xl">
+<div class="pin-3d pin-blue -top-2 left-1/2 -translate-x-1/2"></div>
+<div class="pl-5 mb-1">
+<span class="font-label-mono text-[10px] sm:text-[11px] font-bold text-red-600 tracking-[0.2em] uppercase">OFF THE CLOCK</span>
+</div>
+<h3 class="pl-5 text-lg sm:text-xl md:text-2xl font-extrabold text-stone-900 leading-tight tracking-tight mb-2.5">Hi, I’m shivani. Not <br class="hidden sm:inline">the work version.</h3>
+<div class="pl-5 mb-2.5">
+<h4 class="text-xs sm:text-sm font-semibold text-stone-900 mb-1 font-body-md">Things I can’t stop doing</h4>
+<ul class="space-y-1 text-xs text-stone-700 font-body-md leading-relaxed">
+<li class="flex items-start gap-2"><span class="text-stone-900 text-sm leading-none">•</span><span class="">Govt. exams preparations</span></li>
+<li class="flex items-start gap-2"><span class="text-stone-900 text-sm leading-none">•</span><span class="">Thinking about how everyone feels</span></li>
+<li class="flex items-start gap-2"><span class="text-stone-900 text-sm leading-none">•</span><span class="">Comparing myself to others</span></li>
+<li class="flex items-start gap-2"><span class="text-stone-900 text-sm leading-none">•</span><span class="">Trying only one way to find goals</span></li>
+</ul>
+</div>
+<div class="pl-5 pb-1">
+<h4 class="text-xs sm:text-sm font-semibold text-stone-900 mb-1 font-body-md">When I’m not in Figma</h4>
+<ul class="space-y-1 text-xs text-stone-700 font-body-md leading-relaxed">
+<li class="flex items-start gap-2"><span class="text-stone-900 text-sm leading-none">•</span><span class="">Thinking about the friction point where users pause</span></li>
+<li class="flex items-start gap-2"><span class="text-stone-900 text-sm leading-none">•</span><span class="">Asking “but why?” about everything in reach</span></li>
+</ul>
+</div>
+</div>
+<!-- 2. Top-Center Polaroid: Portrait (Me Mid-Laugh) -->
+<div class="scrapbook-card absolute top-6 left-1/2 -translate-x-1/2 w-48 sm:w-56 md:w-60 polaroid-frame p-2.5 pb-4 rounded-sm rotate-[1deg] transition-all duration-300 hover:rotate-0 hover:scale-105 hover:z-40 cursor-pointer z-20 shadow-2xl">
+<div class="pin-3d pin-red -top-2 left-1/2 -translate-x-1/2"></div>
+<div class="h-44 sm:h-52 md:h-56 w-full bg-stone-900 overflow-hidden mb-2 relative shadow-inner rounded-xs">
+<img alt="Shivani, probably mid-laugh" class="w-full h-full object-cover object-center filter saturate-[0.98] contrast-[1.05]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPkIf4-V2xexe9re4eQqW5790Ubc6cpW5dKyKmfA-g0rZbNC5mSWwEChfFeY391pyzTA4jnBXagZ9LyjFD5HNbwG_Tn5SuqlalzHvoNyu8lEDdxnP9B3PSZY4lgLX6DibfcytYLBRRXgsZay4m2xQ73FyCXXv7VSESjMnmZWUAnLMLZWSnEK8tDDkL9qUIvCG-SKYqC0fOUGLJGGkzMOZVkU1Bn9rPDBikaCOLJ3ZvCSOdes9ds_tHpcHeyI2mdvnZGcB-9Kz1dJNtvcQ">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none"></div>
+</div>
+<div class="font-handwriting text-stone-800 text-sm sm:text-base font-semibold text-center tracking-normal leading-tight">me, probably mid-laugh</div>
+</div>
+<!-- 3. Top-Right Polaroid: Father's Gift Phone -->
+<div class="scrapbook-card absolute top-6 right-3 sm:right-6 md:right-8 w-40 sm:w-48 md:w-52 polaroid-frame p-2.5 pb-4 rounded-sm rotate-[2deg] transition-all duration-300 hover:rotate-0 hover:scale-105 hover:z-40 cursor-pointer z-20 shadow-xl">
+<div class="pin-3d pin-purple -top-2 left-1/2 -translate-x-1/2"></div>
+<div class="h-40 sm:h-48 md:h-52 w-full bg-stone-100 overflow-hidden mb-2.5 relative flex items-center justify-center p-2 border border-stone-200 rounded-xs">
+<img alt="Samsung Galaxy A31 Prism Crush Blue backside" class="w-full h-full object-cover rounded-xs filter contrast-[1.04]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARJom1ulSRw8VglYvH3c6g1vaK2iWFu4yytJlA4D54oOog2D5apLkITBgtqhGioTQ_pQggckJKEgBOSCEkeP96Wj49uzySC-qAHegupSi_77JoggIT5HKwkX5RqzpZjxu6Tx3pDYmughsDMESbfq5P9nuNIx6t2_r6AiFhe2UIgMdnRPUIro7KMeuYjlMg0TDvrSjYZNcP62SdVChvBIIwuw3RgHuNvbXNJGrRKDRVPhNve9g3ndNwIg">
+</div>
+<div class="font-handwriting text-stone-800 text-xs sm:text-sm font-medium text-center leading-tight">first gift from <br>my father</div>
+</div>
+<!-- ROW 2 (BOTTOM) - FOUR CARDS EQUALLY SPACED WITH AMPLE MARGINS AND ZERO OVERLAP -->
+<!-- 4. Bottom Col 1: Case Study Wireframe / Notes -->
+<div class="scrapbook-card absolute bottom-6 left-2 sm:left-4 md:left-6 polaroid-frame p-2.5 pb-4 rounded-sm rotate-[-1.5deg] transition-all duration-300 hover:rotate-0 hover:scale-105 hover:z-40 cursor-pointer z-20 shadow-xl w-44 sm:w-50 md:w-52">
+<div class="pin-3d pin-yellow -top-2 left-1/2 -translate-x-1/2"></div>
+<div class="w-full bg-stone-900 overflow-hidden mb-2 relative shadow-inner rounded-xs h-36 sm:h-44 md:h-46">
+<img alt="Book / night moments" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnocD7ncKKA9Hjhk9r6eZNBDmjNtctmlh53oPWOlQcp1_7C9V563zJgXzu1EMciGMv8iEZQg6sGuCh9nArJRkNLH2xV7LAVtuVLMBlqAwx-5SB4zFjCEfsapJmBRYN6dhMo-5dIHpXeMktDrD3qvxjuzmhY0obNsc9P4o2EHoLGI_9cqxm3GNmD9wVxgIiAWeQIjKDbcBG3AXdW64QFpBX5SjERg_QmpA_Cn0Qcwv8vxLtBJYF3p4Pb1c2YRn8_WXrEG7YHuyGip-yXpM">
+</div>
+<div class="font-handwriting text-stone-800 text-xs sm:text-sm text-center leading-tight">the point in my casestudy where i was confused</div>
+</div>
+<!-- 5. Bottom Col 2: Late Night Prototype Doraemon -->
+<div class="scrapbook-card absolute bottom-6 left-[28%] md:left-[29%] -translate-x-1/4 w-44 sm:w-50 md:w-52 polaroid-frame p-2.5 pb-4 rounded-sm rotate-[1.5deg] transition-all duration-300 hover:rotate-0 hover:scale-105 hover:z-40 cursor-pointer z-20 shadow-xl">
+<div class="pin-3d pin-blue -top-2 left-1/2 -translate-x-1/2"></div>
+<div class="h-36 sm:h-44 md:h-46 w-full bg-stone-900 overflow-hidden mb-2 relative shadow-inner rounded-xs">
+<img alt="Cozy aesthetic polaroid snapshot photo of a modern laptop open on a wooden desk, displaying cute colorful Doraemon cartoon animation visual on the screen" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRfU5HM4QZRSMfLXXz46Ed1BbnfZBcoV4BBGgQ4knHIIZCJaW07Rr6Rqabbvw2CtVKYBmuCOJWDyDSl7BgWrs0NU6j1Gq5Ps07vSuzlHPoH5rkTc4-050clGVDq35sFIL5qWo0zFNdJv2Jgm2D6iWk-OiJdfxouC4vfF4FBGJ7i3rrobSaEtmbQ4rJUyYJ4HpRK5LnkyStCblWkzpJQLqBKCETaUOrw6UQBbpnpUfSl8LA4Eu7aSOECw">
+</div>
+<div class="font-handwriting text-stone-800 text-xs sm:text-sm text-center leading-tight">late night prototype</div>
+</div>
+<!-- 6. Bottom Col 3: Bhagavad Gita Book & Tea Polaroid using IMAGE_5 -->
+<div class="scrapbook-card absolute bottom-6 left-[58%] md:left-[59%] -translate-x-1/4 w-44 sm:w-50 md:w-52 polaroid-frame p-2.5 pb-4 rounded-sm rotate-[-1deg] transition-all duration-300 hover:rotate-0 hover:scale-105 hover:z-40 cursor-pointer z-20 shadow-xl">
+<div class="pin-3d pin-yellow -top-2 left-1/2 -translate-x-1/2"></div>
+<div class="h-36 sm:h-44 md:h-46 w-full bg-stone-900 overflow-hidden mb-2 relative shadow-inner rounded-xs">
+<img alt="The Bhagavad Gita - warm ambient reading corner on desk" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1VlFhqAEtkB1Ky7KYEXHBoFyW3ztmLLSovupXX1-TChT1Xv3A-YDBbinTlxo7UYXxKbG1eIl3_DJWapfv1KxDduFA4daZ_ZsQ4vwJKfxNPgYZaevPfherbNWbwPSG_xMwv3Fg7CaOeu1K_8k1Q3SApfYkq1QRTc2rONcORO77ofIsvsdtDMVjKI_MU2TZ-F0ko7lVEvi-7Z8KYvNLB9VYyUppx6UiUDLnrzx_9QKvy4A3oEqTHltLOYxQk">
+</div>
+<div class="font-handwriting text-stone-800 text-xs sm:text-sm text-center leading-tight">daily anchor &amp; solace</div>
+</div>
+<!-- 7. Bottom Col 4: Studio Drums Session -->
+<div class="scrapbook-card absolute bottom-6 right-2 sm:right-4 md:right-6 w-44 sm:w-50 md:w-52 polaroid-frame p-2.5 pb-4 rounded-sm rotate-[1.5deg] transition-all duration-300 hover:rotate-0 hover:scale-105 hover:z-40 cursor-pointer z-20 shadow-xl">
+<div class="pin-3d pin-green -top-2 left-1/2 -translate-x-1/2"></div>
+<div class="h-36 sm:h-44 md:h-46 w-full bg-stone-900 overflow-hidden mb-2 relative shadow-inner rounded-xs">
+<img alt="Drum kit in studio room" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgdkQhR7ZPhnR0Zf_DitZAn_ejASf5heDo677c0sW5SYXtYtkc1761oIM_ngRCvm9Co5hASejn0GQSL_W-2hzCTkd6vLgP5yNYw0_oPFeTsiMfoPveGVXXt-lcDmSa-7QO_hXDLP18DjKUVKkeQEulY-zo9sHxahibxSU2739_8DhixDyXKlXdJOvkJ9GNRUDVCQ2pfcWjnbVx0Oglj1ShLP0DqLI7QA65x-ivHwWeK18Ub8nHU4s-TQ">
+</div>
+<div class="font-handwriting text-stone-800 text-xs sm:text-sm text-center leading-tight">studio rhythm session</div>
+</div></div>
+</div><div class="max-w-7xl mx-auto mt-20 pt-16 border-t border-white/10 relative" id="journey-timeline"><div class="relative w-full rounded-3xl bg-[#0e0e12]/95 border border-white/10 p-6 sm:p-10 lg:p-12 overflow-hidden shadow-[0_25px_70px_rgba(0,0,0,0.85)]">
+  <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-gradient-to-b from-primary/15 via-primary-container/5 to-transparent blur-[120px] pointer-events-none"></div>
+
+  <!-- Section Header -->
+  <div class="relative z-10 text-center max-w-3xl mx-auto mb-8 sm:mb-10">
+    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container border border-primary/30 font-label-mono text-[11px] text-primary tracking-widest uppercase mb-4 shadow-inner">
+      <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+      [ BENCHMARK CAPABILITY // PROGRESSIVE JOURNEY ]
+    </div>
+    <h3 class="font-display-xl text-3xl sm:text-4xl md:text-5xl lg:text-[54px] text-white font-bold tracking-tight uppercase leading-[1.08] mb-3">
+      THE MAJESTIC PELICAN EXPEDITION
+    </h3>
+    <p class="font-body-md text-stone-300 text-sm sm:text-base md:text-lg font-light leading-relaxed max-w-2xl mx-auto">
+      A kinetic expedition across educational roots, design epiphanies, and product mastery. Watch the cyclist ride the sine wave or scrub across milestones.
+    </p>
+  </div>
+
+  <!-- Scrubber & Journey Controls Bar -->
+  <div class="relative z-20 max-w-4xl mx-auto mb-6 flex flex-wrap items-center justify-between gap-4 p-3 sm:p-4 rounded-2xl bg-[#16161c] border border-white/10 shadow-lg">
+    <div class="flex items-center gap-2">
+      <button type="button" id="journey-play-btn" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary text-stone-950 font-label-mono text-xs font-bold hover:bg-[#fabc4d] transition-all cursor-pointer shadow-md">
+        <span class="material-symbols-outlined text-sm font-bold" id="journey-play-icon">pause</span>
+        <span id="journey-play-label" class="">PAUSE</span>
+      </button>
+      <button type="button" id="journey-reset-btn" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container border border-white/10 text-stone-300 hover:text-white font-label-mono text-xs transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-sm">replay</span>
+        <span class="">REPLAY</span>
+      </button>
+    </div>
+
+    <!-- Quick Milestone Jump Pills -->
+    <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto">
+      <button type="button" data-stop="0" class="journey-step-btn px-2.5 py-1 rounded-full bg-surface-container border border-white/10 font-label-mono text-xs text-stone-400 hover:text-primary hover:border-primary/40 transition-all cursor-pointer" style="animation-delay: 2049ms;">
+        01 · School
+      </button>
+      <button type="button" data-stop="1" class="journey-step-btn px-2.5 py-1 rounded-full bg-surface-container border border-primary/40 font-label-mono text-xs text-primary font-semibold hover:border-primary transition-all cursor-pointer" style="animation-delay: 2049ms;">
+        02 · University
+      </button>
+      <button type="button" data-stop="2" class="journey-step-btn px-2.5 py-1 rounded-full bg-surface-container border border-white/10 font-label-mono text-xs text-stone-400 hover:text-primary hover:border-primary/40 transition-all cursor-pointer" style="animation-delay: 2049ms;">
+        03 · UI/UX
+      </button>
+      <button type="button" data-stop="3" class="journey-step-btn px-2.5 py-1 rounded-full bg-surface-container border border-white/10 font-label-mono text-xs text-stone-400 hover:text-primary hover:border-primary/40 transition-all cursor-pointer" style="animation-delay: 2049ms;">
+        04 · Product
+      </button>
+    </div>
+
+    <div class="flex items-center gap-2 font-label-mono text-xs text-primary">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span id="journey-live-phase" class="">PHASE 02: MECHANICAL SYSTEMS</span>
+    </div>
+  </div>
+
+  <!-- Interactive Kinetic Sine-Wave Canvas -->
+  <div class="relative z-10 w-full rounded-2xl bg-gradient-to-b from-[#13121b] via-[#101016] to-[#0a0a0f] border border-white/15 p-4 sm:p-6 shadow-[0_20px_50px_rgba(0,0,0,0.9)] overflow-hidden">
+    <svg id="journey-canvas" viewBox="0 0 1000 460" class="w-full h-auto max-h-[520px] overflow-visible select-none">
+      <defs>
+        <linearGradient id="trailGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#fabc4d" stop-opacity="0.1"></stop>
+          <stop offset="60%" stop-color="#fabc4d" stop-opacity="0.9"></stop>
+          <stop offset="100%" stop-color="#ffdead" stop-opacity="1"></stop>
+        </linearGradient>
+        <linearGradient id="skyGlow" x1="0%" y1="100%" x2="0%" y2="0%">
+          <stop offset="0%" stop-color="#fabc4d" stop-opacity="0.0"></stop>
+          <stop offset="100%" stop-color="#fabc4d" stop-opacity="0.15"></stop>
+        </linearGradient>
+        <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="6" result="blur"></feGaussianBlur>
+          <feMerge>
+            <feMergeNode in="blur"></feMergeNode>
+            <feMergeNode in="SourceGraphic"></feMergeNode>
+          </feMerge>
+        </filter>
+      </defs>
+
+      <!-- Ambient Horizon Stars & Twilight Moon -->
+      <circle cx="860" cy="80" r="34" fill="#ffe7a3" opacity="0.85" filter="url(#glow)"></circle>
+      <circle cx="860" cy="80" r="52" fill="#fabc4d" opacity="0.2"></circle>
+      <path d="M 0,390 L 1000,390" stroke="rgba(255,255,255,0.08)" stroke-width="2" stroke-dasharray="4,8"></path>
+
+      <!-- Full Sine wave base guide path -->
+      <path id="journey-base-path" d="M 50,330 C 130,330 180,130 290,130 C 400,130 450,330 560,330 C 670,330 720,130 830,130 C 910,130 950,220 970,220" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="4" stroke-linecap="round"></path>
+
+      <!-- Dynamic luminous trail path -->
+      <path id="journey-trail-path" d="M 50,330 C 130,330 180,130 290,130 C 400,130 450,330 560,330 C 670,330 720,130 830,130 C 910,130 950,220 970,220" fill="none" stroke="url(#trailGrad)" stroke-width="5" stroke-linecap="round" filter="url(#glow)" stroke-dasharray="1200" stroke-dashoffset="1200" style="stroke-dasharray: 1191.7; stroke-dashoffset: 931.867;"></path>
+
+      <!-- Milestone Anchors on Curve -->
+      <!-- M1: School (Valley 1) -->
+      <g id="marker-m1" class="cursor-pointer transition-all duration-300" transform="translate(50, 330)">
+        <circle r="16" fill="#fabc4d" opacity="0.25" class="animate-ping"></circle>
+        <circle r="9" fill="#fabc4d" stroke="#131317" stroke-width="2"></circle>
+        <text y="26" text-anchor="middle" fill="#fabc4d" font-size="11" font-family="Plus Jakarta Sans" font-weight="700">01 · School</text>
+      </g>
+
+      <!-- M2: Barkatullah Univ (Crest 1) -->
+      <g id="marker-m2" class="cursor-pointer transition-all duration-300" transform="translate(290, 130)">
+        <circle r="9" fill="#353439" stroke="#fabc4d" stroke-width="2"></circle>
+        <text y="-18" text-anchor="middle" fill="#d4c4b0" font-size="11" font-family="Plus Jakarta Sans" font-weight="600">02 · University</text>
+      </g>
+
+      <!-- M3: UI/UX Skills (Valley 2) -->
+      <g id="marker-m3" class="cursor-pointer transition-all duration-300" transform="translate(560, 330)">
+        <circle r="9" fill="#353439" stroke="#fabc4d" stroke-width="2"></circle>
+        <text y="26" text-anchor="middle" fill="#d4c4b0" font-size="11" font-family="Plus Jakarta Sans" font-weight="600">03 · UI/UX</text>
+      </g>
+
+      <!-- M4: Product Design (Crest 2) -->
+      <g id="marker-m4" class="cursor-pointer transition-all duration-300" transform="translate(830, 130)">
+        <circle r="9" fill="#353439" stroke="#fabc4d" stroke-width="2"></circle>
+        <text y="-18" text-anchor="middle" fill="#d4c4b0" font-size="11" font-family="Plus Jakarta Sans" font-weight="600">04 · Product</text>
+      </g>
+
+      <!-- Pelican Cyclist Rig with Animated Wheels & Pedals -->
+      <g id="pelican-cyclist-rig" transform="translate(230.4047088623047, 150.85423278808594) rotate(-26.389135541875305)">
+        <!-- Drop Shadow on ground -->
+        <ellipse cx="0" cy="28" rx="34" ry="7" fill="rgba(0,0,0,0.6)"></ellipse>
+
+        <!-- Bicycle Frame -->
+        <g id="bike-group">
+          <!-- Wheels -->
+          <g transform="translate(-26, 12) rotate(315)" id="wheel-rear">
+            <circle r="16" fill="none" stroke="#fabc4d" stroke-width="3"></circle>
+            <circle r="4" fill="#ffdead"></circle>
+            <line x1="-16" y1="0" x2="16" y2="0" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"></line>
+            <line x1="0" y1="-16" x2="0" y2="16" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"></line>
+          </g>
+          <g transform="translate(26, 12) rotate(315)" id="wheel-front">
+            <circle r="16" fill="none" stroke="#fabc4d" stroke-width="3"></circle>
+            <circle r="4" fill="#ffdead"></circle>
+            <line x1="-16" y1="0" x2="16" y2="0" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"></line>
+            <line x1="0" y1="-16" x2="0" y2="16" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"></line>
+          </g>
+          <!-- Chassis Tubes -->
+          <line x1="-26" y1="12" x2="-3" y2="10" stroke="#e5a93c" stroke-width="3.5" stroke-linecap="round"></line>
+          <line x1="-3" y1="10" x2="26" y2="12" stroke="#e5a93c" stroke-width="3.5" stroke-linecap="round"></line>
+          <line x1="-3" y1="10" x2="-12" y2="-7" stroke="#e5a93c" stroke-width="3.5" stroke-linecap="round"></line>
+          <line x1="-12" y1="-7" x2="18" y2="-8" stroke="#e5a93c" stroke-width="3.5" stroke-linecap="round"></line>
+          <line x1="18" y1="-8" x2="26" y2="12" stroke="#e5a93c" stroke-width="3.5" stroke-linecap="round"></line>
+          <!-- Handlebar & Stem -->
+          <line x1="18" y1="-8" x2="20" y2="-18" stroke="#d1cfcc" stroke-width="3" stroke-linecap="round"></line>
+          <path d="M 14,-20 L 23,-18 L 26,-15" fill="none" stroke="#ffc665" stroke-width="3" stroke-linecap="round"></path>
+          <!-- Saddle -->
+          <path d="M -18,-9 C -14,-11 -8,-9 -4,-9" fill="none" stroke="#ffdead" stroke-width="4" stroke-linecap="round"></path>
+        </g>
+
+        <!-- The Pelican Character -->
+        <g id="pelican-character" transform="translate(-4, -14)">
+          <!-- Torso & Feathers -->
+          <ellipse cx="4" cy="-12" rx="16" ry="13" fill="#f7f9fa" stroke="#353439" stroke-width="1.5"></ellipse>
+          <!-- Sailor Scarf -->
+          <path d="M 12,-16 Q 16,-8 22,-9 Q 15,-5 11,-10 Z" fill="#e53935"></path>
+          <path d="M 5,-17 L 16,-17 L 13,-12 Z" fill="#ff8f00"></path>
+          <!-- Pelican Neck & Head -->
+          <path d="M 10,-18 Q 16,-28 17,-36 Q 10,-32 8,-22 Z" fill="#f7f9fa" stroke="#353439" stroke-width="1.5"></path>
+          <circle cx="17" cy="-36" r="9" fill="#f7f9fa" stroke="#353439" stroke-width="1.5"></circle>
+          <!-- Eye -->
+          <circle cx="19" cy="-38" r="2.5" fill="#131317"></circle>
+          <circle cx="19.8" cy="-38.8" r="0.8" fill="#ffffff"></circle>
+          <!-- Beak & Gular Pouch -->
+          <path d="M 23,-37 C 36,-38 48,-35 52,-32 C 46,-24 30,-21 21,-29 Z" fill="#fabc4d" stroke="#c58c28" stroke-width="1.5"></path>
+          <!-- Sailor Cap -->
+          <path d="M 10,-43 C 14,-48 23,-48 26,-43 Z" fill="#004182"></path>
+          <line x1="8" y1="-42" x2="28" y2="-42" stroke="#fabc4d" stroke-width="2"></line>
+          <!-- Wings & Steering Arm -->
+          <path d="M -1,-14 Q 8,-12 21,-7" fill="none" stroke="#d1cfcc" stroke-width="4" stroke-linecap="round"></path>
+          <!-- Leg / Pedal link -->
+          <line id="pelican-leg" x1="0" y1="-2" x2="-3" y2="10" stroke="#fabc4d" stroke-width="3" stroke-linecap="round"></line>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Dynamic Milestone Narrative Cards Deck -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8 relative z-10" id="journey-cards-grid">
+    <!-- Card 1 -->
+    <div class="journey-card p-5 rounded-2xl bg-[#16161c] border border-white/10 opacity-70 hover:opacity-100 transition-all duration-300" data-step="0">
+      <div class="flex items-center justify-between mb-2">
+        <span class="px-2.5 py-0.5 rounded-full bg-primary/20 text-primary font-label-mono text-xs font-bold">01 · 2018</span>
+        <span class="text-xs font-handwriting text-primary">Valleys of curiosity</span>
+      </div>
+      <h4 class="font-headline-sm text-lg text-white font-bold mb-1.5">Completed School · CBSE</h4>
+      <p class="font-body-sm text-xs text-on-surface-variant leading-relaxed">
+        Formative foundation in physics, mechanical logic, and analytical problem solving before discovering digital product systems.
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="journey-card p-5 rounded-2xl bg-[#16161c] border-2 border-primary shadow-xl scale-[1.02] transition-all duration-300" data-step="1">
+      <div class="flex items-center justify-between mb-2">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container text-stone-300 font-label-mono text-xs font-bold">02 · 2022</span>
+        <span class="text-xs font-handwriting text-stone-400">First crest peak</span>
+      </div>
+      <h4 class="font-headline-sm text-lg text-white font-bold mb-1.5">Barkatullah University</h4>
+      <p class="font-body-sm text-xs text-on-surface-variant leading-relaxed">
+        Mechanical engineering degree with emphasis on systems design, fluid thermodynamics, and modular kinematics.
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="journey-card p-5 rounded-2xl bg-[#16161c] border border-white/10 opacity-70 hover:opacity-100 transition-all duration-300" data-step="2">
+      <div class="flex items-center justify-between mb-2">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container text-stone-300 font-label-mono text-xs font-bold">03 · 2023</span>
+        <span class="text-xs font-handwriting text-stone-400">The pivot valley</span>
+      </div>
+      <h4 class="font-headline-sm text-lg text-white font-bold mb-1.5">UI/UX Design · IIM SKILLS</h4>
+      <p class="font-body-sm text-xs text-on-surface-variant leading-relaxed">
+        Rigorous immersion into user research, wireframing, design tokens, micro-interactions, and visual architecture.
+      </p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="journey-card p-5 rounded-2xl bg-[#16161c] border border-white/10 opacity-70 hover:opacity-100 transition-all duration-300" data-step="3">
+      <div class="flex items-center justify-between mb-2">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container text-stone-300 font-label-mono text-xs font-bold">04 · 2024—Present</span>
+        <span class="text-xs font-handwriting text-stone-400">Peak flight</span>
+      </div>
+      <h4 class="font-headline-sm text-lg text-white font-bold mb-1.5">Product Design Journey</h4>
+      <p class="font-body-sm text-xs text-on-surface-variant leading-relaxed">
+        Designing end-to-end multi-sensory interfaces, spatial software, and conversion-optimized creative architectures.
+      </p>
+    </div>
+  </div>
+
+  <!-- Technical Metadata Chips Below Animation -->
+  <div class="relative z-10 mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+    <span class="px-3.5 py-1.5 rounded-full bg-surface-container/90 border border-white/10 font-label-mono text-[11px] text-stone-300 tracking-wider uppercase">
+      [ RENDERED IN VECTOR SINE WAVE ]
+    </span>
+    <span class="px-3.5 py-1.5 rounded-full bg-primary/10 border border-primary/40 font-label-mono text-[11px] text-primary tracking-wider uppercase font-semibold">
+      [ KINETIC RIG: 60 FPS FLUID ]
+    </span>
+    <span class="px-3.5 py-1.5 rounded-full bg-surface-container/90 border border-white/10 font-label-mono text-[11px] text-stone-300 tracking-wider uppercase">
+      [ 4 MILESTONE PROGRESSION ]
+    </span>
+    <span class="px-3.5 py-1.5 rounded-full bg-surface-container/90 border border-white/10 font-label-mono text-[11px] text-stone-300 tracking-wider uppercase">
+      [ INTERACTIVE SCRUBBER ]
+    </span>
+  </div>
+</div></div>
+</section>
+<!-- ============================================================== -->
+<!-- ORGANIC / TORN PAPER SILHOUETTE SEPARATOR                      -->
+<!-- ============================================================== -->
+<div class="relative w-full overflow-hidden leading-none z-20 -mb-1 select-none pointer-events-none torn-paper-edge">
+<svg class="w-full h-10 md:h-14 text-[#1a1920] translate-y-1 transform scale-y-[-1]" fill="currentColor" preserveAspectRatio="none" viewBox="0 0 1440 52">
+<path d="M0,0 L30,16 L60,8 L95,24 L130,10 L168,26 L205,10 L245,26 L285,12 L325,28 L365,10 L405,26 L445,12 L485,26 L525,10 L565,24 L605,8 L645,26 L685,12 L725,28 L765,10 L805,26 L845,8 L885,24 L925,12 L965,26 L1005,10 L1045,26 L1085,8 L1125,24 L1165,12 L1205,26 L1245,8 L1285,24 L1325,12 L1365,26 L1405,10 L1440,22 L1440,52 L0,52 Z"></path>
+</svg>
+<svg class="w-full h-8 md:h-12 text-surface-container-lowest -mt-7 md:-mt-10 relative z-10 transform scale-y-[-1]" fill="currentColor" preserveAspectRatio="none" viewBox="0 0 1440 44">
+<path d="M0,0 L32,12 L65,4 L105,18 L145,6 L185,20 L225,8 L265,18 L305,6 L350,18 L385,8 L425,20 L465,6 L505,18 L545,8 L585,20 L625,6 L665,18 L705,8 L745,20 L785,6 L825,18 L865,8 L905,20 L945,6 L985,18 L1025,8 L1065,20 L1105,6 L1145,18 L1185,8 L1225,20 L1265,6 L1305,18 L1345,8 L1385,18 L1440,8 L1440,44 L0,44 Z"></path>
+</svg>
+</div>
+<!-- ============================================================== -->
+<!-- 4. SECTION 4: CONTACT / FINAL CLOSING SECTION                   -->
+<!-- ============================================================== -->
+<section class="relative py-32 px-6 md:px-16 lg:px-24 bg-surface-container-lowest overflow-hidden flex flex-col items-center justify-center min-h-[900px] z-10 border-t border-white/5" id="contact"><!-- Subtle ambient glow & radial atmosphere -->
+<div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[720px] h-[500px] bg-primary/10 rounded-full blur-[160px] pointer-events-none"></div>
+<!-- Floating Decorative Yellow Dot (as in IMAGE_2) -->
+<div class="hidden md:block absolute top-[18%] left-[22%] w-4 h-4 rounded-full bg-[#ffc665] shadow-[0_0_15px_#ffc665] pointer-events-none"></div>
+<!-- 1. Headline & Subtitle matching IMAGE_2 -->
+<div class="relative z-10 text-center max-w-4xl mx-auto mb-10">
+<h2 class="font-display-xl text-4xl sm:text-6xl md:text-7xl lg:text-[76px] font-bold text-white tracking-tight leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]">
+    let’s build <br class="sm:hidden">something <br>
+    nobody <span class="relative inline-block text-stone-950 font-black px-4 py-1 mt-1 z-10"><span class="relative z-10">rage quits.</span><span class="absolute inset-0 bg-[#fabc4d] -rotate-[1.5deg] rounded-full -z-0 transform scale-y-95 scale-x-105 shadow-lg"></span></span>
+</h2>
+<p class="font-body-lg text-base sm:text-xl text-stone-200 font-normal leading-relaxed max-w-xl mx-auto mt-6 drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
+    Open to projects with founders, startups and personal brands. I reply fast.
+  </p>
+</div>
+<!-- 2. Micro Keyboard Helper Strip & Blueprint Grid Container -->
+<div class="relative z-10 w-full max-w-5xl mx-auto rounded-3xl bg-[#121115]/90 border border-white/10 p-6 sm:p-10 md:p-14 shadow-[0_30px_90px_rgba(0,0,0,0.85)] overflow-hidden">
+<!-- Subtle Grid Pattern Background -->
+<div class="absolute inset-0 bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none opacity-40"></div>
+<!-- 5 App Icons Flex / Grid with Alternating Annotations -->
+<div class="relative z-20 flex flex-wrap sm:flex-nowrap items-center justify-center sm:justify-between gap-6 sm:gap-4 md:gap-6 pt-4 pb-6 max-w-4xl mx-auto"><!-- 1. RESUME DOWNLOAD -->
+<div class="flex flex-col items-center group relative w-28 sm:w-32" id="key-card-r">
+<a class="w-20 h-20 sm:w-22 sm:h-22 md:w-24 md:h-24 rounded-[22px] bg-gradient-to-b from-[#ffd54f] via-[#ffb300] to-[#ff8f00] p-1 shadow-[0_12px_24px_rgba(255,179,0,0.4),0_6px_0_#b26a00] border-t border-white/50 hover:-translate-y-1 hover:shadow-[0_16px_30px_rgba(255,179,0,0.5),0_8px_0_#b26a00] active:translate-y-1 active:shadow-[0_2px_4px_rgba(0,0,0,0.4),0_2px_0_#b26a00] transition-all duration-200 cursor-pointer flex flex-col justify-between relative" href="#scenic-hero" title="Download Resume">
+<span class="absolute top-1.5 left-2 font-label-mono text-[10px] font-bold text-stone-900/80">R</span>
+<div class="my-auto flex items-center justify-center">
+<svg class="w-10 h-10 text-stone-950 drop-shadow-sm" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2" viewBox="0 0 24 24">
+<path d="M12 4v13M5 12l7 7 7-7"></path>
+</svg>
+</div>
+</a>
+<div class="mt-4 text-center flex flex-col items-center select-none pointer-events-none">
+<svg class="w-5 h-5 text-amber-300 rotate-[-15deg] mb-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+<span class="font-label-mono text-[11px] text-primary uppercase font-bold tracking-wider mb-0.5">Download Resume</span>
+<span class="font-handwriting text-stone-300 text-sm sm:text-base leading-tight">My resume, one click.</span>
+</div>
+</div>
+<!-- 2. LINKEDIN -->
+<div class="flex flex-col items-center group relative w-28 sm:w-32" id="key-card-l">
+<div class="mb-4 text-center flex flex-col items-center select-none pointer-events-none">
+<span class="font-handwriting text-stone-300 text-sm sm:text-base leading-tight">The professional stuff</span>
+<span class="font-label-mono text-[11px] text-blue-400 uppercase font-bold tracking-wider mt-0.5">LinkedIn</span>
+<svg class="w-5 h-5 text-blue-400 rotate-[15deg] mt-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M19 12l-7 7-7-7"></path></svg>
+</div>
+<a class="w-20 h-20 sm:w-22 sm:h-22 md:w-24 md:h-24 rounded-[22px] bg-gradient-to-b from-[#2979ff] via-[#0077b5] to-[#004182] p-1 shadow-[0_12px_24px_rgba(0,119,181,0.4),0_6px_0_#002855] border-t border-white/40 hover:-translate-y-1 hover:shadow-[0_16px_30px_rgba(0,119,181,0.5),0_8px_0_#002855] active:translate-y-1 active:shadow-[0_2px_4px_rgba(0,0,0,0.4),0_2px_0_#002855] transition-all duration-200 cursor-pointer flex flex-col justify-between relative" href="https://linkedin.com" rel="noopener noreferrer" target="_blank" title="LinkedIn Profile">
+<span class="absolute top-1.5 left-2 font-label-mono text-[10px] font-bold text-white/80">L</span>
+<div class="my-auto flex items-center justify-center font-bold text-3xl sm:text-4xl text-white font-serif drop-shadow-md tracking-tighter">
+          in
+        </div>
+</a>
+</div>
+<!-- 3. WORKINDIA -->
+<div class="flex flex-col items-center group relative w-28 sm:w-32" id="key-card-w">
+<a class="w-20 h-20 sm:w-22 sm:h-22 md:w-24 md:h-24 rounded-[22px] bg-gradient-to-b from-[#ff8f00] via-[#e65100] to-[#bf360c] p-1 shadow-[0_12px_24px_rgba(244,81,30,0.4),0_6px_0_#872200] border-t border-white/40 hover:-translate-y-1 hover:shadow-[0_16px_30px_rgba(244,81,30,0.5),0_8px_0_#872200] active:translate-y-1 active:shadow-[0_2px_4px_rgba(0,0,0,0.4),0_2px_0_#872200] transition-all duration-200 cursor-pointer flex flex-col justify-between relative" href="https://www.workindia.in" rel="noopener noreferrer" target="_blank" title="WorkIndia Profile">
+<span class="absolute top-1.5 left-2 font-label-mono text-[10px] font-bold text-white/80">W</span>
+<div class="my-auto flex items-center justify-center font-bold text-3xl sm:text-4xl text-white font-display-xl drop-shadow-md tracking-tighter">
+          W
+        </div>
+</a>
+<div class="mt-4 text-center flex flex-col items-center select-none pointer-events-none">
+<svg class="w-5 h-5 text-orange-400 rotate-[-15deg] mb-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+<span class="font-label-mono text-[11px] text-orange-400 uppercase font-bold tracking-wider mb-0.5">WorkIndia</span>
+<span class="font-handwriting text-stone-300 text-sm sm:text-base leading-tight">Job profile &amp; projects</span>
+</div>
+</div>
+<!-- 4. NAUKRI.COM -->
+<div class="flex flex-col items-center group relative w-28 sm:w-32" id="key-card-n">
+<div class="mb-4 text-center flex flex-col items-center select-none pointer-events-none">
+<span class="font-handwriting text-stone-300 text-sm sm:text-base leading-tight">Verified candidate profile</span>
+<span class="font-label-mono text-[11px] text-blue-400 uppercase font-bold tracking-wider mt-0.5">Naukri.com</span>
+<svg class="w-5 h-5 text-blue-400 rotate-[15deg] mt-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M19 12l-7 7-7-7"></path></svg>
+</div>
+<a class="w-20 h-20 sm:w-22 sm:h-22 md:w-24 md:h-24 rounded-[22px] bg-gradient-to-b from-[#1e88e5] via-[#1565c0] to-[#0d47a1] p-1 shadow-[0_12px_24px_rgba(21,101,192,0.4),0_6px_0_#002855] border-t border-white/40 hover:-translate-y-1 hover:shadow-[0_16px_30px_rgba(21,101,192,0.5),0_8px_0_#002855] active:translate-y-1 active:shadow-[0_2px_4px_rgba(0,0,0,0.4),0_2px_0_#002855] transition-all duration-200 cursor-pointer flex flex-col justify-between relative" href="https://www.naukri.com" rel="noopener noreferrer" target="_blank" title="Naukri.com Profile">
+<span class="absolute top-1.5 left-2 font-label-mono text-[10px] font-bold text-white/80">N</span>
+<div class="my-auto flex items-center justify-center font-bold text-3xl sm:text-4xl text-white font-display-xl drop-shadow-md tracking-tighter">
+          N
+        </div>
+</a>
+</div>
+<!-- 5. MAIL ME TO CONNECT -->
+<div class="flex flex-col items-center group relative w-28 sm:w-32" id="key-card-m">
+<a class="w-20 h-20 sm:w-22 sm:h-22 md:w-24 md:h-24 rounded-[22px] bg-gradient-to-b from-[#ff6b52] via-[#e53935] to-[#b71c1c] p-1 shadow-[0_12px_24px_rgba(229,57,53,0.4),0_6px_0_#8b0000] border-t border-white/30 hover:-translate-y-1 hover:shadow-[0_16px_30px_rgba(229,57,53,0.5),0_8px_0_#8b0000] active:translate-y-1 active:shadow-[0_2px_4px_rgba(0,0,0,0.4),0_2px_0_#8b0000] transition-all duration-200 cursor-pointer flex flex-col justify-between relative" href="mailto:hello@studio-atelier.com" title="Mail Me to Connect">
+<span class="absolute top-1.5 left-2 font-label-mono text-[10px] font-bold text-white/80">M</span>
+<div class="my-auto flex items-center justify-center">
+<svg class="w-10 h-10 text-white drop-shadow-md" fill="currentColor" viewBox="0 0 24 24">
+<path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path>
+</svg>
+</div>
+</a>
+<div class="mt-4 text-center flex flex-col items-center select-none pointer-events-none">
+<svg class="w-5 h-5 text-rose-400 rotate-[-15deg] mb-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+<span class="font-label-mono text-[11px] text-rose-400 uppercase font-bold tracking-wider mb-0.5">Mail Me</span>
+<span class="font-handwriting text-stone-300 text-sm sm:text-base leading-tight">Roles, projects, or just hi.<br>Let's connect</span>
+</div>
+</div></div>
+</div>
+<!-- 3. Clean Footer -->
+<div class="w-full max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-4 mt-16 pt-8 border-t border-white/10 z-10 text-xs font-label-mono text-on-surface-variant">
+<span class="">© 2025 JAMES CHUGHH / STUDIO ATELIER. ALL RIGHTS RESERVED.</span>
+<a class="flex items-center gap-1.5 text-primary hover:underline group" href="#scenic-hero">
+<span class="">RETURN TO TOP</span>
+<span class="material-symbols-outlined text-sm transition-transform group-hover:-translate-y-1">north</span>
+</a>
+</div></section>
+<!-- ============================================================== -->
+<!-- ENHANCED FIXED FLOATING BOTTOM PILL DOCK (MATCHING IMAGE_2)    -->
+<!-- ============================================================== -->
+<div id="case-study-overlay" class="fixed inset-0 z-50 bg-[#0e0e12] overflow-y-auto hidden opacity-0 transition-opacity duration-300 flex-col min-h-screen text-on-surface select-none"><header class="sticky top-0 z-30 w-full bg-[#121115]/90 backdrop-blur-xl border-b border-white/10 px-6 sm:px-10 py-4 flex items-center justify-between"><button id="case-study-close-btn" type="button" class="flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container border border-white/10 hover:border-primary/50 text-stone-200 hover:text-white transition-all cursor-pointer text-sm font-body-md font-medium"><span class="material-symbols-outlined text-base text-primary">arrow_back</span><span class="">Back to Portfolio</span></button><div class="flex items-center gap-3"><span id="case-study-title-pill" class="font-label-mono text-xs uppercase px-3 py-1 rounded-full bg-primary/10 border border-primary/30 text-primary font-semibold tracking-wider">Case Study</span></div></header><main class="flex-1 w-full max-w-5xl mx-auto p-8 sm:p-12 flex flex-col justify-center items-center"></main></div><nav class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex items-center p-1.5 bg-[#18181f]/90 backdrop-blur-2xl border border-white/15 rounded-full shadow-[0_16px_40px_rgba(0,0,0,0.85),0_0_20px_rgba(243,198,104,0.15)] max-w-[94vw] overflow-x-auto">
+<div class="flex items-center gap-1 sm:gap-1.5 text-sm font-body-md font-medium">
+<!-- Home Pill with Mini Avatar (Exact Reference Match) -->
+<a class="dock-item px-3.5 py-1.5 rounded-full text-stone-300 hover:text-white transition-all duration-300" href="#scenic-hero" id="dock-hero">
+<img alt="James tiny avatar" class="w-5 h-5 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKwAwnhexXF6lD3zaICe331wsHCO5JjMzKMoUPhr935ZTsfDzRYLTh-jzYFmiEMk93XYG9OPyIcnXTmVmoPIf-qSiZQJ0f7_diistn_nOeAtort3-lDzSEvANp4d2IoBdXUHsGsE3xi-xmzarqo7PQGch3tCAiL5i2ArZuJdlEPX9hOjlHIWcEF5a-dlYQukWl8s9AhkguZvFZSAI_vRAHIq_vyQRViXJBqvSDSn027Hwcv7zEJx5QBA">
+<span class="">Home</span>
+</a>
+<!-- Journey (Smooth Jump to Stack / Process) -->
+<a class="dock-item px-3.5 py-1.5 rounded-full text-stone-300 hover:text-white transition-all duration-300" href="#stack-section" id="dock-journey">
+  Journey
+</a>
+<!-- Work (Curated Artifacts) -->
+<a class="dock-item flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#2a2933] text-white border border-white/10 shadow-md transition-all duration-300" href="#work" id="dock-work">
+  Work
+</a>
+<!-- About (Scrapbook Active Match Ref) -->
+<a class="dock-item px-3.5 py-1.5 rounded-full text-stone-300 hover:text-white transition-all duration-300" href="#about" id="dock-about">
+  About
+</a>
+<!-- Contact -->
+<a class="dock-item px-3.5 py-1.5 rounded-full text-stone-300 hover:text-white transition-all duration-300" href="#contact" id="dock-contact">
+  Contact
+</a>
+<!-- Resume Action Button (Warm Golden Pill like Image_2) -->
+<a class="ml-1 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#ffd97d] to-[#fabc4d] text-stone-950 font-bold flex items-center gap-1 hover:brightness-110 active:scale-95 transition-all shadow-md group" href="#contact">
+<span class="">Resume</span>
+<span class="text-xs group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
+</a>
+</div>
+</nav>
+<!-- Interactive JavaScript Engine -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      // 1. Music & Sound Toggles
+      const heroMusicBtn = document.getElementById('hero-music-toggle');
+      const heroMusicLabel = document.getElementById('hero-music-label');
+      let isPlayingMusic = false;
+
+      heroMusicBtn?.addEventListener('click', () => {
+        isPlayingMusic = !isPlayingMusic;
+        if (isPlayingMusic) {
+          heroMusicLabel.innerText = 'Pause music';
+          heroMusicBtn.classList.add('border-primary/60', 'text-primary');
+        } else {
+          heroMusicLabel.innerText = 'Play music';
+          heroMusicBtn.classList.remove('border-primary/60', 'text-primary');
+        }
+      });
+
+      const scenicAudioBtn = document.getElementById('scenic-audio-btn');
+      const scenicAudioIcon = document.getElementById('scenic-audio-icon');
+      let soundMuted = false;
+      scenicAudioBtn?.addEventListener('click', () => {
+        soundMuted = !soundMuted;
+        if (soundMuted) {
+          scenicAudioIcon.innerText = 'volume_off';
+          scenicAudioBtn.classList.add('text-stone-500');
+        } else {
+          scenicAudioIcon.innerText = 'volume_up';
+          scenicAudioBtn.classList.remove('text-stone-500');
+        }
+      });
+
+      // 2. Parallax scroll effect in Manifesto & Dock active state
+      window.addEventListener('scroll', () => {
+        const scrolled = window.scrollY;
+        const bg = document.getElementById('hero-parallax-bg');
+        const fg = document.getElementById('hero-parallax-fg');
+        if (scrolled < 1600) {
+          if (bg) bg.style.transform = `translate(-50%, calc(-50% + ${(scrolled - 400) * 0.15}px))`;
+          if (fg) fg.style.transform = `translateY(${(scrolled - 400) * 0.05}px)`;
+        }
+
+        // Active Bottom Nav Item Highlight
+        const sections = [
+          { id: 'scenic-hero', dock: 'dock-hero' },
+          { id: 'stack-section', dock: 'dock-journey' },
+          { id: 'work', dock: 'dock-work' },
+          { id: 'about', dock: 'dock-about' },
+          { id: 'contact', dock: 'dock-contact' }
+        ];
+
+        let currentActive = 'dock-hero';
+        sections.forEach(item => {
+          const el = document.getElementById(item.id);
+          if (el) {
+            const rect = el.getBoundingClientRect();
+            if (rect.top <= window.innerHeight * 0.45 && rect.bottom >= window.innerHeight * 0.2) {
+              currentActive = item.dock;
+            }
+          }
+        });
+
+        sections.forEach(item => {
+          const dockItem = document.getElementById(item.dock);
+          if (!dockItem) return;
+          if (item.dock === currentActive) {
+            dockItem.className = "dock-item flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#2a2933] text-white border border-white/10 shadow-md transition-all duration-300";
+          } else {
+            dockItem.className = "dock-item px-3.5 py-1.5 rounded-full text-stone-300 hover:text-white transition-all duration-300";
+          }
+        });
+      }, { passive: true });
+
+      // 3. Interactive Compact Coffer Box (Stack Unwrapping Dynamic Burst)
+      const giftBox = document.getElementById('gift-interactive-box');
+      const boxLid = document.getElementById('box-lid');
+      const ribbonV = document.getElementById('ribbon-v');
+      const ribbonH = document.getElementById('ribbon-h');
+      const lightBurst = document.getElementById('gift-light-burst');
+      const statusBadge = document.getElementById('gift-status-badge');
+      const replayBtn = document.getElementById('gift-replay-btn');
+
+      const artifacts = [
+        { el: document.getElementById('art-midjourney'), x: -260, y: -130, rot: -6, delay: 120 },
+        { el: document.getElementById('art-claude'),     x: 260,  y: -130, rot: 5,  delay: 160 },
+        { el: document.getElementById('art-runway'),     x: -280, y: -20,  rot: -4, delay: 200 },
+        { el: document.getElementById('art-threejs'),    x: 280,  y: -20,  rot: 4,  delay: 240 },
+        { el: document.getElementById('art-chatgpt'),    x: -230, y: 95,   rot: -3, delay: 280 },
+        { el: document.getElementById('art-figma'),      x: 230,  y: 95,   rot: 6,  delay: 320 },
+        { el: document.getElementById('art-vercel'),     x: -120, y: -160, rot: -2, delay: 150 },
+        { el: document.getElementById('art-supabase'),   x: 120,  y: -160, rot: 3,  delay: 180 },
+        { el: document.getElementById('art-protopie'),   x: -110, y: 140,  rot: -4, delay: 300 },
+        { el: document.getElementById('art-xcode'),      x: 110,  y: 140,  rot: 4,  delay: 330 }
+      ];
+
+      let isBoxOpen = false;
+
+      function openGiftBox() {
+        if (isBoxOpen) return;
+        isBoxOpen = true;
+
+        giftBox.style.transform = 'scale(0.9) translateY(40px) rotateX(15deg)';
+        boxLid.style.transform = 'rotateX(-105deg) translateY(-75px) translateZ(35px)';
+        ribbonV.style.transform = 'scaleY(0)';
+        ribbonH.style.transform = 'scaleX(0)';
+
+        if (lightBurst) {
+          lightBurst.style.opacity = '1';
+          lightBurst.style.transform = 'scale(1.4)';
+        }
+
+        artifacts.forEach(item => {
+          if (!item.el) return;
+          setTimeout(() => {
+            item.el.style.opacity = '1';
+            item.el.style.pointerEvents = 'auto';
+            const isSmall = window.innerWidth < 768;
+            const factorX = isSmall ? 0.48 : 1;
+            const factorY = isSmall ? 0.65 : 1;
+            item.el.style.transform = `translate(${item.x * factorX}px, ${item.y * factorY}px) rotate(${item.rot}deg) scale(${isSmall ? 0.8 : 1})`;
+          }, item.delay);
+        });
+
+        if (statusBadge) statusBadge.innerText = '[ STATUS: UNPACKED & ORBITING ]';
+        if (replayBtn) {
+          replayBtn.classList.remove('hidden');
+          replayBtn.classList.add('inline-flex');
+        }
+      }
+
+      function closeGiftBox() {
+        if (!isBoxOpen) return;
+        isBoxOpen = false;
+
+        artifacts.forEach(item => {
+          if (!item.el) return;
+          item.el.style.opacity = '0';
+          item.el.style.pointerEvents = 'none';
+          item.el.style.transform = 'translate(0, 0) scale(0.3)';
+        });
+
+        setTimeout(() => {
+          giftBox.style.transform = 'scale(1) translateY(0) rotateX(0deg)';
+          boxLid.style.transform = 'rotateX(0deg) translateY(0) translateZ(0)';
+          ribbonV.style.transform = 'scaleY(1)';
+          ribbonH.style.transform = 'scaleX(1)';
+          if (lightBurst) {
+            lightBurst.style.opacity = '0';
+            lightBurst.style.transform = 'scale(0.5)';
+          }
+        }, 150);
+
+        if (statusBadge) statusBadge.innerText = '[ TAP / CLICK BOX TO UNPACK ]';
+        if (replayBtn) {
+          replayBtn.classList.remove('hidden');
+          replayBtn.classList.remove('inline-flex');
+        }
+      }
+
+      giftBox?.addEventListener('click', () => {
+        if (!isBoxOpen) openGiftBox();
+        else closeGiftBox();
+      });
+
+      replayBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeGiftBox();
+      });
+
+      // 4. Tactile Scrapbook Parallax Lift on Hover
+      const scrapbookCards = document.querySelectorAll('.scrapbook-card');
+      scrapbookCards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left - rect.width / 2;
+          const y = e.clientY - rect.top - rect.height / 2;
+          card.style.transform = `perspective(600px) rotateX(${-y * 0.03}deg) rotateY(${x * 0.03}deg) scale(1.025)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      });
+
+    });
+  </script>
+
+
+<script id="pelican-journey-runtime">
+(function() {
+  const basePath = document.getElementById('journey-base-path');
+  const trailPath = document.getElementById('journey-trail-path');
+  const cyclistRig = document.getElementById('pelican-cyclist-rig');
+  const wheelFront = document.getElementById('wheel-front');
+  const wheelRear = document.getElementById('wheel-rear');
+  const playBtn = document.getElementById('journey-play-btn');
+  const playIcon = document.getElementById('journey-play-icon');
+  const playLabel = document.getElementById('journey-play-label');
+  const resetBtn = document.getElementById('journey-reset-btn');
+  const phaseBadge = document.getElementById('journey-live-phase');
+  const cards = document.querySelectorAll('.journey-card');
+  const stepPills = document.querySelectorAll('.journey-step-btn');
+
+  if (!basePath || !cyclistRig) return;
+
+  const totalLength = basePath.getTotalLength();
+  if (trailPath) {
+    trailPath.style.strokeDasharray = totalLength;
+    trailPath.style.strokeDashoffset = totalLength;
+  }
+
+  const milestones = [
+    { fraction: 0.0, name: 'PHASE 01: CBSE FOUNDATIONS', label: 'Completed School · CBSE' },
+    { fraction: 0.31, name: 'PHASE 02: MECHANICAL SYSTEMS', label: 'Barkatullah University' },
+    { fraction: 0.63, name: 'PHASE 03: UI/UX FOUNDATIONS', label: 'UI/UX Design · IIM SKILLS' },
+    { fraction: 0.95, name: 'PHASE 04: PRODUCT DESIGN CRAFT', label: 'Product Design Journey' }
+  ];
+
+  let progress = 0;
+  let isPlaying = true;
+  let wheelAngle = 0;
+  let activeStepIndex = 0;
+
+  function updateJourney(prog) {
+    progress = Math.max(0, Math.min(1, prog));
+    const currentDist = progress * totalLength;
+    const pt = basePath.getPointAtLength(currentDist);
+    const ptAhead = basePath.getPointAtLength(Math.min(totalLength, currentDist + 2));
+    const angleRad = Math.atan2(ptAhead.y - pt.y, ptAhead.x - pt.x);
+    const angleDeg = (angleRad * 180 / Math.PI);
+
+    cyclistRig.setAttribute('transform', `translate(${pt.x}, ${pt.y}) rotate(${angleDeg * 0.75})`);
+
+    if (trailPath) {
+      const offset = totalLength - currentDist;
+      trailPath.style.strokeDashoffset = offset;
+    }
+
+    wheelAngle = (wheelAngle + 9) % 360;
+    if (wheelFront) wheelFront.setAttribute('transform', `translate(26, 12) rotate(${wheelAngle})`);
+    if (wheelRear) wheelRear.setAttribute('transform', `translate(-26, 12) rotate(${wheelAngle})`);
+
+    let closest = 0;
+    if (progress >= 0.8) closest = 3;
+    else if (progress >= 0.48) closest = 2;
+    else if (progress >= 0.16) closest = 1;
+    else closest = 0;
+
+    if (closest !== activeStepIndex) {
+      activeStepIndex = closest;
+      if (phaseBadge) phaseBadge.innerText = milestones[closest].name;
+
+      cards.forEach((card, idx) => {
+        if (idx === closest) {
+          card.className = 'journey-card p-5 rounded-2xl bg-[#16161c] border-2 border-primary shadow-xl scale-[1.02] transition-all duration-300';
+        } else {
+          card.className = 'journey-card p-5 rounded-2xl bg-[#16161c] border border-white/10 opacity-70 hover:opacity-100 transition-all duration-300';
+        }
+      });
+
+      stepPills.forEach((pill, idx) => {
+        if (idx === closest) {
+          pill.className = 'journey-step-btn px-2.5 py-1 rounded-full bg-surface-container border border-primary/40 font-label-mono text-xs text-primary font-semibold hover:border-primary transition-all cursor-pointer';
+        } else {
+          pill.className = 'journey-step-btn px-2.5 py-1 rounded-full bg-surface-container border border-white/10 font-label-mono text-xs text-stone-400 hover:text-primary hover:border-primary/40 transition-all cursor-pointer';
+        }
+      });
+    }
+  }
+
+  let lastTime = performance.now();
+  function stepAnimation(now) {
+    const delta = (now - lastTime) / 1000;
+    lastTime = now;
+    if (isPlaying) {
+      progress += delta * 0.055;
+      if (progress > 1) progress = 0;
+      updateJourney(progress);
+    }
+    requestAnimationFrame(stepAnimation);
+  }
+  requestAnimationFrame(stepAnimation);
+
+  playBtn?.addEventListener('click', () => {
+    isPlaying = !isPlaying;
+    if (isPlaying) {
+      if (playIcon) playIcon.innerText = 'pause';
+      if (playLabel) playLabel.innerText = 'PAUSE';
+    } else {
+      if (playIcon) playIcon.innerText = 'play_arrow';
+      if (playLabel) playLabel.innerText = 'PLAY';
+    }
+  });
+
+  resetBtn?.addEventListener('click', () => {
+    progress = 0;
+    updateJourney(0);
+  });
+
+  stepPills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      const stepIdx = parseInt(pill.getAttribute('data-stop') || '0', 10);
+      progress = milestones[stepIdx].fraction;
+      updateJourney(progress);
+    });
+  });
+
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      const stepIdx = parseInt(card.getAttribute('data-step') || '0', 10);
+      progress = milestones[stepIdx].fraction;
+      updateJourney(progress);
+    });
+  });
+
+  const markers = [document.getElementById('marker-m1'), document.getElementById('marker-m2'), document.getElementById('marker-m3'), document.getElementById('marker-m4')];
+  markers.forEach((m, idx) => {
+    m?.addEventListener('click', () => {
+      progress = milestones[idx].fraction;
+      updateJourney(progress);
+    });
+  });
+})();
+</script>
+
+
+
+
+
+<div id="case-study-overlay" class="fixed inset-0 z-50 bg-[#0e0e12] text-on-surface flex flex-col hidden opacity-0 transition-opacity duration-300 overflow-y-auto"><header class="sticky top-0 z-10 w-full flex items-center justify-between px-6 py-4 border-b border-white/10 bg-[#0e0e12]/90 backdrop-blur-md"><button type="button" id="case-study-back-btn" onclick="const overlay = document.getElementById('case-study-overlay'); if (overlay) { overlay.classList.remove('opacity-100'); overlay.classList.add('opacity-0'); setTimeout(() =&gt; { overlay.classList.add('hidden'); document.body.style.overflow = ''; }, 300); }" class="flex items-center gap-2 text-stone-300 hover:text-white font-body-md text-sm transition-colors cursor-pointer"><span class="material-symbols-outlined text-base">arrow_back</span><span class="">Back to Portfolio</span></button><span class="font-label-mono text-xs text-on-surface-variant uppercase tracking-widest">Case Study</span></header><main class="flex-1 w-full bg-[#0e0e12] min-h-[calc(100vh-65px)]"></main></div>
+
+
+
+</body></html>

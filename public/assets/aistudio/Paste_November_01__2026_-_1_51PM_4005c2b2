@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Inshorts - 60-Word Journalism</title>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-container": "#db322f",
+            "tertiary-fixed": "#ffdad6",
+            "secondary-container": "#dae2fd",
+            "on-tertiary-fixed": "#410002",
+            "surface-container-low": "#f0f3ff",
+            "surface-variant": "#d8e3fb",
+            "primary-fixed": "#ffdad4",
+            "tertiary": "#b7131a",
+            "primary": "#bb0202",
+            "surface-container-highest": "#d8e3fb",
+            "on-tertiary-fixed-variant": "#93000d",
+            "secondary": "#565e74",
+            "inverse-on-surface": "#ecf1ff",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed": "#131b2e",
+            "on-primary-container": "#fffbff",
+            "surface-bright": "#f9f9ff",
+            "surface-dim": "#cfdaf2",
+            "inverse-surface": "#263143",
+            "secondary-fixed-dim": "#bec6e0",
+            "inverse-primary": "#ffb4a8",
+            "surface-container": "#e7eeff",
+            "surface-tint": "#bf0704",
+            "secondary-fixed": "#dae2fd",
+            "background": "#f9f9ff",
+            "primary-container": "#e0291b",
+            "on-secondary-fixed-variant": "#3f465c",
+            "on-primary-fixed-variant": "#930000",
+            "primary-fixed-dim": "#ffb4a8",
+            "surface-container-lowest": "#ffffff",
+            "error": "#ba1a1a",
+            "on-surface": "#111c2d",
+            "on-background": "#111c2d",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-secondary-container": "#5c647a",
+            "outline": "#916f69",
+            "on-tertiary-container": "#fffbff",
+            "surface": "#f9f9ff",
+            "surface-container-high": "#dee8ff",
+            "tertiary-fixed-dim": "#ffb4ac",
+            "outline-variant": "#e6bdb7",
+            "on-surface-variant": "#5d3f3b",
+            "error-container": "#ffdad6",
+            "on-primary-fixed": "#410000",
+            "on-primary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2rem",
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "margin": "1rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Newsreader"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-xl-mobile": ["Newsreader"],
+            "headline-xl": ["Newsreader"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Newsreader"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-lg": ["Newsreader"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+            "headline-xl-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-xl": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "25px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "headline-md": ["20px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "label-lg": ["13px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-lg": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .card-deck-shadow {
+      box-shadow: 0 4px 24px -2px rgba(17, 28, 45, 0.08), 0 1px 2px 0 rgba(17, 28, 45, 0.04);
+    }
+    .ambient-glass {
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background-color: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col font-body-md text-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Web Header Component from JSON) -->
+<header class="bg-surface-container-lowest dark:bg-inverse-surface docked full-width top-0 sticky z-40 border-b border-surface-container-high dark:border-outline shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-full">
+<!-- Left: Logo & Editions -->
+<div class="flex items-center gap-8">
+<a class="font-headline-lg text-headline-lg font-bold tracking-tight text-primary dark:text-inverse-primary flex items-center gap-2" href="#">
+<span>Inshorts</span>
+<span class="inline-block w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden md:flex items-center space-x-6 text-label-lg font-label-lg">
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary dark:border-inverse-primary pb-1" href="#">All Editions</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-on-surface dark:hover:text-inverse-on-surface transition-colors" href="#">Live Updates</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-on-surface dark:hover:text-inverse-on-surface transition-colors" href="#">Tech</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-on-surface dark:hover:text-inverse-on-surface transition-colors" href="#">Politics</a>
+</nav>
+</div>
+<!-- Right: Search Bar & Actions -->
+<div class="flex items-center gap-4">
+<!-- Quick Search Pill -->
+<div class="relative hidden sm:flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-secondary" data-icon="search">search</span>
+<input class="pl-9 pr-12 py-1.5 rounded-full bg-surface-container-low border border-transparent focus:border-on-surface text-body-sm font-body-sm text-on-surface placeholder:text-secondary focus:outline-none w-52 focus:w-64 transition-all" placeholder="Search quick briefs..." type="text"/>
+<kbd class="absolute right-3 px-1.5 py-0.5 rounded bg-surface-container-high text-secondary text-label-sm font-label-sm border border-outline-variant">⌘K</kbd>
+</div>
+<!-- Trailing Icon Actions -->
+<div class="flex items-center gap-1">
+<button class="p-2 rounded-full hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant transition-colors duration-150 active:scale-95 text-secondary relative" title="Notifications">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 bg-primary rounded-full ring-2 ring-surface-container-lowest"></span>
+</button>
+<button class="p-2 rounded-full hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant transition-colors duration-150 active:scale-95 text-secondary" title="Saved Articles">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+</button>
+</div>
+<!-- User Profile Avatar -->
+<div class="pl-2 border-l border-surface-container-high flex items-center">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-label-md border border-secondary-fixed cursor-pointer hover:ring-2 hover:ring-primary transition-all">
+            JD
+          </div>
+</div>
+</div>
+</div>
+</header>
+<!-- 3-Column Layout Canvas -->
+<main class="flex-1 max-w-[1560px] w-full mx-auto px-4 sm:px-6 py-6 flex gap-8 justify-between">
+<!-- LEFT COLUMN: Side Rail Navigation & Keyboard Cheatsheet -->
+<aside class="hidden lg:flex flex-col w-64 shrink-0 justify-between h-[calc(100vh-5.5rem)] sticky top-20 border-r border-surface-container-high dark:border-outline pr-4">
+<div class="flex flex-col gap-6">
+<!-- Room Tagline -->
+<div class="px-2">
+<h2 class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">Fast News</h2>
+<p class="text-label-sm font-label-sm text-secondary uppercase tracking-wider mt-0.5">60-Word Journalism</p>
+</div>
+<!-- Navigation Tab List -->
+<nav class="flex flex-col gap-1.5">
+<!-- Active: Feed -->
+<a class="flex items-center gap-3 px-4 py-3 bg-secondary-container dark:bg-on-secondary-fixed-variant text-on-secondary-container dark:text-inverse-on-surface font-semibold rounded-lg active:scale-[0.98] transition-transform duration-100" href="#">
+<span class="material-symbols-outlined text-primary" data-icon="dynamic_feed">dynamic_feed</span>
+<span class="font-label-lg text-label-lg">Feed</span>
+</a>
+<!-- Inactive: Discover -->
+<a class="flex items-center gap-3 px-4 py-3 text-secondary dark:text-secondary-fixed-dim rounded-lg hover:bg-surface-container dark:hover:bg-on-secondary-fixed-variant hover:text-on-surface transition-colors active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-label-lg text-label-lg">Discover</span>
+</a>
+<!-- Inactive: Saved Archive -->
+<a class="flex items-center gap-3 px-4 py-3 text-secondary dark:text-secondary-fixed-dim rounded-lg hover:bg-surface-container dark:hover:bg-on-secondary-fixed-variant hover:text-on-surface transition-colors active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-label-lg text-label-lg">Saved Archive</span>
+</a>
+<!-- Inactive: Topics -->
+<a class="flex items-center gap-3 px-4 py-3 text-secondary dark:text-secondary-fixed-dim rounded-lg hover:bg-surface-container dark:hover:bg-on-secondary-fixed-variant hover:text-on-surface transition-colors active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined" data-icon="category">category</span>
+<span class="font-label-lg text-label-lg">Topics</span>
+</a>
+<!-- Inactive: Settings -->
+<a class="flex items-center gap-3 px-4 py-3 text-secondary dark:text-secondary-fixed-dim rounded-lg hover:bg-surface-container dark:hover:bg-on-secondary-fixed-variant hover:text-on-surface transition-colors active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-lg text-label-lg">Settings</span>
+</a>
+</nav>
+<!-- Keyboard Navigation Shortcuts Card -->
+<div class="p-3.5 rounded-xl bg-surface-container-low border border-surface-container-high space-y-2.5">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface">Keyboard Power</span>
+<span class="material-symbols-outlined text-base" data-icon="keyboard">keyboard</span>
+</div>
+<div class="space-y-1.5 text-body-sm font-body-sm">
+<div class="flex items-center justify-between">
+<span class="text-secondary">Next Story</span>
+<kbd class="px-1.5 py-0.5 rounded bg-surface-container-lowest font-mono text-label-sm border border-surface-container-high font-bold">J / ↓</kbd>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-secondary">Previous Story</span>
+<kbd class="px-1.5 py-0.5 rounded bg-surface-container-lowest font-mono text-label-sm border border-surface-container-high font-bold">K / ↑</kbd>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-secondary">Listen audio</span>
+<kbd class="px-1.5 py-0.5 rounded bg-surface-container-lowest font-mono text-label-sm border border-surface-container-high font-bold">L</kbd>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-secondary">Save bookmark</span>
+<kbd class="px-1.5 py-0.5 rounded bg-surface-container-lowest font-mono text-label-sm border border-surface-container-high font-bold">S</kbd>
+</div>
+</div>
+</div>
+</div>
+<!-- SideNav Footer -->
+<div class="pt-4 border-t border-surface-container-high">
+<a class="flex items-center gap-3 px-3 py-2 text-secondary rounded-lg hover:bg-surface-container hover:text-on-surface transition-colors text-label-md font-label-md" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span>Help &amp; Feedback</span>
+</a>
+</div>
+</aside>
+<!-- CENTER COLUMN: Reading Deck (Constrained Single Card + Layered Deck Aesthetics) -->
+<div class="flex-1 flex flex-col items-center justify-start max-w-[620px] mx-auto w-full relative">
+<!-- Floating Up/Down Deck Controls for Rapid Skim -->
+<div class="fixed right-10 bottom-8 hidden xl:flex flex-col gap-2 z-30">
+<button class="w-11 h-11 rounded-full bg-surface-container-lowest card-deck-shadow border border-surface-container-high hover:border-primary text-secondary hover:text-primary flex items-center justify-center transition-transform active:scale-90" title="Previous story (K)">
+<span class="material-symbols-outlined" data-icon="keyboard_arrow_up">keyboard_arrow_up</span>
+</button>
+<button class="w-11 h-11 rounded-full bg-primary text-on-primary shadow-lg shadow-primary/20 flex items-center justify-center transition-transform active:scale-90 hover:brightness-110" title="Next story (J)">
+<span class="material-symbols-outlined" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</button>
+</div>
+<!-- Card Counter Indicator -->
+<div class="w-full flex justify-between items-center mb-3 px-1">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Frontpage Stream</span>
+</div>
+<div class="text-label-sm font-label-sm text-secondary bg-surface-container-high px-2.5 py-1 rounded-full font-bold">
+          Story 1 of 48
+        </div>
+</div>
+<!-- Layered Deck Backdrop (Imparts physical stack depth) -->
+<div class="w-[94%] h-4 bg-surface-container-highest rounded-t-xl mx-auto -mb-2 opacity-70 transform scale-95 transition-all"></div>
+<div class="w-[97%] h-3 bg-surface-variant rounded-t-xl mx-auto -mb-1 opacity-90 transform scale-[0.98] transition-all"></div>
+<!-- Primary News Card (Core Canvas) -->
+<article class="w-full bg-surface-container-lowest rounded-xl card-deck-shadow border border-surface-container-high/80 overflow-hidden relative flex flex-col">
+<!-- Hero Visual Area -->
+<div class="relative w-full aspect-[16/9] bg-surface-container overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A clean, high-contrast technological laboratory featuring gleaming server racks bathed in crisp white and bold crimson red accent lights. Minimalist architecture with polished reflective concrete floor and glowing holographic neural-network nodes radiating precision, embodying a prestigious editorial photo on frontier artificial intelligence advancements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPosPR0r20DGhaAi3Pah88l4-PQ7ewgwb4eKPQz1Ew-GcmB2V80f7rE8MHF8f8t0vMzENCLsxfzKdUNTMhWW6JtENLbFoj2YWTMcASQpT4T-ZUAGWNF1PTAANsOmcObZJxE-SpUZBWQYo5RbesCqJto0E79J2HFzSUdSfAXXFrFgP5JHHSB97ohWlvw6cixA_H60UX72QjQT9lprcqxZLnjeFRv4N2C1vFwqX--Oj6dpS4cDj1zidRBg"/>
+<!-- Category & Tag Pill Badges -->
+<div class="absolute top-3.5 left-3.5 flex items-center gap-2">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-widest px-2.5 py-1 rounded-full shadow-sm font-bold">
+              AI Breakthrough
+            </span>
+<span class="ambient-glass text-on-surface font-label-sm text-label-sm uppercase tracking-wider px-2 py-0.5 rounded-full">
+              Exclusive
+            </span>
+</div>
+<!-- Quick Audio Action on Media Header -->
+<button class="absolute bottom-3.5 right-3.5 ambient-glass hover:bg-surface-container-lowest text-on-surface px-3 py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1.5 shadow-md active:scale-95 transition-all">
+<span class="material-symbols-outlined text-primary text-base" data-icon="volume_up">volume_up</span>
+<span class="font-bold">Listen (34s)</span>
+</button>
+</div>
+<!-- Story Editorial Content -->
+<div class="p-6 md:p-7 flex flex-col flex-1">
+<!-- Editorial Meta Header -->
+<div class="flex items-center gap-2 mb-3 text-secondary text-label-sm font-label-sm">
+<div class="w-4 h-4 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-[9px] text-primary">
+              R
+            </div>
+<span class="font-semibold text-on-surface">Reuters</span>
+<span class="text-outline-variant">•</span>
+<span>2 hours ago</span>
+<span class="text-outline-variant">•</span>
+<span class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="bolt">bolt</span>
+              Verified Brief
+            </span>
+</div>
+<!-- Editorial Serif Headline -->
+<h1 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight mb-4 hover:text-primary transition-colors cursor-pointer leading-snug">
+            DeepSeek Unveils Next-Gen Open Weights AI Model Matching Frontier Performance
+          </h1>
+<!-- Exactly 60-Word Journalism Summary -->
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed mb-6 font-normal">
+            AI research lab DeepSeek has officially released its latest high-density open-weights model, achieving computational parity with closed industry benchmarks across multi-step mathematical reasoning and full-stack software development. Engineered through custom ultra-sparse mixture-of-experts architecture, the release dramatically slashes production inference costs by ninety percent, sparking widespread debate across silicon valley over the future of proprietary closed-source enterprise software ecosystems.
+          </p>
+<!-- Attribution & Link Footer Anchor -->
+<div class="mt-auto pt-4 border-t border-surface-container flex items-center justify-between">
+<a class="group flex items-center gap-2 text-label-md font-label-md text-secondary hover:text-primary transition-colors" href="https://reuters.com" rel="noopener noreferrer" target="_blank">
+<span>Read original coverage at <strong class="text-on-surface group-hover:text-primary underline decoration-outline-variant">reuters.com</strong></span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<span class="text-label-sm font-label-sm text-outline">60 words • 1 min read</span>
+</div>
+</div>
+<!-- Thumb-Zone / Reader Control Bar -->
+<div class="px-6 py-3 bg-surface-container-low border-t border-surface-container-high flex items-center justify-between">
+<!-- Text Scale & Reader Mode -->
+<div class="flex items-center gap-1">
+<button class="p-2 rounded hover:bg-surface-container text-secondary hover:text-on-surface transition-colors" title="Adjust text size">
+<span class="material-symbols-outlined" data-icon="format_size">format_size</span>
+</button>
+<button class="p-2 rounded hover:bg-surface-container text-secondary hover:text-on-surface transition-colors" title="Focus view">
+<span class="material-symbols-outlined" data-icon="view_day">view_day</span>
+</button>
+</div>
+<!-- Interactive Action Icons -->
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full hover:bg-surface-container text-secondary hover:text-primary transition-colors text-label-md font-label-md active:scale-95">
+<span class="material-symbols-outlined" data-icon="bookmark_border">bookmark_border</span>
+<span>Save</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full hover:bg-surface-container text-secondary hover:text-primary transition-colors text-label-md font-label-md active:scale-95">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+<span>Share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Up/Next Gesture Cue for Rapid Readers -->
+<div class="mt-4 flex items-center gap-2 text-secondary text-label-sm font-label-sm">
+<span>Scroll down or press</span>
+<kbd class="px-1.5 py-0.5 rounded bg-surface-container-lowest font-mono text-label-sm border border-surface-container-high shadow-xs">J</kbd>
+<span>for next brief</span>
+</div>
+</div>
+<!-- RIGHT COLUMN: Live Radar, Market Indicators & Trends -->
+<aside class="hidden xl:flex flex-col w-80 shrink-0 gap-6 sticky top-20 h-[calc(100vh-5.5rem)] overflow-y-auto pr-1">
+<!-- Breaking Live Flash Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-surface-container-high card-deck-shadow">
+<div class="flex items-center justify-between pb-3 mb-3 border-b border-surface-container">
+<div class="flex items-center gap-2">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
+</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface tracking-tight">Live Wire</span>
+</div>
+<span class="text-label-sm font-label-sm text-primary font-semibold">14 Updates</span>
+</div>
+<!-- Wire Items List -->
+<div class="space-y-3">
+<div class="group cursor-pointer">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-secondary mb-1">
+<span>Financial Times</span>
+<span>4m ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors line-clamp-2 leading-snug">
+              European Central Bank signals anticipated rate cut as inflation drops to 2.1%.
+            </p>
+</div>
+<div class="h-px bg-surface-container-high"></div>
+<div class="group cursor-pointer">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-secondary mb-1">
+<span>Bloomberg</span>
+<span>18m ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors line-clamp-2 leading-snug">
+              Semiconductor rally propels Asian indices to multi-year highs amid foundry expansions.
+            </p>
+</div>
+<div class="h-px bg-surface-container-high"></div>
+<div class="group cursor-pointer">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-secondary mb-1">
+<span>TechCrunch</span>
+<span>32m ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors line-clamp-2 leading-snug">
+              Autonomous robotics startup secures $400M Series C led by tier-one venture syndicates.
+            </p>
+</div>
+</div>
+</div>
+<!-- Financial Markets Mini Bar -->
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-surface-container-high card-deck-shadow">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Global Markets</span>
+<span class="font-label-sm text-label-sm text-secondary">Real-time</span>
+</div>
+<div class="space-y-2.5">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div>
+<div class="font-label-md text-label-md font-bold text-on-surface">S&amp;P 500</div>
+<div class="text-body-sm font-body-sm text-secondary">5,864.20</div>
+</div>
+<div class="text-right">
+<span class="inline-flex items-center text-label-sm font-label-sm font-bold text-primary bg-tertiary-fixed px-1.5 py-0.5 rounded">
+                +0.64%
+              </span>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div>
+<div class="font-label-md text-label-md font-bold text-on-surface">NASDAQ</div>
+<div class="text-body-sm font-body-sm text-secondary">18,518.61</div>
+</div>
+<div class="text-right">
+<span class="inline-flex items-center text-label-sm font-label-sm font-bold text-primary bg-tertiary-fixed px-1.5 py-0.5 rounded">
+                +1.12%
+              </span>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div>
+<div class="font-label-md text-label-md font-bold text-on-surface">NIFTY 50</div>
+<div class="text-body-sm font-body-sm text-secondary">24,852.10</div>
+</div>
+<div class="text-right">
+<span class="inline-flex items-center text-label-sm font-label-sm font-bold text-secondary bg-surface-container-high px-1.5 py-0.5 rounded">
+                -0.18%
+              </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Trending Hashtags Bento Widget -->
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-surface-container-high card-deck-shadow">
+<h3 class="font-label-lg text-label-lg font-bold text-on-surface mb-3">Trending Radar</h3>
+<div class="flex flex-wrap gap-2">
+<a class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary transition-all text-label-md font-label-md font-semibold" href="#">
+            #AIBoom
+          </a>
+<a class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary transition-all text-label-md font-label-md font-semibold" href="#">
+            #Semiconductors
+          </a>
+<a class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary transition-all text-label-md font-label-md font-semibold" href="#">
+            #Budget2025
+          </a>
+<a class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary transition-all text-label-md font-label-md font-semibold" href="#">
+            #SpaceXStarship
+          </a>
+<a class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary transition-all text-label-md font-label-md font-semibold" href="#">
+            #CleanEnergy
+          </a>
+</div>
+</div>
+<!-- Editorial Guarantee Stamp -->
+<div class="p-3 rounded-lg border border-dashed border-outline-variant text-center">
+<p class="text-label-sm font-label-sm text-secondary">
+          Every story curated strictly under 60 words. Unbiased, factual, verified sources only.
+        </p>
+</div>
+</aside>
+</main>
+<!-- Interactive JavaScript for micro-interactions -->
+<script>
+    document.addEventListener('keydown', function(e) {
+      if (e.target.tagName === 'INPUT') return;
+      
+      // J or Arrow Down for Next
+      if (e.key === 'j' || e.key === 'J' || e.key === 'ArrowDown') {
+        flashDeckAction('Next brief loaded');
+      }
+      // K or Arrow Up for Prev
+      if (e.key === 'k' || e.key === 'K' || e.key === 'ArrowUp') {
+        flashDeckAction('Previous brief loaded');
+      }
+      // S for Save
+      if (e.key === 's' || e.key === 'S') {
+        flashDeckAction('Brief saved to archive');
+      }
+      // L for Listen
+      if (e.key === 'l' || e.key === 'L') {
+        flashDeckAction('Audio narration playing (34s)');
+      }
+    });
+
+    function flashDeckAction(message) {
+      const toast = document.createElement('div');
+      toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-4 py-2 rounded-full font-label-md text-label-md shadow-xl z-50 transition-all duration-200 pointer-events-none flex items-center gap-2';
+      toast.innerHTML = '<span class="material-symbols-outlined text-sm text-primary" data-icon="check_circle">check_circle</span> ' + message;
+      document.body.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        setTimeout(() => toast.remove(), 200);
+      }, 1400);
+    }
+  </script>
+</body></html>
