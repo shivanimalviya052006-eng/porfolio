@@ -77,6 +77,80 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
     caseStudy.id === 'mobile-web-redesign' ||
     caseStudy.title.toLowerCase().includes('inshorts') ||
     caseStudy.title.toLowerCase().includes('redesign');
+  const isPanchayat = caseStudy.id === 'panchayat';
+  const isEcoConnect = caseStudy.id === 'ecoconnect';
+
+  if (caseStudy.caseStudyHtml) {
+    return (
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label={`${caseStudy.title} case study`}
+        className="fixed inset-0 z-50 flex flex-col overflow-hidden bg-[#0c0c0c] text-[#e4e1e7] animate-fadeIn"
+      >
+        <header className="z-40 flex shrink-0 items-center justify-between gap-4 border-b border-white/10 bg-[#0e0e12]/95 px-4 py-2.5 backdrop-blur-md sm:px-8">
+          <button
+            type="button"
+            onClick={() => {
+              soundEngine.playClickSound();
+              onClose();
+            }}
+            className="group flex cursor-pointer items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-medium text-stone-200 transition-all hover:bg-white/10 hover:text-white sm:text-sm"
+          >
+            <span className="material-symbols-outlined text-base transition-transform group-hover:-translate-x-1">arrow_back</span>
+            <span>Back to Portfolio</span>
+          </button>
+          <span className="hidden items-center gap-3 text-xs uppercase tracking-widest text-[#c99a5a] md:flex">
+            <span className="h-2 w-2 animate-pulse rounded-full bg-[#c99a5a]" />
+            UX/UI Case Study
+          </span>
+          <div className="flex items-center gap-2">
+            <div className="flex items-center rounded-full border border-white/10 bg-white/5 p-0.5">
+              <button
+                type="button"
+                onClick={handlePrev}
+                title={`Previous: ${prevStudy.title}`}
+                aria-label="Previous case study"
+                className="flex cursor-pointer items-center gap-1 rounded-full px-2.5 py-1.5 text-xs text-stone-300 transition-colors hover:bg-white/10 hover:text-white"
+              >
+                <span className="material-symbols-outlined text-sm">arrow_back_ios_new</span>
+                <span className="hidden font-label-mono text-[11px] sm:inline">Prev</span>
+              </button>
+              <span className="h-3 w-px bg-white/15" />
+              <button
+                type="button"
+                onClick={handleNext}
+                title={`Next: ${nextStudy.title}`}
+                aria-label="Next case study"
+                className="flex cursor-pointer items-center gap-1 rounded-full px-2.5 py-1.5 text-xs text-stone-300 transition-colors hover:bg-white/10 hover:text-white"
+              >
+                <span className="hidden font-label-mono text-[11px] sm:inline">Next</span>
+                <span className="material-symbols-outlined text-sm">arrow_forward_ios</span>
+              </button>
+            </div>
+            <button
+              type="button"
+              onClick={() => {
+                soundEngine.playClickSound();
+                onClose();
+              }}
+              className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-white/20 bg-white/10 text-white transition-all hover:border-rose-400/40 hover:bg-rose-500/20 hover:text-rose-300"
+              aria-label="Close case study"
+            >
+              <span className="material-symbols-outlined text-lg">close</span>
+            </button>
+          </div>
+        </header>
+        <main className="min-h-0 w-full flex-1">
+          <iframe
+            src={caseStudy.caseStudyHtml}
+            title={`${caseStudy.title} UX/UI case study`}
+            className="block h-full w-full border-0 bg-[#090909]"
+          />
+        </main>
+      </div>
+    );
+  }
 
   return (
     <div
@@ -85,7 +159,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
       aria-label={`${caseStudy.title} Case Study Dossier`}
       className="fixed inset-0 z-50 bg-[#0c0c0c] text-[#e4e1e7] overflow-y-auto flex flex-col font-body-md animate-fadeIn"
     >
-      {isInShorts ? (
+      {isInShorts || isPanchayat || isEcoConnect ? (
         <div className="relative w-full h-full flex-grow flex flex-col bg-[#0c0c0c] min-h-screen">
           {/* Floating Next / Prev / Close Controls on the top-right of InShorts case study */}
           <div className="fixed top-2.5 right-4 sm:right-8 z-[100] flex items-center gap-2 pointer-events-auto">
@@ -128,8 +202,20 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
 
           <iframe
             ref={iframeRef}
-            src="/assets/aistudio/InShorts___UX_Case_Study__1__f0778976.html"
-            title="InShorts — Web Redesign Case Study"
+            src={
+              isPanchayat
+                ? '/assets/aistudio/meri_panchayat_editorial_dark_case_study.html'
+                : isEcoConnect
+                  ? '/assets/aistudio/ecoconnect_case_study.html'
+                  : '/assets/aistudio/InShorts___UX_Case_Study__1__f0778976.html'
+            }
+            title={
+              isPanchayat
+                ? 'Meri Panchayat — Product Design Case Study'
+                : isEcoConnect
+                  ? 'EcoConnect — UX/UI Case Study'
+                  : 'InShorts — Web Redesign Case Study'
+            }
             className="w-full h-full border-0 flex-grow"
             style={{ width: '100%', height: '100vh', minHeight: '100vh' }}
             onLoad={() => {

@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Memoria — UX/UI Case Study · Shivani Malviya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:       #090909;
+  --bg2:      #111111;
+  --bg3:      #181818;
+  --card:     #131313;
+  --border:   #222220;
+  --border2:  #2E2E2C;
+  --amber:    #C99A5A;
+  --amber2:   #A07840;
+  --violet:   #7D78C8;
+  --teal:     #78A6A8;
+  --text:     #F1EDE4;
+  --text2:    #A8A49C;
+  --text3:    #5A5852;
+  --serif:    'Cormorant Garamond', Georgia, serif;
+  --sans:     'DM Sans', system-ui, sans-serif;
+  --mono:     'JetBrains Mono', monospace;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);
+  background:var(--bg);
+  color:var(--text);
+  font-size:16px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+#prog{position:fixed;top:0;left:0;height:1px;background:var(--amber);width:0;z-index:999;transition:width .08s linear}
+
+/* NAV */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(9,9,9,0.94);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);
+  padding:0 clamp(20px,6vw,80px);
+  display:flex;align-items:center;justify-content:space-between;height:52px;
+}
+.nav-brand{
+  font-family:var(--serif);font-size:17px;font-weight:500;
+  color:var(--text);text-decoration:none;letter-spacing:0.01em;
+}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{
+  font-size:11px;font-weight:400;letter-spacing:0.06em;
+  text-transform:uppercase;color:var(--text3);text-decoration:none;transition:color .2s;
+}
+.nav-links a:hover{color:var(--amber)}
+@media(max-width:700px){.nav-links{display:none}}
+
+/* LAYOUT */
+.w{max-width:860px;margin:0 auto;padding:0 clamp(20px,6vw,60px)}
+hr.div{border:none;border-top:1px solid var(--border)}
+
+/* COVER */
+.cover{
+  min-height:95vh;display:flex;flex-direction:column;
+  justify-content:flex-end;
+  padding:0 clamp(20px,6vw,80px) 72px;
+  max-width:860px;margin:0 auto;position:relative;
+}
+.cover-label{
+  font-size:11px;font-weight:500;letter-spacing:0.1em;
+  text-transform:uppercase;color:var(--amber);
+  margin-bottom:24px;display:flex;align-items:center;gap:12px;
+}
+.cover-label::before{content:'';width:28px;height:1px;background:var(--amber)}
+.cover h1{
+  font-family:var(--serif);
+  font-size:clamp(52px,9vw,100px);
+  font-weight:500;line-height:0.95;
+  letter-spacing:-0.02em;color:var(--text);
+  margin-bottom:28px;
+}
+.cover h1 em{font-style:italic;font-weight:300;color:var(--amber)}
+.cover-desc{
+  font-size:17px;font-weight:300;color:var(--text2);
+  line-height:1.75;max-width:520px;margin-bottom:48px;
+}
+.cover-meta{
+  display:flex;flex-wrap:wrap;
+  border:1px solid var(--border);border-radius:10px;
+  overflow:hidden;width:fit-content;
+}
+.cm{padding:14px 24px;border-right:1px solid var(--border)}
+.cm:last-child{border-right:none}
+.cm-l{font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--text3);margin-bottom:4px}
+.cm-v{font-size:13px;font-weight:500;color:var(--text)}
+
+/* SECTION */
+.section{padding:88px clamp(20px,6vw,60px);max-width:860px;margin:0 auto}
+.sec-num{font-size:11px;font-weight:500;color:var(--amber);letter-spacing:0.08em;margin-bottom:10px;font-family:var(--mono)}
+h2.sec-title{
+  font-family:var(--serif);
+  font-size:clamp(32px,5vw,52px);font-weight:500;line-height:1.1;
+  letter-spacing:-0.01em;color:var(--text);margin-bottom:14px;
+}
+.sec-sub{font-size:15px;font-weight:300;color:var(--text2);line-height:1.75;max-width:580px;margin-bottom:48px}
+
+/* PULL QUOTE */
+.pull{
+  border-left:2px solid var(--amber);padding:24px 32px;
+  margin:40px 0;background:var(--bg2);border-radius:0 10px 10px 0;
+}
+.pull-label{font-size:9px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber);margin-bottom:12px}
+.pull p{
+  font-family:var(--serif);font-size:clamp(20px,3vw,28px);
+  font-style:italic;font-weight:300;color:var(--text);line-height:1.4;max-width:580px;
+}
+
+/* CHAMBER TAG */
+.chamber-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:10px;font-weight:600;letter-spacing:0.08em;
+  text-transform:uppercase;padding:4px 12px;border-radius:4px;
+  margin-bottom:14px;
+}
+.ct-amber{background:rgba(201,154,90,0.12);color:var(--amber);border:1px solid rgba(201,154,90,0.2)}
+.ct-violet{background:rgba(125,120,200,0.12);color:var(--violet);border:1px solid rgba(125,120,200,0.2)}
+.ct-teal{background:rgba(120,166,168,0.12);color:var(--teal);border:1px solid rgba(120,166,168,0.2)}
+
+/* CARDS */
+.card{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:28px 32px;margin-bottom:14px;
+}
+.card-label{
+  font-size:9px;font-weight:600;letter-spacing:0.1em;
+  text-transform:uppercase;color:var(--amber);margin-bottom:14px;
+}
+.card p{font-size:14px;line-height:1.75;color:var(--text2)}
+.card p+p{margin-top:10px}
+
+.blist{list-style:none;display:flex;flex-direction:column;gap:10px}
+.blist li{
+  display:flex;gap:12px;align-items:flex-start;
+  font-size:14px;color:var(--text2);line-height:1.6;
+}
+.blist li::before{
+  content:'';width:4px;height:4px;border-radius:50%;
+  background:var(--amber);flex-shrink:0;margin-top:9px;
+}
+
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:640px){.grid-2,.grid-3{grid-template-columns:1fr}}
+
+/* PERSONA */
+.persona-card{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:28px;position:relative;overflow:hidden;
+}
+.persona-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--amber)}
+.persona-role{font-size:9px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--amber);margin-bottom:12px}
+.persona-name{font-family:var(--serif);font-size:24px;font-weight:500;color:var(--text);margin-bottom:4px}
+.persona-desc{font-size:13px;color:var(--text2);margin-bottom:16px;line-height:1.6}
+.persona-quote{
+  font-family:var(--serif);font-style:italic;font-size:15px;
+  color:var(--text);line-height:1.5;border-top:1px solid var(--border);
+  padding-top:14px;margin-top:4px;
+}
+
+/* INSIGHT LIST */
+.insight-list{display:flex;flex-direction:column;gap:2px;margin-top:40px}
+.insight-item{
+  display:grid;grid-template-columns:64px 1fr;
+  background:var(--card);border:1px solid var(--border);
+  border-radius:12px;overflow:hidden;margin-bottom:2px;
+}
+.insight-n{
+  font-family:var(--serif);font-size:36px;font-weight:500;
+  color:var(--border2);padding:24px 0 24px 24px;line-height:1;
+}
+.insight-body{padding:24px 28px}
+.insight-body h4{font-size:15px;font-weight:600;color:var(--text);margin-bottom:6px}
+.insight-body p{font-size:13px;color:var(--text2);line-height:1.65}
+
+/* CHAMBER CARDS */
+.chamber-block{
+  border:1px solid var(--border);border-radius:14px;overflow:hidden;
+  margin-bottom:14px;
+}
+.chamber-head{padding:24px 28px;border-bottom:1px solid var(--border)}
+.chamber-head-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.chamber-num{font-family:var(--mono);font-size:11px;color:var(--text3)}
+.chamber-title{
+  font-family:var(--serif);font-size:22px;font-weight:500;
+  color:var(--text);line-height:1.2;
+}
+.chamber-subtitle{font-size:13px;color:var(--text2);margin-top:4px}
+.chamber-features{
+  display:grid;grid-template-columns:1fr 1fr;gap:1px;
+  background:var(--border);
+}
+@media(max-width:600px){.chamber-features{grid-template-columns:1fr}}
+.cf-item{background:var(--card);padding:18px 20px}
+.cf-label{font-size:10px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:6px}
+.cf-label.amber{color:var(--amber)}
+.cf-label.violet{color:var(--violet)}
+.cf-label.teal{color:var(--teal)}
+.cf-text{font-size:13px;color:var(--text2);line-height:1.55}
+
+/* SCREEN PLACEHOLDER */
+.screen-placeholder-row{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:16px;margin-top:40px;
+}
+@media(max-width:640px){.screen-placeholder-row{grid-template-columns:1fr}}
+.screen-ph{
+  border:1px dashed var(--border2);border-radius:16px;
+  background:var(--bg2);aspect-ratio:9/16;
+  display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:10px;
+  color:var(--text3);font-size:12px;text-align:center;padding:24px;
+}
+.ph-num{font-family:var(--mono);font-size:10px;color:var(--text3);letter-spacing:0.06em}
+.ph-label{font-size:12px;color:var(--text2);font-weight:500;margin-top:4px}
+
+/* DEC LIST */
+.dec-list{margin-top:40px;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.dec-item{
+  display:grid;grid-template-columns:60px 1fr;
+  border-bottom:1px solid var(--border);background:var(--card);
+}
+.dec-item:last-child{border-bottom:none}
+.dec-n{
+  font-family:var(--serif);font-size:28px;font-weight:500;
+  color:var(--border2);padding:26px 0 26px 24px;line-height:1;
+}
+.dec-body{padding:26px 28px 26px 14px}
+.dec-body h4{font-size:14px;font-weight:600;color:var(--text);margin-bottom:6px}
+.dec-body p{font-size:13px;color:var(--text2);line-height:1.65}
+.dec-tag{
+  display:inline-block;font-size:10px;font-weight:500;
+  padding:2px 8px;border-radius:4px;margin-top:8px;
+}
+.dt-amber{color:var(--amber);background:rgba(201,154,90,0.1)}
+.dt-violet{color:var(--violet);background:rgba(125,120,200,0.1)}
+.dt-teal{color:var(--teal);background:rgba(120,166,168,0.1)}
+
+/* PRINCIPLES */
+.principles-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+@media(max-width:600px){.principles-grid{grid-template-columns:1fr}}
+.principle-card{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:28px;
+  display:grid;grid-template-columns:36px 1fr;gap:16px;align-items:start;
+}
+.p-icon{
+  width:36px;height:36px;border-radius:8px;
+  background:rgba(201,154,90,0.08);border:1px solid rgba(201,154,90,0.15);
+  display:flex;align-items:center;justify-content:center;font-size:16px;
+}
+.principle-card h4{font-size:13px;font-weight:600;color:var(--text);margin-bottom:5px}
+.principle-card p{font-size:12px;color:var(--text2);line-height:1.6}
+
+/* LIM */
+.lim-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+@media(max-width:600px){.lim-grid{grid-template-columns:1fr}}
+.lim-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:28px}
+.lim-card h4{font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:18px}
+.lc-green h4{color:#52A878}
+.lc-amber h4{color:var(--amber)}
+.lim-item{display:flex;gap:10px;font-size:13px;color:var(--text2);line-height:1.55;margin-bottom:10px}
+.lc-green .lim-item::before{content:'✓';color:#52A878;font-weight:700;flex-shrink:0}
+.lc-amber .lim-item::before{content:'→';color:var(--amber);font-weight:700;flex-shrink:0}
+
+/* REFLECTION */
+.ref-box{border:1px solid var(--border);border-radius:16px;overflow:hidden;margin-top:40px}
+.ref-top{background:var(--bg2);padding:48px;border-bottom:1px solid var(--border)}
+.ref-top h3{
+  font-family:var(--serif);font-size:clamp(22px,3.5vw,34px);
+  font-weight:400;font-style:italic;color:var(--text);line-height:1.25;margin-bottom:16px;
+}
+.ref-top p{font-size:14px;color:var(--text2);line-height:1.75;max-width:560px}
+.ref-bottom{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border)}
+@media(max-width:600px){.ref-bottom{grid-template-columns:1fr}}
+.ref-col{background:var(--card);padding:32px}
+.ref-col h4{font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
+.ref-item{display:flex;gap:10px;font-size:13px;color:var(--text2);line-height:1.55;margin-bottom:10px}
+.ref-keep .ref-item::before{content:'↗';color:#52A878;flex-shrink:0}
+.ref-improve .ref-item::before{content:'→';color:var(--amber);flex-shrink:0}
+
+/* CLOSING */
+.closing{padding:80px clamp(20px,6vw,60px);max-width:860px;margin:0 auto;text-align:center}
+.closing-text{
+  font-family:var(--serif);font-size:clamp(24px,4vw,42px);
+  font-weight:400;font-style:italic;color:var(--text2);line-height:1.4;
+  max-width:640px;margin:0 auto 40px;
+}
+.closing-text span{color:var(--amber);font-style:normal}
+
+/* FOOTER */
+footer{
+  border-top:1px solid var(--border);
+  padding:36px clamp(20px,6vw,60px);
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:12px;
+}
+.f-name{font-size:13px;font-weight:500;color:var(--text)}
+.f-sub{font-size:11px;color:var(--text3);margin-top:3px}
+
+@media(prefers-reduced-motion:no-preference){
+  body{animation:fi .5s ease both}
+  @keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+
+<div id="prog"></div>
+
+<nav>
+  <a href="#" class="nav-brand">Memoria</a>
+  <ul class="nav-links">
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#problem">Problem</a></li>
+    <li><a href="#persona">Persona</a></li>
+    <li><a href="#chambers">Chambers</a></li>
+    <li><a href="#decisions">Decisions</a></li>
+    <li><a href="#screens">Screens</a></li>
+    <li><a href="#reflection">Reflection</a></li>
+  </ul>
+</nav>
+
+<!-- COVER -->
+<div class="cover">
+  <p class="cover-label">UX/UI Case Study &middot; Concept Project &middot; 2026</p>
+  <h1>Memo<em>ria</em></h1>
+  <p class="cover-desc">A digital museum for memories, dreams, and parallel futures — built because the people we love deserve more than a camera roll.</p>
+  <div class="cover-meta">
+    <div class="cm"><p class="cm-l">Role</p><p class="cm-v">UX/UI Designer</p></div>
+    <div class="cm"><p class="cm-l">Platform</p><p class="cm-v">Responsive Web App</p></div>
+    <div class="cm"><p class="cm-l">Type</p><p class="cm-v">Concept · No Figma</p></div>
+    <div class="cm"><p class="cm-l">Status</p><p class="cm-v">Screens in progress</p></div>
+  </div>
+</div>
+
+<hr class="div"/>
+
+<!-- 01 OVERVIEW -->
+<section class="section" id="overview">
+  <p class="sec-num">01 — Overview</p>
+  <h2 class="sec-title">Not an app. A museum<br>you build for yourself.</h2>
+  <p class="sec-sub">Memoria treats personal memories, dreams, and life decisions as museum artifacts — not content to be scrolled past and forgotten. It is organized around three distinct chambers, each with its own atmosphere, language, and purpose.</p>
+
+  <div class="grid-3">
+    <div class="card">
+      <p class="card-label" style="color:var(--amber)">Chamber I</p>
+      <p><strong style="color:var(--text)">The Memory Archive</strong><br/>Past episodes — people, places, photographs, and the room tones that made them real.</p>
+    </div>
+    <div class="card">
+      <p class="card-label" style="color:var(--violet)">Chamber II</p>
+      <p><strong style="color:var(--text)">The Dreamscape</strong><br/>Nocturnal visions logged with emotional resonance — before they dissolve within ten minutes of waking.</p>
+    </div>
+    <div class="card">
+      <p class="card-label" style="color:var(--teal)">Chamber III</p>
+      <p><strong style="color:var(--text)">Parallel Futures</strong><br/>Major life decisions modelled as navigable branches — not crossroads to dread, but possibilities to explore.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:14px">
+    <p class="card-label">Origin</p>
+    <p>This idea came from a personal moment — sitting with family, watching them flip through an old photo album. The way their faces changed when they saw an old image. The way a single photograph brought back not just a memory, but a smell, a voice, a whole feeling. I thought: what if that experience could exist digitally — with the same reverence, the same care, the same weight?</p>
+    <p style="margin-top:10px">Memoria is a concept project. No Figma screens exist yet — the case study documents the thinking, the structure, and the design decisions that would guide the build. Screens will be added as the project develops.</p>
+  </div>
+</section>
+
+<hr class="div"/>
+
+<!-- 02 PROBLEM -->
+<section class="section" id="problem">
+  <p class="sec-num">02 — Problem</p>
+  <h2 class="sec-title">Our memories are stored.<br>They are not <em>kept.</em></h2>
+  <p class="sec-sub">The tools we use to hold memories were designed for sharing, not for preserving. The result is a kind of slow forgetting — not because the memories are gone, but because the containers are wrong.</p>
+
+  <div class="pull">
+    <p class="pull-label">The Framing</p>
+    <p>"What if the moments that shaped us deserved the same care a museum gives to a painting?"</p>
+  </div>
+
+  <div class="grid-2" style="margin-top:40px">
+    <div class="card">
+      <p class="card-label">Feed Amnesia</p>
+      <p>Photos and thoughts scatter across Instagram stories, WhatsApp notes, and camera rolls. They disappear into algorithmic feeds within 24 hours — not because they meant nothing, but because the platform was not built to hold them.</p>
+    </div>
+    <div class="card">
+      <p class="card-label">Missing Emotional Context</p>
+      <p>Cloud photo albums store timestamps and GPS coordinates. They do not store what the room smelled like, who said what, or what promise was made in that moment. The metadata is there. The memory is not.</p>
+    </div>
+    <div class="card">
+      <p class="card-label">The Forgotten Subconscious</p>
+      <p>Dreams dissolve within ten minutes of waking. Despite carrying real emotional weight — recurring imagery, feelings, symbols — they are never logged, never reflected upon, never connected to the patterns of waking life.</p>
+    </div>
+    <div class="card">
+      <p class="card-label">Decisions Without Architecture</p>
+      <p>Major life bifurcations — relocating, changing paths, choosing between futures — are experienced as stressful crossroads. There is no tool that lets you hold two possible futures side by side and think clearly about both.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="div"/>
+
+<!-- 03 PERSONA -->
+<section class="section" id="persona">
+  <p class="sec-num">03 — Persona</p>
+  <h2 class="sec-title">Kripali, 24.<br>Artist. Digital Archivist.</h2>
+  <p class="sec-sub">The persona was built from a real starting point — a person who thinks in images, feels in textures, and has been trying for years to find a container worthy of her inner world.</p>
+
+  <div class="persona-card" style="margin-bottom:14px">
+    <p class="persona-role">Primary Persona · User Archetype</p>
+    <p class="persona-name">Kripali</p>
+    <p class="persona-desc">24, artist and writer. Lives between cities. Keeps a physical journal but loses it. Takes photographs but forgets why she took them. Has recurring dreams she cannot explain. Faces a significant life decision — which city, which path — and feels no existing tool can hold the complexity of that choice.</p>
+    <p class="persona-quote">"I don't want a diary app. I want something that treats my life the way a museum treats art — with context, with reverence, with the understanding that it meant something."</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="card-label">What She Needs</p>
+      <ul class="blist">
+        <li>A place for memories that holds emotional context, not just timestamps.</li>
+        <li>A space to log dreams before they dissolve — with enough structure to find patterns later.</li>
+        <li>A way to think through a major decision without anxiety — by seeing both futures clearly.</li>
+        <li>Something that feels personal enough to trust with the parts of her life she doesn't post publicly.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <p class="card-label">What She Has Tried</p>
+      <ul class="blist">
+        <li>Instagram and Apple Photos — good for storage, not for meaning.</li>
+        <li>Notion — too structural, too blank, too much setup for an emotional moment.</li>
+        <li>Dream journals — physical ones she loses; app ones that feel clinical.</li>
+        <li>Pros/cons lists for decisions — reductive, anxiety-inducing, missing the texture of what each path would actually feel like.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="div"/>
+
+<!-- 04 CHAMBERS -->
+<section class="section" id="chambers">
+  <p class="sec-num">04 — The Three Chambers</p>
+  <h2 class="sec-title">Three spaces. Three kinds<br>of inner experience.</h2>
+  <p class="sec-sub">Each chamber has its own visual language, interaction grammar, and emotional purpose. They are connected — a memory can link to a dream; a dream can influence a future — but each is complete on its own.</p>
+
+  <!-- Chamber I -->
+  <div class="chamber-block" style="margin-top:40px">
+    <div class="chamber-head">
+      <div class="chamber-head-top">
+        <span class="chamber-num">CHAMBER · 01</span>
+        <span class="chamber-tag ct-amber">Memory Archive</span>
+      </div>
+      <div class="chamber-title">The Past, Held Carefully</div>
+      <div class="chamber-subtitle">Curated episodes from real life — people, places, moments. Searchable by geography (Bhopal, Delhi, Dharamshala), time, and the people present in each memory.</div>
+    </div>
+    <div class="chamber-features">
+      <div class="cf-item">
+        <div class="cf-label amber">What it holds</div>
+        <div class="cf-text">Filmic photographs, literary descriptions of the moment, the people present, related dreams, and an evocative audio room tone — the ambient sound of the space where the memory happened.</div>
+      </div>
+      <div class="cf-item">
+        <div class="cf-label amber">How it's organised</div>
+        <div class="cf-text">Dynamic card grid with featured, portrait, and landscape layouts. Filterable by geography, time period, and the people involved. Each memory is a room you walk into, not a post you scroll past.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chamber II -->
+  <div class="chamber-block">
+    <div class="chamber-head">
+      <div class="chamber-head-top">
+        <span class="chamber-num">CHAMBER · 02</span>
+        <span class="chamber-tag ct-violet">The Dreamscape</span>
+      </div>
+      <div class="chamber-title">The Subconscious, Mapped</div>
+      <div class="chamber-subtitle">A logbook for nocturnal visions — with emotional resonance percentages, recurring symbol interpretations, and a spatial constellation view connecting dreams to each other and to waking memories.</div>
+    </div>
+    <div class="chamber-features">
+      <div class="cf-item">
+        <div class="cf-label violet">What it holds</div>
+        <div class="cf-text">Dream entries with emotional resonance percentages (Wonder, Melancholia, Euphoria, Lucidity). Archetypal symbol interpretations. Links to memories and people the dream surfaces.</div>
+      </div>
+      <div class="cf-item">
+        <div class="cf-label violet">The constellation view</div>
+        <div class="cf-text">An interactive 2D canvas placing dreams in spatial proximity based on emotional similarity — letting patterns emerge visually over time. The subconscious, made legible.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chamber III -->
+  <div class="chamber-block">
+    <div class="chamber-head">
+      <div class="chamber-head-top">
+        <span class="chamber-num">CHAMBER · 03</span>
+        <span class="chamber-tag ct-teal">Parallel Futures</span>
+      </div>
+      <div class="chamber-title">The Possible, Side by Side</div>
+      <div class="chamber-subtitle">Major life decisions modelled as explorable branches — not to predict the future, but to hold the texture of each path long enough to think clearly about it.</div>
+    </div>
+    <div class="chamber-features">
+      <div class="cf-item">
+        <div class="cf-label teal">What it holds</div>
+        <div class="cf-text">Side-by-side branch comparisons (e.g., Kyoto Studio vs. Bangalore Collective vs. Independent Residency) with milestone timelines, uncertainty factors, and the emotional quality of each path.</div>
+      </div>
+      <div class="cf-item">
+        <div class="cf-label teal">The key distinction</div>
+        <div class="cf-text">This is not a pros/cons list. It is a way to inhabit a possible future long enough to feel it — not to calculate it. The uncertainty factor acknowledges what cannot be known.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Connections Network -->
+  <div class="card" style="margin-top:14px">
+    <p class="card-label">Connections Network — Cross-Chamber Layer</p>
+    <p>A force-directed relationship graph connecting people (Aarav, Dadi, Rohan, Priya) to the memories, dreams, and decisions they appear in. The network makes visible what linear timelines cannot: who keeps recurring, which relationships surface in dreams, whose presence shapes the future branches being considered.</p>
+  </div>
+</section>
+
+<hr class="div"/>
+
+<!-- 05 DESIGN DECISIONS -->
+<section class="section" id="decisions">
+  <p class="sec-num">05 — Design Decisions</p>
+  <h2 class="sec-title">Every choice made in service<br>of the same idea.</h2>
+  <p class="sec-sub">The product thinking behind Memoria. What was chosen, what was rejected, and why each decision points back to the central thesis: memories deserve museum-grade reverence.</p>
+
+  <div class="dec-list">
+    <div class="dec-item">
+      <div class="dec-n">01</div>
+      <div class="dec-body">
+        <h4>Dark architectural aesthetic — not decorative, functional</h4>
+        <p>The obsidian background (#090909) was not chosen for mood. It was chosen to remove visual competition — to let the memory, the photograph, the dream entry be the only thing in the room. White interfaces compete. Dark ones recede. The museum walls are dark for the same reason.</p>
+        <span class="dec-tag dt-amber">↳ Why: Content deserves negative space</span>
+      </div>
+    </div>
+    <div class="dec-item">
+      <div class="dec-n">02</div>
+      <div class="dec-body">
+        <h4>Three accent colours — one per chamber, semantically meaningful</h4>
+        <p>Amber gold for memories (aged paper, afternoon light). Violet for dreams (twilight, subconscious mystery). Teal for futures (blueprint lines, horizon). These are not brand colours chosen for aesthetics — they are navigational tools. The colour tells you which chamber you are in before the text does.</p>
+        <span class="dec-tag dt-violet">↳ Why: Colour as wayfinding, not decoration</span>
+      </div>
+    </div>
+    <div class="dec-item">
+      <div class="dec-n">03</div>
+      <div class="dec-body">
+        <h4>Serif + Sans + Mono — three voices for three layers</h4>
+        <p>Cormorant Garamond carries the literary, emotional content — memories and dreams. DM Sans handles the UI layer — navigation, metadata, actions. JetBrains Mono is reserved for coordinates, dates, and archival catalogue numbers. Each typeface has a job. None crosses into the other's territory.</p>
+        <span class="dec-tag dt-amber">↳ Why: Typography as information architecture</span>
+      </div>
+    </div>
+    <div class="dec-item">
+      <div class="dec-n">04</div>
+      <div class="dec-body">
+        <h4>No infinite scroll — chamber architecture instead</h4>
+        <p>The decision to organise Memoria into distinct architectural chambers rather than a single scrolling feed was the central UX decision of the project. Infinite scroll is designed to prevent stopping. Memoria is designed to make stopping feel like arrival. Entering a chamber is a deliberate act, not a passive drift.</p>
+        <span class="dec-tag dt-teal">↳ Why: Intentional entry over passive consumption</span>
+      </div>
+    </div>
+    <div class="dec-item">
+      <div class="dec-n">05</div>
+      <div class="dec-body">
+        <h4>Emotional resonance percentages — qualitative made legible</h4>
+        <p>Dream entries include percentages for emotional qualities (85% Wonder, 40% Lucidity). This was a deliberate choice to make subjective experience searchable and comparable over time — not to quantify emotion, but to give it enough structure to find patterns. The percentage is an interface affordance, not a measurement claim.</p>
+        <span class="dec-tag dt-violet">↳ Why: Pattern recognition across the subconscious</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="div"/>
+
+<!-- 06 IA -->
+<section class="section">
+  <p class="sec-num">06 — Information Architecture</p>
+  <h2 class="sec-title">Six primary experiences.<br>One coherent museum.</h2>
+  <p class="sec-sub">The architecture is organised so that each chamber is complete independently, but every chamber connects to the others through the Connections Network and the Chronological Story Timeline.</p>
+
+  <div class="dec-list" style="margin-top:40px">
+    <div class="dec-item">
+      <div class="dec-n" style="font-size:20px;padding-top:28px">I</div>
+      <div class="dec-body">
+        <h4>Entry Hall &amp; Museum Lobby</h4>
+        <p>The architectural portal. Chamber gateways, curator statement, and the ambient soundscape that shifts as you move between spaces. The entry hall establishes that this is a different kind of digital experience before any content is shown.</p>
+      </div>
+    </div>
+    <div class="dec-item">
+      <div class="dec-n" style="font-size:20px;padding-top:28px">II</div>
+      <div class="dec-body">
+        <h4>Chamber 01: The Memory Archive</h4>
+        <p>Curated card grid with dynamic layouts. Timeline and geographic filters. Each card is an entry point into a Memory Detail Room — an immersive single-memory exhibition with ambient tone, attached people, and linked dream echoes.</p>
+      </div>
+    </div>
+    <div class="dec-item">
+      <div class="dec-n" style="font-size:20px;padding-top:28px">III</div>
+      <div class="dec-body">
+        <h4>Chamber 02: The Dreamscape</h4>
+        <p>Dream logbook with emotional resonance meters. Surreal imagery and symbol interpretations. Access to the Spatial Dream World — the interactive constellation canvas mapping dreams in emotional proximity.</p>
+      </div>
+    </div>
+    <div class="dec-item">
+      <div class="dec-n" style="font-size:20px;padding-top:28px">IV</div>
+      <div class="dec-body">
+        <h4>Chamber 03: Parallel Futures</h4>
+        <p>Side-by-side branch explorer. Milestone timelines across 2024–2028. Uncertainty factors. The emotional quality of each path made visible and comparable.</p>
+      </div>
+    </div>
+    <div class="dec-item">
+      <div class="dec-n" style="font-size:20px;padding-top:28px">V</div>
+      <div class="dec-body">
+        <h4>Chronological Story Timeline</h4>
+        <p>A cross-chamber autobiographical narrative arc weaving memories, significant dreams, and major decisions into a single linear thread — the shape of a life, made visible.</p>
+      </div>
+    </div>
+    <div class="dec-item">
+      <div class="dec-n" style="font-size:20px;padding-top:28px">VI</div>
+      <div class="dec-body">
+        <h4>Connections Network Graph</h4>
+        <p>Interactive force-directed relationship constellation. People (Aarav, Dadi, Rohan, Priya) linked to the memories and dreams they inhabit. Reveals patterns that chronological organisation cannot — who keeps appearing, whose presence shapes what.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="div"/>
+
+<!-- 07 SCREENS -->
+<section class="section" id="screens">
+  <p class="sec-num">07 — Visual Direction · Screens</p>
+  <h2 class="sec-title">Screens to be added.<br>Direction is set.</h2>
+  <p class="sec-sub">Memoria is a concept project — no Figma screens exist yet. The placeholders below mark where each key screen will live. The visual direction, colour system, and typographic hierarchy are fully defined and ready to be built from.</p>
+
+
+
+  <!-- Design system tokens -->
+  <div class="card" style="margin-top:40px">
+    <p class="card-label">Design System · Colour &amp; Type</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px">
+      <div style="display:flex;align-items:center;gap:8px">
+        <div style="width:24px;height:24px;border-radius:5px;background:#090909;border:1px solid #333"></div>
+        <span style="font-size:12px;color:var(--text2)">Obsidian Deep</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <div style="width:24px;height:24px;border-radius:5px;background:#C99A5A"></div>
+        <span style="font-size:12px;color:var(--text2)">Amber Gold · Memory</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <div style="width:24px;height:24px;border-radius:5px;background:#7D78C8"></div>
+        <span style="font-size:12px;color:var(--text2)">Dream Violet · Subconscious</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <div style="width:24px;height:24px;border-radius:5px;background:#78A6A8"></div>
+        <span style="font-size:12px;color:var(--text2)">Future Teal · Decision</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <div style="width:24px;height:24px;border-radius:5px;background:#F1EDE4;border:1px solid #333"></div>
+        <span style="font-size:12px;color:var(--text2)">Pristine Paper · Text</span>
+      </div>
+    </div>
+    <p style="font-size:13px;color:var(--text2)"><strong style="color:var(--text)">Display:</strong> Cormorant Garamond (literary, emotional content) &nbsp;·&nbsp; <strong style="color:var(--text)">UI:</strong> DM Sans (navigation, actions, metadata) &nbsp;·&nbsp; <strong style="color:var(--text)">Archive:</strong> JetBrains Mono (coordinates, dates, catalogue numbers)</p>
+  </div>
+</section>
+
+<hr class="div"/>
+
+<!-- 08 VALIDATION -->
+<section class="section">
+  <p class="sec-num">08 — Validation &amp; Limitations</p>
+  <h2 class="sec-title">What this project is — and what it is not yet.</h2>
+  <p class="sec-sub">Being honest about the stage of a project is itself a design decision. Memoria is a concept. The thinking is complete; the build is not.</p>
+
+  <div class="lim-grid">
+    <div class="lim-card lc-green">
+      <h4>What Exists</h4>
+      <div class="lim-item">A fully defined product concept with a clear problem, three distinct solutions, and a coherent design language.</div>
+      <div class="lim-item">An information architecture covering six primary experiences across three interconnected chambers.</div>
+      <div class="lim-item">A complete design system — colours, typography, spacing — ready to design from.</div>
+      <div class="lim-item">A persona grounded in a real observed behaviour: the way people respond to physical photo albums.</div>
+    </div>
+    <div class="lim-card lc-amber">
+      <h4>What Still Needs to be Built</h4>
+      <div class="lim-item">No Figma screens exist yet — visual design is directional, not executed.</div>
+      <div class="lim-item">The Connections Network and Dream Constellation views have not been prototyped — the interaction model is described but not tested.</div>
+      <div class="lim-item">No user testing has been conducted. The emotional resonance percentage system is a design hypothesis, not a validated mechanic.</div>
+      <div class="lim-item">The procedural audio layer (Web Audio API) is conceptual — no implementation exists.</div>
+    </div>
+  </div>
+</section>
+
+<hr class="div"/>
+
+<!-- 09 REFLECTION -->
+<section class="section" id="reflection">
+  <p class="sec-num">09 — Reflection</p>
+  <h2 class="sec-title">What this project is really about.</h2>
+
+  <div class="ref-box">
+    <div class="ref-top">
+      <h3>"My family kept their memories in albums. I wanted to build the digital equivalent of that — not a feed, not a folder, but something you sit down with."</h3>
+      <p>The image that started Memoria was simple: watching family members flip through a physical photo album, the way their faces changed when they found an old image. No app had replicated that feeling — the weight of a physical album, the way you stop instead of scroll, the way a single photograph brings back a whole world. That is what Memoria is trying to build.</p>
+    </div>
+    <div class="ref-bottom">
+      <div class="ref-col ref-keep">
+        <h4>What I Would Keep</h4>
+        <div class="ref-item">The three-chamber architecture — it creates genuine separation between past, subconscious, and future.</div>
+        <div class="ref-item">The colour-as-wayfinding system — amber, violet, teal are semantic, not decorative.</div>
+        <div class="ref-item">The Connections Network — it surfaces the relational patterns that linear timelines cannot show.</div>
+        <div class="ref-item">The honest framing of Parallel Futures as a tool for reflection, not prediction.</div>
+      </div>
+      <div class="ref-col ref-improve">
+        <h4>What I Would Do Next</h4>
+        <div class="ref-item">Build and test the Entry Hall experience — the first impression carries the most weight.</div>
+        <div class="ref-item">Prototype the Dream Constellation view — the concept is strong but the interaction is untested.</div>
+        <div class="ref-item">Test the emotional resonance percentage system with real users logging real dreams.</div>
+        <div class="ref-item">Validate whether the chamber architecture feels like arrival or friction — the core UX risk of the whole project.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="div"/>
+
+<div class="closing">
+  <p class="closing-text">Memories deserve more than a camera roll. They deserve a <span>museum.</span></p>
+</div>
+
+<hr class="div"/>
+
+<footer>
+  <div>
+    <p class="f-name">Shivani Malviya — UI/UX Designer</p>
+    <p class="f-sub">Memoria &middot; UX/UI Case Study &middot; Concept Project &middot; 2026</p>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{
+  const p=window.scrollY/(document.documentElement.scrollHeight-window.innerHeight);
+  document.getElementById('prog').style.width=(p*100)+'%';
+});
+</script>
+</body>
+</html>

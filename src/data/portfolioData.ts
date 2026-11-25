@@ -22,6 +22,7 @@ export interface CaseStudy {
   metrics: { label: string; value: string }[];
   tags: string[];
   toolsUsed: string[];
+  caseStudyHtml?: string;
 }
 
 export const CASE_STUDIES: CaseStudy[] = [
@@ -35,7 +36,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     timeline: '2 Months Iteration',
     impact: '92% Onboarding Completion',
     deliverables: 'User Research, High-Fidelity Figma Prototype, Design System',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuC71_Rkor4AkA6vnVZMp7r846jDt-t4BP_QXeEFlThKRpH85zXA9aCbP9Nz6gWCFtQl6q60YOJ3F9_qRVAw9zEAAN5pdQEsm8IJwKpXoRbxTZML-gjKf5ki9O_e2K84UO3fI8udYNO0-LcmUitsdk1mLLk3GdBo6Sh9uHRBOoOSNsiU-cPV3rhg1HHOjwvFkW95KBMtvMxjikefaEnN_KfkBiTC8TNwn8hHEcEcPRPZp1KhYe38q3Kmt88v_MYdmzPzb5zN0P7mB7BU8yg',
+    image: '/assets/aistudio/ecoconnect-mockups-portfolio.png',
     summary: 'A cleaner planet starts with a connected community. Simple, calm, sustainable and purposeful living app. That connect local market to buyer and deliver eco friendly product.',
     uncomfortableQuestion: 'Why does caring about the environment feel like filling out taxes? Why do existing carbon trackers induce guilt instead of community empowerment?',
     problem: 'Eco-conscious citizens often face decision fatigue and fragmented tools when trying to adopt sustainable habits. Traditional apps rely on punitive carbon statistics, leading to a 74% drop-off within 7 days.',
@@ -136,7 +137,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     timeline: '6 Weeks Sprint',
     impact: '71% Faster Complaint Filing',
     deliverables: 'Information Architecture, Forms Redesign, Component Library',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCRfU5HM4QZRSMfLXXz46Ed1BbnfZBcoV4BBGgQ4knHIIZCJaW07Rr6Rqabbvw2CtVKYBmuCOJWDyDSl7BgWrs0NU6j1Gq5Ps07vSuzlHPoH5rkTc4-050clGVDq35sFIL5qWo0zFNdJv2Jgm2D6iWk-OiJdfxouC4vfF4FBGJ7i3rrobSaEtmbQ4rJUyYJ4HpRK5LnkyStCblWkzpJQLqBKCETaUOrw6UQBbpnpUfSl8LA4Eu7aSOECw',
+    image: '/assets/aistudio/panchayat-kommodo-preview.png',
     summary: 'Empowering rural governance with accessible civic issue reporting, real-time grievance tracking and intuitive multilingual interface design.',
     uncomfortableQuestion: 'Why does reporting a broken streetlight or pothole require navigating 14 bureaucratic dropdowns? Why does civic feedback disappear into an administrative black box?',
     problem: 'Citizens avoid municipal reporting portals due to confusing departmental taxonomy, endless text fields, and zero feedback on resolution status, breeding citizen apathy.',
@@ -237,7 +238,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     timeline: '1 Week Sprint',
     impact: '3-Column Desktop IA',
     deliverables: 'Desktop Adaptation, Priority Model, Redesigned Screens',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBhFreZbmmA_vlpBXqQ1Stb-zCEAHHFMAvKpMHcXssNqOrvHmTn4iZknUibC-rQZpfHlsvnuHTHdosdz2s7O12QEldvbN7zbbcZyYHLY3BVM5x0rasOpZSjQy1xLuH1bxb9DIo-5YZR6oRv3HN3yEVqEV5uIps4c9pTnL8yDp5u3ZAO2jfm5-I9nsWIkir_Y9LeayfwenHDV-f1T5evDaQLfHBg6SuyymBrWPRH5g84wNM54a35HEEJ4nfoIgOkNHIUpRYhfjS-Crl49eM',
+    image: '/assets/aistudio/inshorts-kommodo-preview.png',
     summary: 'Clean focused news reading interface with real time updates, topics categorization and streamlined audio/visual content delivery.',
     uncomfortableQuestion: 'Why do desktop web versions of mobile apps feel like giant, stretched-out phone screens? How do we use wide screens to reduce clicks without clutter?',
     problem: 'Directly stretching a mobile touch app to 1440px desktop screens leads to comical whitespace voids, excessive vertical scrolling, and broken ergonomics for mouse/keyboard users.',
@@ -329,37 +330,38 @@ export const CASE_STUDIES: CaseStudy[] = [
     toolsUsed: ['Figma', 'Adobe XD', 'Responsive Breakpoint Grids', 'Accessibility Evaluation Tools']
   },
   {
-    id: 'resonance',
-    tag: '[ 04 // SENSORY UI & REALTIME AUDIO ]',
-    handwrittenTag: '"analogue tube circuit"',
-    title: 'Resonance System',
-    subtitle: 'Winter 2024 | Creative Technology Prototype',
-    role: 'Creative Technologist & UI Designer',
-    timeline: '3 Months Prototyping',
-    impact: '120 FPS Realtime Audio-Viz',
-    deliverables: 'Web Audio API, Tactile Controls, Soundscape Architecture',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCk9_B0kxURrkLX_alwg7rzjO4MBQHrRR1xJ35WsjXL0WKRpgl7mRijSjeGpBadbKuZW0A6jC_mXPlSaK3_oZ8UfveuqGpC0oox5Kn3Vk3dzGapPiJ2ovcEu-IHROgUUFqqgaroHqqI1Lb7OAGpYRxsLOAtgwSqPRLOEBg6pPew4koAnW1BI5cokZ1ZMiWvyBtZHZCBhroyPsoFMjzXZCDyX-5t2gXptrfgsstPbYt2BTn0eZ5cI2UJkiw4wPc1Zvxuz-zHPt_uzRYdjWY',
-    summary: 'An interactive website experience for memories dreams and possible future experience.',
-    uncomfortableQuestion: 'Why do digital software synthesizers feel so cold and disconnected compared to analog instruments with physical dials and warm harmonic tube glow?',
-    problem: 'Musicians and sound designers spend 60% of their creative energy clicking tiny software knobs with zero tactile weight or visual spatial feedback.',
-    solution: 'Engineered an organic tactile sensory interface combining vintage vacuum-tube warmth simulations, responsive Lissajous waveform visualizations, and rotary drag ergonomics.',
+    id: 'memoria',
+    tag: '[ 04 // SPATIAL ARCHIVE & STORYTELLING ]',
+    handwrittenTag: '"a museum of becoming"',
+    title: 'MEMORIA',
+    subtitle: 'UX/UI Case Study · Concept Project · 2026',
+    role: 'UX/UI Designer',
+    timeline: 'Concept Project · Screens in Progress',
+    impact: 'Product concept and information architecture defined',
+    deliverables: 'Product Concept, Information Architecture, Design System',
+    image: '/assets/aistudio/memoria-kommodo-preview.png',
+    caseStudyHtml: '/assets/aistudio/memoria-ux-case-study.html',
+    summary: 'A digital museum for memories, dreams, and parallel futures—built because the people we love deserve more than a camera roll.',
+    uncomfortableQuestion: 'What if the moments that shaped us deserved the same care a museum gives to a painting?',
+    problem: 'The tools we use to hold memories were designed for sharing, not preserving. Moments lose their emotional context across feeds, photo albums, and disconnected journals.',
+    solution: 'Memoria organizes personal memories, dreams, and life decisions into three distinct chambers, each with its own atmosphere, language, and purpose.',
     researchInsights: [
-      'Rotary dials that track vertical drag are 2.8x more accurate than circular mouse gestures.',
-      'Real-time harmonic visualization gave users instant understanding of filter resonance curves.',
-      'Subtle micro-haptics and audio feedback during parameter adjustments improved playability.'
+      'Photo libraries preserve timestamps and locations but rarely capture the emotional context around a memory.',
+      'Dreams are easily forgotten unless they can be captured and revisited soon after waking.',
+      'Side-by-side future scenarios can make major life decisions easier to reflect on than simple pros-and-cons lists.'
     ],
     personas: [
       {
-        name: 'Elena Rostova',
-        role: 'Ambient Composer & Sound Designer',
-        quote: "I want an interface that invites touch and exploration, not one that looks like an Excel spreadsheet for frequencies.",
-        painPoint: 'Sterile VST plugins with confusing submenus.'
+        name: 'Kripali',
+        role: 'Artist & Digital Archivist',
+        quote: "I don't want a diary app. I want something that treats my life the way a museum treats art.",
+        painPoint: 'Memories and dreams are scattered across tools that preserve files but lose their meaning.'
       },
       {
-        name: 'Marcus Vance',
-        role: 'Live Audiovisual Performer',
-        quote: 'On stage, I need high-contrast visual confirmation of what my sound is doing without looking at numbers.',
-        painPoint: 'Small low-contrast controls that fail under stage lighting conditions.'
+        name: 'Personal archive curator',
+        role: 'Memory keeper',
+        quote: 'I want to understand the people, places, and feelings connected to the moments I keep.',
+        painPoint: 'Existing journals and feeds do not connect memories, dreams, and possible futures.'
       }
     ],
     userFlowSteps: [
@@ -426,8 +428,8 @@ export const CASE_STUDIES: CaseStudy[] = [
       { label: 'Active Sound Designers', value: '42,000+' },
       { label: 'Presets Created', value: '110k+' }
     ],
-    tags: ['Web Audio API', 'Sensory UI', 'Creative Tech', 'Shader Art', 'Prototyping'],
-    toolsUsed: ['Figma', 'Web Audio API', 'Shader Art', 'DSP Modeling', 'Tactile UI']
+    tags: ['Digital Archive', 'Spatial Storytelling', 'Responsive Web', 'Personal Reflection', 'Concept Project'],
+    toolsUsed: ['UX Research', 'Information Architecture', 'Design Systems', 'Responsive Web']
   }
 ];
 
@@ -479,7 +481,7 @@ export const SCRAPBOOK_ITEMS: ScrapbookItem[] = [
     title: 'late night prototype',
     caption: 'Doraemon on laptop screen',
     pinColor: 'blue',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCRfU5HM4QZRSMfLXXz46Ed1BbnfZBcoV4BBGgQ4knHIIZCJaW07Rr6Rqabbvw2CtVKYBmuCOJWDyDSl7BgWrs0NU6j1Gq5Ps07vSuzlHPoH5rkTc4-050clGVDq35sFIL5qWo0zFNdJv2Jgm2D6iWk-OiJdfxouC4vfF4FBGJ7i3rrobSaEtmbQ4rJUyYJ4HpRK5LnkyStCblWkzpJQLqBKCETaUOrw6UQBbpnpUfSl8LA4Eu7aSOECw',
+    image: '/assets/aistudio/late-night-kommodo-preview.png',
     rotation: 'rotate-1',
     details: 'Coding and animating micro-interactions until 3 AM with nostalgic animations playing in the corner. Pure creation flow.'
   },
@@ -489,19 +491,19 @@ export const SCRAPBOOK_ITEMS: ScrapbookItem[] = [
     title: 'daily anchor & solace',
     caption: 'The Bhagavad Gita & warm tea',
     pinColor: 'yellow',
-    image: 'https://lh3.googleusercontent.com/aida/AEtjO1VlFhqAEtkB1Ky7KYEXHBoFyW3ztmLLSovupXX1-TChT1Xv3A-YDBbinTlxo7UYXxKbG1eIl3_DJWapfv1KxDduFA4daZ_ZsQ4vwJKfxNPgYZaevPfherbNWbwPSG_xMwv3Fg7CaOeu1K_8k1Q3SApfYkq1QRTc2rONcORO77ofIsvsdtDMVjKI_MU2TZ-F0ko7lVEvi-7Z8KYvNLB9VYyUppx6UiUDLnrzx_9QKvy4A3oEqTHltLOYxQk',
+    image: '/assets/aistudio/daily-anchor-kommodo-preview.png',
     rotation: '-rotate-1',
     details: 'A grounding presence every morning. Teaches duty without anxious attachment to the fruit, quiet focus, and unwavering compassion for people.'
   },
   {
-    id: 'drum-session',
+    id: 'mehndi-art',
     type: 'polaroid',
-    title: 'studio rhythm session',
-    caption: 'Drum kit & acoustics',
+    title: 'mehndi art practice',
+    caption: 'Henna, patience & patterns',
     pinColor: 'green',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBgdkQhR7ZPhnR0Zf_DitZAn_ejASf5heDo677c0sW5SYXtYtkc1761oIM_ngRCvm9Co5hASejn0GQSL_W-2hzCTkd6vLgP5yNYw0_oPFeTsiMfoPveGVXXt-lcDmSa-7QO_hXDLP18DjKUVKkeQEulY-zo9sHxahibxSU2739_8DhixDyXKlXdJOvkJ9GNRUDVCQ2pfcWjnbVx0Oglj1ShLP0DqLI7QA65x-ivHwWeK18Ub8nHU4s-TQ',
+    image: '/assets/aistudio/studio-rhythm-kommodo-preview.png',
     rotation: 'rotate-2',
-    details: 'Rhythm in music is identical to rhythm in typography and pacing in product UX. Timing, syncopation, and resting beats make all the difference.'
+    details: 'Creating mehndi is one of my favourite hobbies. I enjoy slow handwork, balanced patterns and the patience required to turn a simple design into something detailed. It helps me stay observant, improve control and enjoy the process without rushing.'
   }
 ];
 

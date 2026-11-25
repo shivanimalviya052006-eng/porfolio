@@ -17,7 +17,7 @@ import { soundEngine } from './utils/audio';
 export default function App() {
   const [isPlayingMusic, setIsPlayingMusic] = useState(false);
   const [soundMuted, setSoundMuted] = useState(false);
-  const [isDayMode, setIsDayMode] = useState(false);
+  const [isNightMode, setIsNightMode] = useState(false);
   const [activeDock, setActiveDock] = useState('dock-hero');
 
   // Modals state
@@ -26,14 +26,22 @@ export default function App() {
   const [isContactOpen, setIsContactOpen] = useState(false);
   const [selectedScrapbookItem, setSelectedScrapbookItem] = useState<ScrapbookItem | null>(null);
 
-  // Parallax offsets
-  const [scrollY, setScrollY] = useState(0);
+  useEffect(() => {
+    if (!isPlayingMusic) return;
+
+    const handlePointerMove = (event: PointerEvent) => {
+      if (event.pointerType === 'mouse') soundEngine.playCursorSound();
+    };
+
+    window.addEventListener('pointermove', handlePointerMove, { passive: true });
+    return () => window.removeEventListener('pointermove', handlePointerMove);
+  }, [isPlayingMusic]);
 
   // Toggle ambient music
   const handleMusicToggle = () => {
-    soundEngine.playClickSound();
     const playing = soundEngine.toggleMusic();
     setIsPlayingMusic(playing);
+    if (playing) soundEngine.playClickSound();
   };
 
   // Toggle audio sound FX
@@ -45,7 +53,7 @@ export default function App() {
   // Toggle Day / Night mode
   const handleDayNightToggle = () => {
     soundEngine.playClickSound();
-    setIsDayMode((prev) => !prev);
+    setIsNightMode((prev) => !prev);
   };
 
   // Smooth scroll helper to navigate all across the website
@@ -61,9 +69,6 @@ export default function App() {
   // Track active section on scroll
   useEffect(() => {
     const handleScroll = () => {
-      const currentY = window.scrollY;
-      setScrollY(currentY);
-
       const sections = [
         { id: 'scenic-hero', dock: 'dock-hero' },
         { id: 'work', dock: 'dock-work' },
@@ -91,19 +96,19 @@ export default function App() {
   return (
     <div
       className={`min-h-screen text-[#e4e1e7] transition-colors duration-700 relative font-body-md ${
-        isDayMode ? 'bg-[#18171f]' : 'bg-[#0e0e12]'
+        isNightMode ? 'bg-[#18171f]' : 'bg-[#0e0e12]'
       }`}
     >
       {/* Master Fixed Ambient Lighting Layers */}
       <div className="fixed inset-0 w-full h-full viewport-vignette pointer-events-none z-[1]" />
       <div
         className={`fixed top-[-10%] left-[20%] w-[55vw] h-[55vw] rounded-full bg-gradient-to-br ${
-          isDayMode ? 'from-amber-400/20 via-orange-300/10' : 'from-[#ffc665]/10 via-[#e5a93c]/5'
+          isNightMode ? 'from-amber-400/20 via-orange-300/10' : 'from-[#ffc665]/10 via-[#e5a93c]/5'
         } to-transparent blur-[160px] pointer-events-none z-0 animate-drift-slow`}
       />
       <div
         className={`fixed bottom-[-15%] right-[10%] w-[45vw] h-[45vw] rounded-full bg-gradient-to-tr ${
-          isDayMode ? 'from-amber-500/20 via-yellow-200/10' : 'from-[#f0bd8b]/10 via-[#fabc4d]/5'
+          isNightMode ? 'from-amber-500/20 via-yellow-200/10' : 'from-[#f0bd8b]/10 via-[#fabc4d]/5'
         } to-transparent blur-[140px] pointer-events-none z-0 animate-drift-fast`}
       />
 
@@ -112,22 +117,43 @@ export default function App() {
       {/* ============================================================== */}
       <section
         id="scenic-hero"
-        className="relative w-full min-h-screen h-[100vh] min-h-[720px] flex flex-col justify-between overflow-hidden z-20"
+        className={`courtyard-hero relative w-full min-h-screen h-[100vh] min-h-[720px] flex flex-col justify-between overflow-hidden z-20 ${
+          isNightMode ? 'courtyard-hero--night' : ''
+        }`}
       >
-        {/* Sleek Atmospheric Ambient Background (Clean dark canvas without image) */}
-        <div className="absolute inset-0 w-full h-full z-0 overflow-hidden select-none pointer-events-none bg-gradient-to-b from-[#121217] via-[#0e0e12] to-[#0e0e12]">
-          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[450px] bg-gradient-to-b from-[#fabc4d]/10 via-[#e5a93c]/5 to-transparent rounded-full blur-[140px]" />
-          <div className="absolute inset-0 bg-[radial-gradient(#ffffff08_1px,transparent_1px)] [background-size:32px_32px] opacity-40" />
-        </div>
+        <img
+          src="/assets/aistudio/rustic-courtyard-hero.png"
+          alt="Shivani Malviya's Madhya Pradesh-inspired village courtyard portfolio"
+          className="courtyard-hero-image absolute inset-0 h-full w-full object-cover select-none"
+          fetchPriority="high"
+        />
+        <div className="courtyard-hero-shade absolute inset-0 z-[1] pointer-events-none" />
+        <div className="courtyard-night-treatment absolute inset-0 z-[2] pointer-events-none" aria-hidden="true" />
+        <div className="courtyard-evening-glow absolute inset-0 z-[3] pointer-events-none" aria-hidden="true" />
 
-        {/* Top Bar: Hey, I'm James / Shivani on left, Floating Pills on right */}
+        {/* Top Bar */}
         <header className="relative z-30 pt-6 px-6 sm:px-10 md:px-14 flex items-center justify-between">
-          <div className="flex items-center gap-2 text-white/90 drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)] font-body-md text-sm sm:text-base font-medium">
-            <span>👋</span>
-            <span>hey, I'm Shivani</span>
+          <div className="courtyard-monogram flex h-11 w-11 items-center justify-center text-[#fff8e9]" aria-label="Shivani Malviya">
+            <svg viewBox="0 0 48 48" aria-hidden="true" className="h-9 w-9">
+              <circle cx="24" cy="24" r="3.5" fill="none" stroke="currentColor" strokeWidth="1.4" />
+              {Array.from({ length: 8 }).map((_, index) => (
+                <ellipse
+                  key={index}
+                  cx="24"
+                  cy="11"
+                  rx="4.5"
+                  ry="8"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.25"
+                  transform={`rotate(${index * 45} 24 24)`}
+                />
+              ))}
+              <circle cx="24" cy="24" r="9" fill="none" stroke="currentColor" strokeWidth="1" strokeDasharray="2 3" />
+            </svg>
           </div>
 
-          <div className="flex items-center gap-2 sm:gap-3">
+          <div className="courtyard-controls flex items-center gap-2 sm:gap-3">
             {/* Play Music Web Audio Button */}
             <button
               type="button"
@@ -158,19 +184,76 @@ export default function App() {
             <button
               type="button"
               onClick={handleDayNightToggle}
-              aria-label="Toggle day or night theme"
+              aria-label={isNightMode ? 'Switch to day mode' : 'Switch to night mode'}
+              aria-pressed={isNightMode}
               className="flex items-center gap-1.5 px-3.5 py-1.5 sm:py-2 rounded-full bg-black/50 backdrop-blur-xl border border-white/15 text-white hover:border-white/40 transition-all cursor-pointer shadow-xl"
             >
               <span className="material-symbols-outlined text-sm text-amber-300">
-                {isDayMode ? 'dark_mode' : 'wb_sunny'}
+                {isNightMode ? 'dark_mode' : 'wb_sunny'}
               </span>
               <span className="font-body-md text-xs sm:text-[13px] font-medium">
-                {isDayMode ? 'Night' : 'Day'}
+                {isNightMode ? 'Night' : 'Day'}
               </span>
             </button>
           </div>
         </header>
 
+        <div className="courtyard-copy relative z-20">
+          <p className="courtyard-eyebrow">UI/UX &amp; Product Designer</p>
+          <h1 className="courtyard-title">Shivani<br />Malviya</h1>
+          <p className="courtyard-description">
+            I design digital products and interfaces<br className="hidden sm:block" />
+            that are simple to understand and easy to use.
+          </p>
+          <div className="courtyard-ctas">
+            <button
+              type="button"
+              onClick={(e) => scrollToSection(e, 'work')}
+              className="courtyard-explore"
+              aria-label="Explore selected work"
+            >
+              <span>Explore my work</span>
+              <span aria-hidden="true" className="courtyard-explore-arrow">↘</span>
+            </button>
+            <button
+              type="button"
+              onClick={(e) => scrollToSection(e, 'about')}
+              className="courtyard-about"
+            >
+              About Me
+            </button>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          onClick={(e) => scrollToSection(e, 'work')}
+          className="courtyard-hotspot courtyard-hotspot-work"
+          aria-label="Go to Selected Work"
+        >
+          <span className="courtyard-label">Selected Work</span>
+          <span className="courtyard-hotspot-core" aria-hidden="true"><span /></span>
+        </button>
+
+        <button
+          type="button"
+          onClick={(e) => scrollToSection(e, 'about')}
+          className="courtyard-hotspot courtyard-hotspot-about"
+          aria-label="Go to About"
+        >
+          <span className="courtyard-label">About</span>
+          <span className="courtyard-hotspot-core" aria-hidden="true"><span /></span>
+        </button>
+
+        <button
+          type="button"
+          onClick={(e) => scrollToSection(e, 'contact')}
+          className="courtyard-hotspot courtyard-hotspot-connect"
+          aria-label="Go to Connect"
+        >
+          <span className="courtyard-label">Connect</span>
+          <span className="courtyard-hotspot-core" aria-hidden="true"><span /></span>
+        </button>
 
         {/* Bottom Section: Sound button + Frosted pill capsule + Scroll hint */}
         <div className="relative z-30 pb-8 px-6 sm:px-10 md:px-14 flex items-center justify-between mt-auto">
@@ -189,7 +272,7 @@ export default function App() {
           {/* Scroll cue button */}
           <button
             type="button"
-            onClick={(e) => scrollToSection(e, 'manifesto')}
+            onClick={(e) => scrollToSection(e, 'work')}
             aria-label="Scroll to portfolio contents"
             className="w-11 h-11 rounded-full bg-black/60 backdrop-blur-xl border border-white/20 hover:border-[#fabc4d]/60 text-stone-200 hover:text-[#fabc4d] transition-all flex items-center justify-center shadow-xl cursor-pointer ml-auto"
           >
@@ -197,107 +280,6 @@ export default function App() {
               south
             </span>
           </button>
-        </div>
-      </section>
-
-      {/* ============================================================== */}
-      {/* 1. SECTION 1: EDITORIAL MANIFESTO SECTION                      */}
-      {/* ============================================================== */}
-      <section
-        id="manifesto"
-        className="relative min-h-screen flex flex-col justify-between pt-24 pb-20 px-6 md:px-14 lg:px-20 z-10 overflow-hidden bg-gradient-to-b from-[#0e0e12] via-[#131317] to-[#0e0e12]"
-      >
-        {/* Parallax Depth Glow Behind Hero Typography */}
-        <div
-          className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-gradient-to-r from-[#ffc665]/15 via-[#e5a93c]/10 to-transparent blur-[120px] pointer-events-none transition-transform duration-300 ease-out"
-          style={{
-            transform: `translate(-50%, calc(-50% + ${(scrollY - 400) * 0.1}px))`,
-          }}
-        />
-
-        {/* Floating Top Telemetry Row */}
-        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5 pt-2">
-          <div className="flex items-center gap-3">
-            <span className="px-2.5 py-1 rounded-full bg-[#1f1f23] border border-[#ffc665]/20 font-label-mono text-[11px] text-[#ffc665] tracking-widest">
-              N° 48.8566° E 2.3522°
-            </span>
-            <span className="font-label-mono text-[11px] text-[#d4c4b0] tracking-wider uppercase">
-              ARCHIVAL PORTFOLIO // VER 4.8 (v2)
-            </span>
-          </div>
-          <div className="flex items-center gap-4 font-label-mono text-[11px] text-[#d4c4b0]">
-            <span className="flex items-center gap-1.5">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#ffc665]/70"></span>
-              SPATIAL INTERFACES & SENSORY WEB
-            </span>
-            <span className="hidden sm:inline text-[#ffc665]">SEC [01/04]</span>
-          </div>
-        </div>
-
-        {/* Hero Editorial Typography Centerpiece */}
-        <div
-          className="my-auto py-12 max-w-6xl transition-transform duration-300 ease-out"
-          style={{
-            transform: `translateY(${(scrollY - 400) * 0.04}px)`,
-          }}
-        >
-          <div className="flex flex-wrap items-center gap-3 mb-6 sm:mb-8">
-            <div className="inline-flex items-center gap-2 text-[#ffc665] font-label-mono text-xs uppercase tracking-[0.25em]">
-              <span className="material-symbols-outlined text-sm">flare</span>
-              [ CREATIVE DIRECTOR & EXPERIENCE ARCHITECT ]
-            </div>
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-[#ffc665]/30 font-handwriting text-[#ffc665] text-sm sm:text-base font-medium rotate-[-1deg] shadow-sm">
-              ✍️ Brooklyn, NY — Available for select commissions
-            </span>
-          </div>
-
-          <div className="relative mb-6">
-            <h2 className="font-display-xl text-5xl sm:text-7xl md:text-8xl lg:text-[96px] text-white tracking-tight uppercase font-bold leading-none select-none drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]">
-              SHIVANI MALVIYA
-            </h2>
-            <div className="mt-3 sm:mt-4">
-              <span className="font-editorial-italic font-normal lowercase tracking-normal text-[#ffc665] text-3xl sm:text-4xl md:text-5xl lg:text-6xl">
-                UI/UX& product designer,
-              </span>
-            </div>
-            <span className="hidden md:inline-block absolute right-4 top-1/2 -translate-y-1/2 font-handwriting text-[#ffc665]/80 text-xl font-normal rotate-[4deg] tracking-normal lowercase pointer-events-none">
-              ~ crafted with soulful restraint ✦
-            </span>
-          </div>
-
-          <p className="max-w-2xl font-body-lg text-base sm:text-lg md:text-xl text-stone-300 font-light leading-relaxed mt-8">
-            UI/UX & product designer Asking uncomfortable questions to build comfortable user experience.
-          </p>
-        </div>
-
-        {/* Bottom Telemetry & Scroll Cue */}
-        <div className="flex flex-wrap items-end justify-between gap-6 pt-6 border-t border-white/10">
-          <a className="flex items-center gap-3.5 group cursor-pointer" href="#work">
-            <div className="w-10 h-10 rounded-full border border-[#ffc665]/40 flex items-center justify-center group-hover:border-[#ffc665] group-hover:bg-[#ffc665]/10 transition-all duration-300">
-              <span className="material-symbols-outlined text-[#ffc665] text-xl group-hover:translate-y-0.5 transition-transform animate-bounce-cue">
-                arrow_downward
-              </span>
-            </div>
-            <div>
-              <span className="block font-label-mono text-xs text-[#ffc665] font-semibold tracking-wider uppercase">
-                SCROLL TO DISCOVER
-              </span>
-              <span className="font-label-mono text-[11px] text-[#d4c4b0]">
-                SELECTED ARCHIVE & GIFT PROTOCOL
-              </span>
-            </div>
-          </a>
-
-          <div className="hidden sm:flex items-center gap-8 font-label-mono text-xs">
-            <div>
-              <span className="block text-[#d4c4b0]">RENDER LATENCY</span>
-              <span className="text-[#e4e1e7] font-medium">120 FPS FLUID</span>
-            </div>
-            <div>
-              <span className="block text-[#d4c4b0]">LIGHTING MOTOR</span>
-              <span className="text-[#ffc665] font-medium">AMBER CHROMA 2400K</span>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -473,6 +455,10 @@ export default function App() {
                     <span className="text-stone-900 text-sm leading-none">•</span>
                     <span>Trying only one way to find goals</span>
                   </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-stone-900 text-sm leading-none">•</span>
+                    <span>Creating mehndi patterns for slow, mindful practice</span>
+                  </li>
                 </ul>
               </div>
               <div className="pl-5 pb-1">
@@ -584,7 +570,7 @@ export default function App() {
               </div>
             </div>
 
-            {/* 7. Bottom Col 4: Drums Session */}
+            {/* 7. Bottom Col 4: Mehndi Art */}
             <div
               onClick={() => setSelectedScrapbookItem(SCRAPBOOK_ITEMS[5])}
               className="scrapbook-card absolute bottom-6 right-2 sm:right-4 md:right-6 w-44 sm:w-50 md:w-52 polaroid-frame p-2.5 pb-4 rounded-sm rotate-[1.5deg] transition-all duration-300 hover:rotate-0 hover:scale-105 hover:z-40 cursor-pointer z-20 shadow-xl"
@@ -592,13 +578,13 @@ export default function App() {
               <div className="pin-3d pin-green -top-2 left-1/2 -translate-x-1/2"></div>
               <div className="h-36 sm:h-44 md:h-46 w-full bg-stone-900 overflow-hidden mb-2 relative shadow-inner rounded-xs">
                 <img
-                  alt="Drum kit in studio"
+                  alt="Mehndi art practice"
                   className="w-full h-full object-cover"
                   src={SCRAPBOOK_ITEMS[5].image}
                 />
               </div>
               <div className="font-handwriting text-stone-800 text-xs sm:text-sm text-center leading-tight">
-                studio rhythm session
+                mehndi art practice
               </div>
             </div>
           </div>
@@ -626,7 +612,16 @@ export default function App() {
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[720px] h-[500px] bg-[#ffc665]/10 rounded-full blur-[160px] pointer-events-none"></div>
 
         {/* Headline */}
-        <div className="relative z-10 text-center max-w-4xl mx-auto mb-10">
+        <div className="courtyard-contact-heading relative z-10 text-center max-w-4xl mx-auto mb-10">
+          <button
+            type="button"
+            onClick={(e) => scrollToSection(e, 'contact-options')}
+            className="courtyard-hotspot courtyard-contact-hotspot"
+            aria-label="Explore contact options"
+          >
+            <span className="courtyard-label">Contact options</span>
+            <span className="courtyard-hotspot-core" aria-hidden="true"><span /></span>
+          </button>
           <h2 className="font-display-xl text-4xl sm:text-6xl md:text-7xl lg:text-[76px] font-bold text-white tracking-tight leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]">
             let’s build <br className="sm:hidden" />
             something <br />
@@ -642,7 +637,7 @@ export default function App() {
         </div>
 
         {/* Blueprint Grid Container with 5 App Icons */}
-        <div className="relative z-10 w-full max-w-5xl mx-auto rounded-3xl bg-[#121115]/90 border border-white/10 p-6 sm:p-10 md:p-14 shadow-[0_30px_90px_rgba(0,0,0,0.85)] overflow-hidden">
+        <div id="contact-options" className="relative z-10 w-full max-w-5xl mx-auto rounded-3xl bg-[#121115]/90 border border-white/10 p-6 sm:p-10 md:p-14 shadow-[0_30px_90px_rgba(0,0,0,0.85)] overflow-hidden scroll-mt-8">
           <div className="absolute inset-0 bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none opacity-40"></div>
 
           <div className="relative z-20 flex flex-wrap sm:flex-nowrap items-center justify-center sm:justify-between gap-6 sm:gap-4 md:gap-6 pt-4 pb-6 max-w-4xl mx-auto">
@@ -743,26 +738,38 @@ export default function App() {
               </a>
             </div>
 
-            {/* 3. WORKINDIA [W] */}
+            {/* 3. INSTAGRAM [IG] */}
             <div className="flex flex-col items-center group relative w-28 sm:w-32">
               <a
-                href="https://t.wkin.in/vW4KNbA/"
+                href="https://www.instagram.com/shiva.niii29/"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => soundEngine.playClickSound()}
-                className="w-20 h-20 sm:w-22 sm:h-22 md:w-24 md:h-24 rounded-[22px] bg-gradient-to-b from-[#ff8f00] via-[#e65100] to-[#bf360c] p-1 shadow-[0_12px_24px_rgba(244,81,30,0.4),0_6px_0_#872200] border-t border-white/40 hover:-translate-y-1 hover:shadow-[0_16px_30px_rgba(244,81,30,0.5),0_8px_0_#872200] active:translate-y-1 active:shadow-[0_2px_4px_rgba(0,0,0,0.4),0_2px_0_#872200] transition-all duration-200 cursor-pointer flex flex-col justify-between relative"
-                title="Shivani's WorkIndia Profile"
+                className="w-20 h-20 sm:w-22 sm:h-22 md:w-24 md:h-24 rounded-[22px] bg-gradient-to-b from-[#f56040] via-[#e1306c] to-[#833ab4] p-1 shadow-[0_12px_24px_rgba(225,48,108,0.4),0_6px_0_#51246f] border-t border-white/40 hover:-translate-y-1 hover:shadow-[0_16px_30px_rgba(225,48,108,0.5),0_8px_0_#51246f] active:translate-y-1 active:shadow-[0_2px_4px_rgba(0,0,0,0.4),0_2px_0_#51246f] transition-all duration-200 cursor-pointer flex flex-col justify-between relative"
+                title="Shivani's Instagram Profile"
+                aria-label="Visit Shivani's Instagram profile @shiva.niii29"
               >
                 <span className="absolute top-1.5 left-2 font-label-mono text-[10px] font-bold text-white/80">
-                  W
+                  IG
                 </span>
-                <div className="my-auto flex items-center justify-center font-bold text-3xl sm:text-4xl text-white font-display-xl drop-shadow-md tracking-tighter">
-                  W
+                <div className="my-auto flex items-center justify-center">
+                  <svg
+                    className="w-10 h-10 text-white drop-shadow-md"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="0.75" fill="currentColor" stroke="none" />
+                  </svg>
                 </div>
               </a>
               <div className="mt-4 text-center flex flex-col items-center select-none pointer-events-none">
                 <svg
-                  className="w-5 h-5 text-orange-400 rotate-[-15deg] mb-1"
+                  className="w-5 h-5 text-pink-400 rotate-[-15deg] mb-1"
                   fill="none"
                   stroke="currentColor"
                   strokeLinecap="round"
@@ -772,11 +779,11 @@ export default function App() {
                 >
                   <path d="M12 19V5M5 12l7-7 7 7" />
                 </svg>
-                <span className="font-label-mono text-[11px] text-orange-400 uppercase font-bold tracking-wider mb-0.5">
-                  WorkIndia
+                <span className="font-label-mono text-[11px] text-pink-400 uppercase font-bold tracking-wider mb-0.5">
+                  Instagram
                 </span>
                 <span className="font-handwriting text-stone-300 text-sm sm:text-base leading-tight">
-                  Candidate ID & projects
+                  @shiva.niii29
                 </span>
               </div>
             </div>
@@ -921,7 +928,7 @@ export default function App() {
       {/* ============================================================== */}
       <nav className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex items-center p-2 sm:p-2.5 bg-[#18181f]/95 backdrop-blur-2xl border border-white/20 rounded-full shadow-[0_20px_50px_rgba(0,0,0,0.88),0_0_24px_rgba(243,198,104,0.18)] max-w-[95vw] overflow-x-auto min-h-[58px] sm:min-h-[64px]">
         <div className="flex items-center gap-1 sm:gap-2 text-sm sm:text-[14.5px] font-body-md font-medium">
-          {/* 1. Home Pill with Avatar */}
+          {/* 1. Home Pill */}
           <button
             type="button"
             onClick={(e) => scrollToSection(e, 'scenic-hero')}
@@ -931,11 +938,6 @@ export default function App() {
                 : 'text-stone-300 hover:text-white hover:bg-white/5'
             }`}
           >
-            <img
-              alt="Shivani avatar"
-              className="w-5.5 h-5.5 sm:w-6 sm:h-6 rounded-full object-cover shadow-sm ring-1 ring-white/20"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKwAwnhexXF6lD3zaICe331wsHCO5JjMzKMoUPhr935ZTsfDzRYLTh-jzYFmiEMk93XYG9OPyIcnXTmVmoPIf-qSiZQJ0f7_diistn_nOeAtort3-lDzSEvANp4d2IoBdXUHsGsE3xi-xmzarqo7PQGch3tCAiL5i2ArZuJdlEPX9hOjlHIWcEF5a-dlYQukWl8s9AhkguZvFZSAI_vRAHIq_vyQRViXJBqvSDSn027Hwcv7zEJx5QBA"
-            />
             <span>Home</span>
           </button>
 

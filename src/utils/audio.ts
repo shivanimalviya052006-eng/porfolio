@@ -8,6 +8,7 @@ class AmbientAudioEngine {
   private isPlaying = false;
   private intervalId: number | null = null;
   private gainNode: GainNode | null = null;
+  private lastCursorSoundAt = 0;
 
   private initContext() {
     if (!this.ctx) {
@@ -95,6 +96,8 @@ class AmbientAudioEngine {
   }
 
   public playClickSound() {
+    if (!this.isPlaying) return;
+
     try {
       this.initContext();
       if (!this.ctx) return;
@@ -117,6 +120,31 @@ class AmbientAudioEngine {
     } catch {
       // Audio autoplay might be restricted
     }
+  }
+
+  public playCursorSound() {
+    if (!this.isPlaying || !this.ctx || this.ctx.state !== 'running') return;
+
+    const nowMs = performance.now();
+    if (nowMs - this.lastCursorSoundAt < 140) return;
+    this.lastCursorSoundAt = nowMs;
+
+    const osc = this.ctx.createOscillator();
+    const gain = this.ctx.createGain();
+    const now = this.ctx.currentTime;
+
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(1100, now);
+    osc.frequency.exponentialRampToValueAtTime(850, now + 0.025);
+
+    gain.gain.setValueAtTime(0.004, now);
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.03);
+
+    osc.connect(gain);
+    gain.connect(this.ctx.destination);
+
+    osc.start(now);
+    osc.stop(now + 0.03);
   }
 }
 
