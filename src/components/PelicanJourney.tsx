@@ -493,7 +493,7 @@ export const PelicanJourney: React.FC = () => {
         {/* Compact Wave Graphic on Mobile */}
         <div className="relative rounded-2xl bg-[#121218] p-3 border border-white/5 overflow-hidden">
           <svg
-            viewBox="0 0 1000 280"
+            viewBox="0 120 1000 260"
             className="w-full h-auto"
           >
             {/* Miniature Sine Wave */}

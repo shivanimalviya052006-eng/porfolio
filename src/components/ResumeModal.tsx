@@ -142,7 +142,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
           /* ========================================================== */
           /* AUTHENTIC 2-PAGE DOCUMENT FORM (EXACT WORD-FOR-WORD RESUME)*/
           /* ========================================================== */
-          <div className="max-w-[850px] mx-auto space-y-10">
+          <div className="resume-document max-w-[850px] mx-auto space-y-10">
             
             {/* -------------------------------------------------------- */}
             {/* PAGE 1 SHEET                                             */}

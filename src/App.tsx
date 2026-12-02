@@ -291,7 +291,7 @@ export default function App() {
       {/* ============================================================== */}
       <section
         id="work"
-        className="relative py-24 px-6 md:px-12 lg:px-20 bg-[#0e0e12] z-10"
+        className="relative py-16 px-4 sm:py-20 sm:px-6 md:py-24 md:px-12 lg:px-20 bg-[#0e0e12] z-10"
       >
         {/* Section Header */}
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 pb-6 border-b border-white/10">
@@ -320,7 +320,7 @@ export default function App() {
               }}
               className="group bg-[#16161c] rounded-2xl border border-white/10 hover:border-[#ffc665]/50 transition-all duration-500 flex flex-col overflow-hidden shadow-2xl hover:-translate-y-1.5 relative cursor-pointer"
             >
-              <div className="relative h-80 md:h-80 overflow-hidden bg-[#1f1f23]">
+              <div className="relative h-56 sm:h-72 md:h-80 overflow-hidden bg-[#1f1f23]">
                 <img
                   alt={cs.title}
                   className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
@@ -335,8 +335,8 @@ export default function App() {
               </div>
 
               <div className="p-6 flex flex-col flex-grow">
-                <div className="flex items-center justify-between mb-2">
-                  <h3 className="font-headline-sm text-2xl font-serif text-white group-hover:text-[#ffc665] transition-colors">
+                <div className="flex flex-col items-start justify-between gap-1 mb-2 sm:flex-row sm:items-center">
+                  <h3 className="font-headline-sm text-xl sm:text-2xl font-serif text-white group-hover:text-[#ffc665] transition-colors">
                     {cs.title}
                   </h3>
                   <span className="font-handwriting text-stone-400 text-sm">
@@ -373,7 +373,7 @@ export default function App() {
       {/* ============================================================== */}
       <section
         id="about"
-        className="relative py-28 px-4 sm:px-8 md:px-12 lg:px-16 bg-[#121115] z-10"
+        className="relative py-16 px-4 sm:py-20 sm:px-8 md:py-28 md:px-12 lg:px-16 bg-[#121115] z-10"
       >
         <div className="max-w-7xl mx-auto mb-12 flex flex-col lg:flex-row lg:items-end justify-between gap-8 border-b border-white/10 pb-8">
           <div className="max-w-2xl">
@@ -606,7 +606,7 @@ export default function App() {
       {/* ============================================================== */}
       <section
         id="contact"
-        className="relative py-32 px-6 md:px-16 lg:px-24 bg-[#0e0e12] overflow-hidden flex flex-col items-center justify-center min-h-[900px] z-10"
+        className="relative py-20 sm:py-24 lg:py-32 px-4 sm:px-6 md:px-16 lg:px-24 bg-[#0e0e12] overflow-hidden flex flex-col items-center justify-center min-h-[680px] sm:min-h-[780px] lg:min-h-[900px] z-10"
       >
         {/* Glow */}
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[720px] h-[500px] bg-[#ffc665]/10 rounded-full blur-[160px] pointer-events-none"></div>
@@ -637,10 +637,10 @@ export default function App() {
         </div>
 
         {/* Blueprint Grid Container with 5 App Icons */}
-        <div id="contact-options" className="relative z-10 w-full max-w-5xl mx-auto rounded-3xl bg-[#121115]/90 border border-white/10 p-6 sm:p-10 md:p-14 shadow-[0_30px_90px_rgba(0,0,0,0.85)] overflow-hidden scroll-mt-8">
+        <div id="contact-options" className="relative z-10 w-full max-w-5xl mx-auto rounded-3xl bg-[#121115]/90 border border-white/10 p-4 sm:p-10 md:p-14 shadow-[0_30px_90px_rgba(0,0,0,0.85)] overflow-hidden scroll-mt-8">
           <div className="absolute inset-0 bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none opacity-40"></div>
 
-          <div className="relative z-20 flex flex-wrap sm:flex-nowrap items-center justify-center sm:justify-between gap-6 sm:gap-4 md:gap-6 pt-4 pb-6 max-w-4xl mx-auto">
+          <div className="contact-links-grid relative z-20 flex flex-wrap sm:flex-nowrap items-center justify-center sm:justify-between gap-6 sm:gap-4 md:gap-6 pt-4 pb-6 max-w-4xl mx-auto">
             {/* 1. RESUME [R] */}
             <div className="flex flex-col items-center group relative w-28 sm:w-32">
               <a
@@ -926,7 +926,7 @@ export default function App() {
       {/* ============================================================== */}
       {/* SINGLE FIXED FLOATING BOTTOM PILL DOCK                         */}
       {/* ============================================================== */}
-      <nav className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex items-center p-2 sm:p-2.5 bg-[#18181f]/95 backdrop-blur-2xl border border-white/20 rounded-full shadow-[0_20px_50px_rgba(0,0,0,0.88),0_0_24px_rgba(243,198,104,0.18)] max-w-[95vw] overflow-x-auto min-h-[58px] sm:min-h-[64px]">
+      <nav className="portfolio-dock fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex items-center p-2 sm:p-2.5 bg-[#18181f]/95 backdrop-blur-2xl border border-white/20 rounded-full shadow-[0_20px_50px_rgba(0,0,0,0.88),0_0_24px_rgba(243,198,104,0.18)] max-w-[95vw] overflow-x-auto min-h-[58px] sm:min-h-[64px]">
         <div className="flex items-center gap-1 sm:gap-2 text-sm sm:text-[14.5px] font-body-md font-medium">
           {/* 1. Home Pill */}
           <button
@@ -945,26 +945,28 @@ export default function App() {
           <button
             type="button"
             onClick={(e) => scrollToSection(e, 'work')}
+            aria-label="Selected Work"
             className={`dock-item px-4 py-2 sm:py-2.5 rounded-full transition-all duration-300 cursor-pointer whitespace-nowrap ${
               activeDock === 'dock-work'
                 ? 'bg-[#2a2933] text-white border border-white/10 shadow-md font-semibold'
                 : 'text-stone-300 hover:text-white hover:bg-white/5'
             }`}
           >
-            Selected Work
+            <span className="hidden sm:inline">Selected </span>Work
           </button>
 
           {/* 3. About Me */}
           <button
             type="button"
             onClick={(e) => scrollToSection(e, 'about')}
+            aria-label="About Me"
             className={`dock-item px-4 py-2 sm:py-2.5 rounded-full transition-all duration-300 cursor-pointer whitespace-nowrap ${
               activeDock === 'dock-about'
                 ? 'bg-[#2a2933] text-white border border-white/10 shadow-md font-semibold'
                 : 'text-stone-300 hover:text-white hover:bg-white/5'
             }`}
           >
-            About Me
+            About<span className="hidden sm:inline"> Me</span>
           </button>
 
           {/* 4. Journey */}
